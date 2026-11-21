@@ -5,12 +5,12 @@
  "sector": "Consumer discretionary",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-13",
+ "price_date": "2026-11-20",
  "currency": "USD",
- "price": 37.99,
- "market_cap": "$56.6B",
+ "price": 32.92,
+ "market_cap": "$49.1B",
  "verdict": "PASS",
- "overall_score": 54,
+ "overall_score": 56,
  "one_liner": "Fails the quality test (its best days look to be behind it), so price does not matter.",
  "scores": {
   "meaning": 9,
@@ -18,9 +18,9 @@
   "industry": 6,
   "management": 5,
   "financial_health": 6,
-  "valuation": 2
+  "valuation": 3
  },
- "treasury_10y": 5.1,
+ "treasury_10y": 5.04,
  "profile": {
   "what": "Nike is the largest athletic footwear and apparel brand in the world, with Jordan and Converse. It is in a turnaround under chief executive Elliott Hill.",
   "money": "It sells shoes and clothing through retailers such as Foot Locker and Dick's, and directly through its own stores and app. Footwear is about two-thirds of revenue. Discounting and a shift away from retailers hurt margins, and Nike is rebuilding its retail partnerships.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 18.18,
+    "value": 15.75,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 24.64,
+    "sector_median": 23.78,
     "sector_n": 20
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 29.41,
+    "value": 25.49,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 26.6,
+    "sector_median": 25.49,
     "sector_n": 19
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 26.83,
+    "value": 23.25,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 26.68,
+    "sector_median": 26.11,
     "sector_n": 18
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 12.14,
+    "value": 10.6,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 18.02,
+    "sector_median": 18.01,
     "sector_n": 20
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 4.32,
+    "value": 4.98,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 0.94,
+    "sector_median": 0.99,
     "sector_n": 20
    }
   ],
@@ -78,97 +78,97 @@
    {
     "ticker": "TSLA",
     "company": "Tesla",
-    "value": 428.81
+    "value": 380.02
    },
    {
     "ticker": "SBUX",
     "company": "Starbucks",
-    "value": 61.17
+    "value": 59.27
    },
    {
     "ticker": "HLT",
     "company": "Hilton Worldwide",
-    "value": 50.49
+    "value": 48.21
    },
    {
     "ticker": "MAR",
     "company": "Marriott International",
-    "value": 43.9
+    "value": 42.18
    },
    {
     "ticker": "ABNB",
     "company": "Airbnb",
-    "value": 42.26
+    "value": 38.54
    },
    {
     "ticker": "CMG",
     "company": "Chipotle Mexican Grill",
-    "value": 32.67
+    "value": 32.92
    },
    {
     "ticker": "ORLY",
     "company": "O'Reilly Automotive",
-    "value": 29.27
-   },
-   {
-    "ticker": "ROST",
-    "company": "Ross Stores",
-    "value": 28.01
-   },
-   {
-    "ticker": "EBAY",
-    "company": "eBay",
-    "value": 24.93
+    "value": 29.41
    },
    {
     "ticker": "TJX",
     "company": "TJX Companies",
-    "value": 24.88
+    "value": 25.86
+   },
+   {
+    "ticker": "ROST",
+    "company": "Ross Stores",
+    "value": 25.81
+   },
+   {
+    "ticker": "EBAY",
+    "company": "eBay",
+    "value": 23.83
    },
    {
     "ticker": "HD",
     "company": "Home Depot",
-    "value": 24.4
+    "value": 23.73
    },
    {
     "ticker": "MCD",
     "company": "McDonald's",
-    "value": 22.09
-   },
-   {
-    "ticker": "AMZN",
-    "company": "Amazon",
-    "value": 21.56
+    "value": 22.2
    },
    {
     "ticker": "AZO",
     "company": "AutoZone",
-    "value": 21.37
+    "value": 21.34
    },
    {
     "ticker": "YUM",
     "company": "Yum! Brands",
-    "value": 20.32
+    "value": 20.24
+   },
+   {
+    "ticker": "AMZN",
+    "company": "Amazon",
+    "value": 19.95
    },
    {
     "ticker": "LOW",
     "company": "Lowe's",
-    "value": 19.25
+    "value": 18.67
    },
    {
     "ticker": "RCL",
     "company": "Royal Caribbean Group",
-    "value": 19.14
-   },
-   {
-    "ticker": "NKE",
-    "company": "Nike",
-    "value": 18.18
+    "value": 17.55
    },
    {
     "ticker": "BKNG",
     "company": "Booking Holdings",
-    "value": 17.36
+    "value": 15.77
+   },
+   {
+    "ticker": "NKE",
+    "company": "Nike",
+    "value": 15.75
    }
   ]
  },
@@ -179,11 +179,11 @@
   "as_of": "2026-11-06",
   "low52": 31.97,
   "high52": 69.14,
-  "range_pos": 16,
-  "below_high": 45.1,
-  "target_vs_price": -4.1,
-  "target_vs_fair": 51.1,
-  "above_low": 18.8
+  "range_pos": 3,
+  "below_high": 52.4,
+  "target_vs_price": 10.6,
+  "target_vs_fair": 48.9,
+  "above_low": 3.0
  },
  "summary": {
   "sentence": "The largest sportswear brand, rebuilding after product and distribution mistakes.",
@@ -514,8 +514,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "4.3%",
-      "threshold": "For reference; 10-year Treasury 5.10%",
+      "value": "5.0%",
+      "threshold": "For reference; 10-year Treasury 5.04%",
       "pass": null
      },
      {
@@ -555,20 +555,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "5.5%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "6.3%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "2.5%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "2.9%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "5.6%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "6.5%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      }
     ]
@@ -581,57 +581,57 @@
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 2,
+  "score": 3,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "18.2"
+   "value": "15.8"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "26.8"
+   "value": "23.2"
   },
   "three_numbers": {
-   "pe": "18.2",
-   "forward_pe": "29.4",
-   "peg": "5.88"
+   "pe": "15.8",
+   "forward_pe": "25.5",
+   "peg": "5.10"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "1.3"
+    "value": "1.1"
    },
    {
     "name": "EV/EBITDA",
-    "value": "12.1"
+    "value": "10.6"
    },
    {
     "name": "EV/EBIT",
-    "value": "14.3"
+    "value": "12.5"
    },
    {
     "name": "P/E",
-    "value": "18.2"
+    "value": "15.8"
    },
    {
     "name": "EV/FCF",
-    "value": "28.1"
+    "value": "24.6"
    },
    {
     "name": "P/FCF",
-    "value": "26.8"
+    "value": "23.2"
    },
    {
     "name": "P/B",
-    "value": "3.7"
+    "value": "3.2"
    }
   ],
-  "intrinsic_value_low": 20.8,
-  "intrinsic_value_high": 27.41,
-  "margin_of_safety_pct": -57.6,
-  "interesting_below": 16.87,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.0B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 1–7% for five years, fading to 3%; operating margin held at 9%; cost of capital 8.8%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 24.11,
+  "intrinsic_value_low": 21.09,
+  "intrinsic_value_high": 27.82,
+  "margin_of_safety_pct": -34.6,
+  "interesting_below": 17.12,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.0B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 1–7% for five years, fading to 3%; operating margin held at 9%; cost of capital 8.7%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 24.45,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -641,9 +641,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 24.68,
-    "high": 30.9,
-    "basis": "Sales grow 1–7% for five years, fading to 3%; operating margin held at 9%; cost of capital 8.8%. Cash added, debt subtracted."
+    "low": 25.25,
+    "high": 31.72,
+    "basis": "Sales grow 1–7% for five years, fading to 3%; operating margin held at 9%; cost of capital 8.7%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -656,17 +656,17 @@
    "roc": 18.9,
    "reinvestment": 21,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
+   "cost_of_equity": 9.5,
    "cost_of_debt": 4.9,
-   "debt_weight": 16,
-   "cost_of_capital": 8.8,
+   "debt_weight": 18,
+   "cost_of_capital": 8.7,
    "terminal_growth": 3.0,
-   "terminal_roc": 10.8,
+   "terminal_roc": 10.7,
    "revenue_now": "$45.9B",
    "revenue_year10": "$66.0B",
-   "low": 24.68,
-   "high": 30.9,
-   "implied_growth": 12.4,
+   "low": 25.25,
+   "high": 31.72,
+   "implied_growth": 8.0,
    "implied_note": null
   }
  },
@@ -689,7 +689,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$1.64 a share (4.3% yield)",
+     "value": "$1.64 a share (5.0% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -701,19 +701,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "14.3x three-year average earnings ($2.66); 18.2x trailing",
+     "value": "12.4x three-year average earnings ($2.66); 15.8x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": true
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 68; Graham number $22 vs price $38",
+     "value": "P/E × P/B = 51; Graham number $22 vs price $33",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 5.5% vs 10-year Treasury 5.10%",
+     "value": "Earnings yield 6.3% vs 10-year Treasury 5.04%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -731,7 +731,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $3.2B (net income + depreciation − capex) = 5.6% yield vs 10-year Treasury 5.10%",
+     "value": "Owner earnings $3.2B (net income + depreciation − capex) = 6.5% yield vs 10-year Treasury 5.04%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -797,13 +797,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 5.88",
+     "value": "PEG 5.10",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(-13% EPS growth + 4.3% yield) ÷ P/E 18.2 = -0.50",
+     "value": "(-13% EPS growth + 5.0% yield) ÷ P/E 15.8 = -0.54",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -905,13 +905,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -41% over 52 weeks",
+     "value": "Share price -48% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": true
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -58%",
+     "value": "Margin of safety -35%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -923,13 +923,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($27); 45% downside to the low case",
+     "value": "No upside even to the high-case value ($28); 36% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -27.8,
-   "downside_pct": 45.2
+   "upside_pct": -15.5,
+   "downside_pct": 36.0
   }
  },
  "rules_of_the_road": [

@@ -5,10 +5,10 @@
  "sector": "Energy",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-13",
+ "price_date": "2026-11-20",
  "currency": "USD",
- "price": 219.89,
- "market_cap": "$431.0B",
+ "price": 208.37,
+ "market_cap": "$408.4B",
  "verdict": "PASS",
  "overall_score": 53,
  "one_liner": "Fails the quality test (commodity-driven cash flows), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 7,
   "valuation": 1
  },
- "treasury_10y": 5.1,
+ "treasury_10y": 5.04,
  "profile": {
   "what": "Chevron is one of the largest integrated oil and gas companies, producing oil and gas worldwide (Permian Basin, Kazakhstan, Australia) and refining fuels. It acquired Hess in 2025, gaining a stake in Guyana's large oil discoveries.",
   "money": "Most profit comes from producing and selling crude oil and natural gas, so earnings rise and fall with oil prices. Refining and chemicals add profit that moves with fuel margins.",
@@ -30,37 +30,37 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 9.07,
+    "value": 8.63,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 9.07,
+    "sector_median": 8.63,
     "sector_n": 3
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 21.12,
+    "value": 20.02,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 18.9,
+    "sector_median": 18.08,
     "sector_n": 3
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 6.27,
+    "value": 6.61,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 6.17,
+    "sector_median": 6.58,
     "sector_n": 3
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 3.24,
+    "value": 3.42,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.51,
+    "sector_median": 2.68,
     "sector_n": 3
    }
   ],
@@ -69,17 +69,17 @@
    {
     "ticker": "XOM",
     "company": "Exxon Mobil",
-    "value": 9.21
+    "value": 8.66
    },
    {
     "ticker": "CVX",
     "company": "Chevron",
-    "value": 9.07
+    "value": 8.63
    },
    {
     "ticker": "COP",
     "company": "ConocoPhillips",
-    "value": 6.96
+    "value": 6.68
    }
   ]
  },
@@ -90,11 +90,11 @@
   "as_of": "2026-11-12",
   "low52": 146.49,
   "high52": 236.48,
-  "range_pos": 82,
-  "below_high": 7.0,
-  "target_vs_price": 10.3,
-  "target_vs_fair": 109.1,
-  "above_low": 50.1
+  "range_pos": 69,
+  "below_high": 11.9,
+  "target_vs_price": 16.4,
+  "target_vs_fair": 107.9,
+  "above_low": 42.2
  },
  "summary": {
   "sentence": "An integrated oil major with a strong balance sheet and new low-cost barrels.",
@@ -427,8 +427,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "3.2%",
-      "threshold": "For reference; 10-year Treasury 5.10%",
+      "value": "3.4%",
+      "threshold": "For reference; 10-year Treasury 5.04%",
       "pass": null
      },
      {
@@ -445,7 +445,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "2.3%",
+      "value": "2.4%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -468,20 +468,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "4.7%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "5.0%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "6.3%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "6.6%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "6.0%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "6.3%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      }
     ]
@@ -498,53 +498,53 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "21.1"
+   "value": "20.0"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "16.0"
+   "value": "15.1"
   },
   "three_numbers": {
-   "pe": "21.1",
-   "forward_pe": "11.6",
-   "peg": "0.58"
+   "pe": "20.0",
+   "forward_pe": "10.9",
+   "peg": "0.55"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "2.2"
+    "value": "2.1"
    },
    {
     "name": "EV/EBITDA",
-    "value": "9.1"
+    "value": "8.6"
    },
    {
     "name": "EV/EBIT",
-    "value": "16.9"
-   },
-   {
-    "name": "P/E",
-    "value": "21.1"
-   },
-   {
-    "name": "EV/FCF",
-    "value": "17.0"
-   },
-   {
-    "name": "P/FCF",
     "value": "16.0"
    },
    {
+    "name": "P/E",
+    "value": "20.0"
+   },
+   {
+    "name": "EV/FCF",
+    "value": "16.2"
+   },
+   {
+    "name": "P/FCF",
+    "value": "15.1"
+   },
+   {
     "name": "P/B",
-    "value": "2.2"
+    "value": "2.1"
    }
   ],
-  "intrinsic_value_low": 106.88,
-  "intrinsic_value_high": 125.0,
-  "margin_of_safety_pct": -89.7,
-  "interesting_below": 81.16,
+  "intrinsic_value_low": 107.47,
+  "intrinsic_value_high": 125.76,
+  "margin_of_safety_pct": -78.7,
+  "interesting_below": 81.63,
   "method": "Fair value is the average of two methods: (1) Owner cash flow: $18.2B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–5% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 115.94,
+  "fair_value": 116.62,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -554,8 +554,8 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 104.11,
-    "high": 103.65,
+    "low": 105.29,
+    "high": 105.18,
     "basis": "Sales grow 0–5% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.2%. Cash added, debt subtracted."
    }
   ],
@@ -569,7 +569,7 @@
    "roc": 8.2,
    "reinvestment": 24,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
+   "cost_of_equity": 9.5,
    "cost_of_debt": 4.9,
    "debt_weight": 8,
    "cost_of_capital": 9.2,
@@ -577,9 +577,9 @@
    "terminal_roc": 11.2,
    "revenue_now": "$209.4B",
    "revenue_year10": "$262.8B",
-   "low": 104.11,
-   "high": 103.65,
-   "implied_growth": 20.1,
+   "low": 105.29,
+   "high": 105.18,
+   "implied_growth": 18.9,
    "implied_note": null
   }
  },
@@ -602,7 +602,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$7.12 a share (3.2% yield)",
+     "value": "$7.12 a share (3.4% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -614,19 +614,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "23.8x three-year average earnings ($9.24); 21.1x trailing",
+     "value": "22.6x three-year average earnings ($9.24); 20.0x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 47; Graham number $153 vs price $220",
+     "value": "P/E × P/B = 42; Graham number $153 vs price $208",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 4.7% vs 10-year Treasury 5.10%",
+     "value": "Earnings yield 5.0% vs 10-year Treasury 5.04%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -644,7 +644,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $25.7B (net income + depreciation − capex) = 6.0% yield vs 10-year Treasury 5.10%",
+     "value": "Owner earnings $25.7B (net income + depreciation − capex) = 6.3% yield vs 10-year Treasury 5.04%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -710,13 +710,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 0.58",
+     "value": "PEG 0.55",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": true
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(-5% EPS growth + 3.2% yield) ÷ P/E 21.1 = -0.08",
+     "value": "(-5% EPS growth + 3.4% yield) ÷ P/E 20.0 = -0.08",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -818,13 +818,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +40% over 52 weeks",
+     "value": "Share price +39% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -90%",
+     "value": "Margin of safety -79%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -836,13 +836,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($125); 51% downside to the low case",
+     "value": "No upside even to the high-case value ($126); 48% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -43.2,
-   "downside_pct": 51.4
+   "upside_pct": -39.6,
+   "downside_pct": 48.4
   }
  },
  "rules_of_the_road": [

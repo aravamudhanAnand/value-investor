@@ -5,10 +5,10 @@
  "sector": "Communication services",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-13",
+ "price_date": "2026-11-20",
  "currency": "USD",
- "price": 22.18,
- "market_cap": "$149.5B",
+ "price": 22.31,
+ "market_cap": "$150.4B",
  "verdict": "PASS",
  "overall_score": 58,
  "one_liner": "Fails the quality test (weak financial health), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 2,
   "valuation": 9
  },
- "treasury_10y": 5.1,
+ "treasury_10y": 5.04,
  "profile": {
   "what": "AT&T is the third-largest US wireless carrier and the largest fibre broadband provider. It sold its media assets (WarnerMedia) in 2022 to concentrate on connectivity.",
   "money": "Monthly wireless plans make up most revenue, plus fibre internet and business services. Legacy copper phone lines and business voice are shrinking. Profit growth comes from fibre subscribers and cost cutting.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 11.92,
+    "value": 11.99,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 16.62,
+    "sector_median": 15.14,
     "sector_n": 8
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 8.74,
+    "value": 8.79,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 14.66,
+    "sector_median": 14.41,
     "sector_n": 8
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 8.3,
+    "value": 8.35,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 16.16,
+    "sector_median": 15.06,
     "sector_n": 8
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 6.95,
+    "value": 6.97,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 10.24,
+    "sector_median": 10.13,
     "sector_n": 8
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 5.0,
+    "value": 4.98,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.0,
+    "sector_median": 2.05,
     "sector_n": 8
    }
   ],
@@ -78,42 +78,42 @@
    {
     "ticker": "DIS",
     "company": "Walt Disney",
-    "value": 24.58
+    "value": 24.38
    },
    {
     "ticker": "META",
     "company": "Meta Platforms",
-    "value": 21.88
-   },
-   {
-    "ticker": "NFLX",
-    "company": "Netflix",
-    "value": 18.01
+    "value": 19.12
    },
    {
     "ticker": "TMUS",
     "company": "T-Mobile US",
-    "value": 17.81
+    "value": 17.36
+   },
+   {
+    "ticker": "NFLX",
+    "company": "Netflix",
+    "value": 16.44
    },
    {
     "ticker": "GOOGL",
     "company": "Alphabet",
-    "value": 15.44
+    "value": 13.85
    },
    {
     "ticker": "T",
     "company": "AT&T",
-    "value": 11.92
+    "value": 11.99
    },
    {
     "ticker": "VZ",
     "company": "Verizon",
-    "value": 11.83
+    "value": 11.86
    },
    {
     "ticker": "CMCSA",
     "company": "Comcast",
-    "value": 8.01
+    "value": 7.93
    }
   ]
  },
@@ -124,11 +124,11 @@
   "as_of": "2026-10-30",
   "low52": 19.89,
   "high52": 29.44,
-  "range_pos": 24,
-  "below_high": 24.7,
-  "target_vs_price": 25.0,
-  "target_vs_fair": -19.9,
-  "above_low": 11.5
+  "range_pos": 25,
+  "below_high": 24.2,
+  "target_vs_price": 24.2,
+  "target_vs_fair": -20.6,
+  "above_low": 12.2
  },
  "summary": {
   "sentence": "A slimmed-down carrier and fibre builder focused on paying down debt.",
@@ -463,7 +463,7 @@
      {
       "name": "Dividend yield",
       "value": "5.0%",
-      "threshold": "For reference; 10-year Treasury 5.10%",
+      "threshold": "For reference; 10-year Treasury 5.04%",
       "pass": null
      },
      {
@@ -503,20 +503,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "8.4%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "8.3%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "12.0%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
       "value": "4.9%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      }
     ]
@@ -533,15 +533,15 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "11.9"
+   "value": "12.0"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
    "value": "8.3"
   },
   "three_numbers": {
-   "pe": "11.9",
-   "forward_pe": "8.7",
+   "pe": "12.0",
+   "forward_pe": "8.8",
    "peg": "0.84"
   },
   "multiples": [
@@ -559,11 +559,11 @@
    },
    {
     "name": "P/E",
-    "value": "11.9"
+    "value": "12.0"
    },
    {
     "name": "EV/FCF",
-    "value": "17.7"
+    "value": "17.8"
    },
    {
     "name": "P/FCF",
@@ -574,12 +574,12 @@
     "value": "1.2"
    }
   ],
-  "intrinsic_value_low": 31.3,
-  "intrinsic_value_high": 37.89,
-  "margin_of_safety_pct": 35.9,
-  "interesting_below": 24.22,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $19.0B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–4% for five years, fading to 3%; operating margin held at 23%; cost of capital 6.8%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 34.6,
+  "intrinsic_value_low": 31.56,
+  "intrinsic_value_high": 38.22,
+  "margin_of_safety_pct": 36.1,
+  "interesting_below": 24.42,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $19.0B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–4% for five years, fading to 3%; operating margin held at 23%; cost of capital 6.7%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
+  "fair_value": 34.89,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -589,9 +589,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 29.34,
-    "high": 33.88,
-    "basis": "Sales grow 0–4% for five years, fading to 3%; operating margin held at 23%; cost of capital 6.8%. Cash added, debt subtracted."
+    "low": 29.85,
+    "high": 34.53,
+    "basis": "Sales grow 0–4% for five years, fading to 3%; operating margin held at 23%; cost of capital 6.7%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -607,14 +607,14 @@
    "cost_of_equity": 8.9,
    "cost_of_debt": 4.9,
    "debt_weight": 55,
-   "cost_of_capital": 6.8,
+   "cost_of_capital": 6.7,
    "terminal_growth": 3.0,
-   "terminal_roc": 8.8,
+   "terminal_roc": 8.7,
    "revenue_now": "$128.8B",
    "revenue_year10": "$151.0B",
-   "low": 29.34,
-   "high": 33.88,
-   "implied_growth": -2.6,
+   "low": 29.85,
+   "high": 34.53,
+   "implied_growth": -2.7,
    "implied_note": null
   }
  },
@@ -649,7 +649,7 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "10.2x three-year average earnings ($2.17); 11.9x trailing",
+     "value": "10.3x three-year average earnings ($2.17); 12.0x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": true
     },
@@ -661,7 +661,7 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 8.4% vs 10-year Treasury 5.10%",
+     "value": "Earnings yield 8.3% vs 10-year Treasury 5.04%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -679,7 +679,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $7.4B (net income + depreciation − capex) = 4.9% yield vs 10-year Treasury 5.10%",
+     "value": "Owner earnings $7.4B (net income + depreciation − capex) = 4.9% yield vs 10-year Treasury 5.04%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -751,7 +751,7 @@
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(3% EPS growth + 5.0% yield) ÷ P/E 11.9 = 0.66",
+     "value": "(3% EPS growth + 5.0% yield) ÷ P/E 12.0 = 0.65",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -854,7 +854,7 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -13% over 52 weeks",
+     "value": "Share price -14% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
@@ -877,7 +877,7 @@
      "pass": true
     }
    ],
-   "upside_pct": 70.9,
+   "upside_pct": 71.3,
    "downside_pct": 0.0
   }
  },

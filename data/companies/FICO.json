@@ -5,12 +5,12 @@
  "sector": "Technology",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-13",
+ "price_date": "2026-11-20",
  "currency": "USD",
- "price": 720.19,
- "market_cap": "$15.6B",
+ "price": 694.31,
+ "market_cap": "$15.0B",
  "verdict": "PASS",
- "overall_score": 59,
+ "overall_score": 61,
  "one_liner": "Fails the quality test (its best days look to be behind it), so price does not matter.",
  "scores": {
   "meaning": 8,
@@ -18,9 +18,9 @@
   "industry": 5,
   "management": 6,
   "financial_health": 8,
-  "valuation": 3
+  "valuation": 4
  },
- "treasury_10y": 5.1,
+ "treasury_10y": 5.04,
  "profile": {
   "what": "Fair Isaac is the company behind the FICO Score, the credit score most widely used by US lenders, and a provider of decision-management software to banks.",
   "money": "It receives a royalty whenever a credit bureau sells a FICO Score to a lender, at very high margins. Software is sold on subscription.",
@@ -30,37 +30,37 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 20.89,
+    "value": 20.14,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 34.13,
+    "sector_median": 30.99,
     "sector_n": 40
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 15.69,
+    "value": 15.12,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 19.94,
+    "sector_median": 18.8,
     "sector_n": 29
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 15.62,
+    "value": 15.06,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 26.42,
+    "sector_median": 22.75,
     "sector_n": 26
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 16.59,
+    "value": 16.15,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 25.58,
+    "sector_median": 22.12,
     "sector_n": 41
    },
    {
@@ -69,7 +69,7 @@
     "value": 0.0,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 0.73,
+    "sector_median": 0.8,
     "sector_n": 39
    }
   ],
@@ -78,137 +78,137 @@
    {
     "ticker": "PANW",
     "company": "Palo Alto Networks",
-    "value": 805.6
+    "value": 858.3
    },
    {
     "ticker": "SNPS",
     "company": "Synopsys",
-    "value": 80.71
+    "value": 70.24
    },
    {
     "ticker": "NOW",
     "company": "ServiceNow",
-    "value": 73.56
+    "value": 63.03
    },
    {
     "ticker": "CDNS",
     "company": "Cadence Design Systems",
-    "value": 64.22
+    "value": 55.98
    },
    {
     "ticker": "ANET",
     "company": "Arista Networks",
-    "value": 52.89
-   },
-   {
-    "ticker": "AVGO",
-    "company": "Broadcom",
-    "value": 44.32
+    "value": 44.94
    },
    {
     "ticker": "MSI",
     "company": "Motorola Solutions",
-    "value": 41.83
+    "value": 40.96
    },
    {
     "ticker": "FTNT",
     "company": "Fortinet",
-    "value": 41.58
+    "value": 40.71
    },
    {
-    "ticker": "KEYS",
-    "company": "Keysight Technologies",
-    "value": 40.89
-   },
-   {
-    "ticker": "WDAY",
-    "company": "Workday",
-    "value": 40.42
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "value": 38.88
    },
    {
     "ticker": "AAPL",
     "company": "Apple",
-    "value": 39.67
+    "value": 38.15
+   },
+   {
+    "ticker": "KEYS",
+    "company": "Keysight Technologies",
+    "value": 35.92
+   },
+   {
+    "ticker": "WDAY",
+    "company": "Workday",
+    "value": 35.91
    },
    {
     "ticker": "ADSK",
     "company": "Autodesk",
-    "value": 34.25
+    "value": 31.67
    },
    {
     "ticker": "APH",
     "company": "Amphenol",
-    "value": 34.01
+    "value": 30.31
    },
    {
     "ticker": "CSCO",
     "company": "Cisco Systems",
-    "value": 28.72
+    "value": 27.22
    },
    {
     "ticker": "MSFT",
     "company": "Microsoft",
-    "value": 27.36
-   },
-   {
-    "ticker": "TEL",
-    "company": "TE Connectivity",
-    "value": 21.19
-   },
-   {
-    "ticker": "IBM",
-    "company": "IBM",
-    "value": 21.09
+    "value": 25.3
    },
    {
     "ticker": "FICO",
     "company": "Fair Isaac",
-    "value": 20.89
+    "value": 20.14
    },
    {
-    "ticker": "INTU",
-    "company": "Intuit",
-    "value": 20.76
+    "ticker": "TEL",
+    "company": "TE Connectivity",
+    "value": 19.59
    },
    {
-    "ticker": "NVDA",
-    "company": "NVIDIA",
-    "value": 20.59
-   },
-   {
-    "ticker": "CRM",
-    "company": "Salesforce",
-    "value": 20.19
-   },
-   {
-    "ticker": "DELL",
-    "company": "Dell Technologies",
-    "value": 20.1
+    "ticker": "IBM",
+    "company": "IBM",
+    "value": 19.15
    },
    {
     "ticker": "CDW",
     "company": "CDW",
-    "value": 20.03
-   },
-   {
-    "ticker": "ORCL",
-    "company": "Oracle",
-    "value": 19.65
+    "value": 18.88
    },
    {
     "ticker": "ROP",
     "company": "Roper Technologies",
-    "value": 19.1
+    "value": 18.3
+   },
+   {
+    "ticker": "CRM",
+    "company": "Salesforce",
+    "value": 16.74
+   },
+   {
+    "ticker": "INTU",
+    "company": "Intuit",
+    "value": 16.43
    },
    {
     "ticker": "ACN",
     "company": "Accenture",
-    "value": 18.47
+    "value": 16.31
+   },
+   {
+    "ticker": "DELL",
+    "company": "Dell Technologies",
+    "value": 16.22
+   },
+   {
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "value": 15.87
+   },
+   {
+    "ticker": "ORCL",
+    "company": "Oracle",
+    "value": 15.86
    },
    {
     "ticker": "ADBE",
     "company": "Adobe",
-    "value": 13.56
+    "value": 12.15
    }
   ]
  },
@@ -219,11 +219,11 @@
   "as_of": "2026-11-09",
   "low52": 586.05,
   "high52": 1858.91,
-  "range_pos": 11,
-  "below_high": 61.3,
-  "target_vs_price": 14.1,
-  "target_vs_fair": 52.0,
-  "above_low": 22.9
+  "range_pos": 9,
+  "below_high": 62.6,
+  "target_vs_price": 18.4,
+  "target_vs_fair": 50.3,
+  "above_low": 18.5
  },
  "summary": {
   "sentence": "The credit-score standard whose pricing power regulators have set out to break.",
@@ -556,7 +556,7 @@
      {
       "name": "Dividend yield",
       "value": "0.0%",
-      "threshold": "For reference; 10-year Treasury 5.10%",
+      "threshold": "For reference; 10-year Treasury 5.04%",
       "pass": null
      },
      {
@@ -573,7 +573,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "23.8%",
+      "value": "24.7%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -596,20 +596,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "4.8%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "5.0%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "5.3%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "5.5%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "5.3%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "5.5%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": true
      }
     ]
@@ -622,57 +622,57 @@
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 3,
+  "score": 4,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "20.9"
+   "value": "20.1"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "15.6"
+   "value": "15.1"
   },
   "three_numbers": {
-   "pe": "20.9",
-   "forward_pe": "15.7",
-   "peg": "0.99"
+   "pe": "20.1",
+   "forward_pe": "15.1",
+   "peg": "0.96"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "8.7"
+    "value": "8.5"
    },
    {
     "name": "EV/EBITDA",
-    "value": "16.6"
+    "value": "16.1"
    },
    {
     "name": "EV/EBIT",
-    "value": "16.7"
+    "value": "16.3"
    },
    {
     "name": "P/E",
-    "value": "20.9"
+    "value": "20.1"
    },
    {
     "name": "EV/FCF",
-    "value": "21.0"
+    "value": "20.4"
    },
    {
     "name": "P/FCF",
-    "value": "15.6"
+    "value": "15.1"
    },
    {
     "name": "P/B",
     "value": "n/a"
    }
   ],
-  "intrinsic_value_low": 439.15,
-  "intrinsic_value_high": 642.09,
-  "margin_of_safety_pct": -33.2,
-  "interesting_below": 378.44,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $544M a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 52%; cost of capital 8.4%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 540.62,
+  "intrinsic_value_low": 444.27,
+  "intrinsic_value_high": 649.5,
+  "margin_of_safety_pct": -27.0,
+  "interesting_below": 382.82,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $544M a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 52%; cost of capital 8.3%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 546.89,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -682,9 +682,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 481.15,
-    "high": 723.75,
-    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 52%; cost of capital 8.4%. Cash added, debt subtracted."
+    "low": 491.39,
+    "high": 738.58,
+    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 52%; cost of capital 8.3%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -697,17 +697,17 @@
    "roc": 40.0,
    "reinvestment": 20,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
+   "cost_of_equity": 9.5,
    "cost_of_debt": 4.9,
-   "debt_weight": 26,
-   "cost_of_capital": 8.4,
+   "debt_weight": 27,
+   "cost_of_capital": 8.3,
    "terminal_growth": 3.0,
-   "terminal_roc": 10.4,
+   "terminal_roc": 10.3,
    "revenue_now": "$2.4B",
    "revenue_year10": "$4.5B",
-   "low": 481.15,
-   "high": 723.75,
-   "implied_growth": 10.9,
+   "low": 491.39,
+   "high": 738.58,
+   "implied_growth": 10.0,
    "implied_note": null
   }
  },
@@ -742,7 +742,7 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "33.8x three-year average earnings ($21.31); 20.9x trailing",
+     "value": "32.6x three-year average earnings ($21.31); 20.1x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
@@ -754,7 +754,7 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 4.8% vs 10-year Treasury 5.10%",
+     "value": "Earnings yield 5.0% vs 10-year Treasury 5.04%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -772,7 +772,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $826M (net income + depreciation − capex) = 5.3% yield vs 10-year Treasury 5.10%",
+     "value": "Owner earnings $826M (net income + depreciation − capex) = 5.5% yield vs 10-year Treasury 5.04%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -838,13 +838,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 0.99",
+     "value": "PEG 0.96",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": true
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(19% EPS growth + 0.0% yield) ÷ P/E 20.9 = 0.89",
+     "value": "(19% EPS growth + 0.0% yield) ÷ P/E 20.1 = 0.92",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -946,13 +946,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -59% over 52 weeks",
+     "value": "Share price -61% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": true
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -33%",
+     "value": "Margin of safety -27%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -964,13 +964,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($642); 39% downside to the low case",
+     "value": "No upside even to the high-case value ($650); 36% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -10.8,
-   "downside_pct": 39.0
+   "upside_pct": -6.5,
+   "downside_pct": 36.0
   }
  },
  "rules_of_the_road": [

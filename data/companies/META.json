@@ -5,22 +5,22 @@
  "sector": "Communication services",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-13",
+ "price_date": "2026-11-20",
  "currency": "USD",
- "price": 641.69,
- "market_cap": "$1.64T",
+ "price": 560.84,
+ "market_cap": "$1.44T",
  "verdict": "WATCHLIST",
- "overall_score": 71,
- "one_liner": "A wide-moat business worth owning, but it trades at 1.2x fair value. Interesting below about $369.",
+ "overall_score": 73,
+ "one_liner": "A wide-moat business worth owning, but it trades at 1.1x fair value. Interesting below about $372.",
  "scores": {
   "meaning": 8,
   "moat": 9,
   "industry": 6,
   "management": 7,
   "financial_health": 8,
-  "valuation": 4
+  "valuation": 5
  },
- "treasury_10y": 5.1,
+ "treasury_10y": 5.04,
  "profile": {
   "what": "Meta owns Facebook, Instagram, WhatsApp and Messenger, used by more than three billion people a day. It is spending heavily on AI models and data centres and on Reality Labs (virtual-reality headsets and smart glasses).",
   "money": "Almost entirely advertising: about 98% of 2025 revenue. Businesses buy ads targeted by Meta's AI ranking systems. Revenue grows with the number of ads shown and the price per ad. Reality Labs loses more than $15 billion a year.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 21.88,
+    "value": 19.12,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 16.62,
+    "sector_median": 15.14,
     "sector_n": 8
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 19.48,
+    "value": 17.02,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 14.66,
+    "sector_median": 14.41,
     "sector_n": 8
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 57.34,
+    "value": 50.11,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 16.16,
+    "sector_median": 15.06,
     "sector_n": 8
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 14.42,
+    "value": 12.64,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 10.24,
+    "sector_median": 10.13,
     "sector_n": 8
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 0.33,
+    "value": 0.37,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.0,
+    "sector_median": 2.05,
     "sector_n": 8
    }
   ],
@@ -78,42 +78,42 @@
    {
     "ticker": "DIS",
     "company": "Walt Disney",
-    "value": 24.58
+    "value": 24.38
    },
    {
     "ticker": "META",
     "company": "Meta Platforms",
-    "value": 21.88
-   },
-   {
-    "ticker": "NFLX",
-    "company": "Netflix",
-    "value": 18.01
+    "value": 19.12
    },
    {
     "ticker": "TMUS",
     "company": "T-Mobile US",
-    "value": 17.81
+    "value": 17.36
+   },
+   {
+    "ticker": "NFLX",
+    "company": "Netflix",
+    "value": 16.44
    },
    {
     "ticker": "GOOGL",
     "company": "Alphabet",
-    "value": 15.44
+    "value": 13.85
    },
    {
     "ticker": "T",
     "company": "AT&T",
-    "value": 11.92
+    "value": 11.99
    },
    {
     "ticker": "VZ",
     "company": "Verizon",
-    "value": 11.83
+    "value": 11.86
    },
    {
     "ticker": "CMCSA",
     "company": "Comcast",
-    "value": 8.01
+    "value": 7.93
    }
   ]
  },
@@ -124,11 +124,11 @@
   "as_of": "2026-11-13",
   "low52": 520.26,
   "high52": 779.82,
-  "range_pos": 47,
-  "below_high": 17.7,
-  "target_vs_price": 32.5,
-  "target_vs_fair": 61.2,
-  "above_low": 23.3
+  "range_pos": 16,
+  "below_high": 28.1,
+  "target_vs_price": 51.6,
+  "target_vs_fair": 60.0,
+  "above_low": 7.8
  },
  "summary": {
   "sentence": "A hugely profitable advertising business funding one of the largest AI spending programmes anywhere.",
@@ -458,8 +458,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "0.3%",
-      "threshold": "For reference; 10-year Treasury 5.10%",
+      "value": "0.4%",
+      "threshold": "For reference; 10-year Treasury 5.04%",
       "pass": null
      },
      {
@@ -476,7 +476,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "1.0%",
+      "value": "1.2%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -499,83 +499,83 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "4.6%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
-      "pass": false
+      "value": "5.2%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
+      "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "0.1%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
       "value": "-0.3%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      }
     ]
    }
   ],
   "ratio_summary": {
-   "passed": 21,
+   "passed": 22,
    "total": 28
   },
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 4,
+  "score": 5,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "21.9"
+   "value": "19.1"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "57.3"
+   "value": "50.1"
   },
   "three_numbers": {
-   "pe": "21.9",
-   "forward_pe": "19.5",
-   "peg": "1.01"
+   "pe": "19.1",
+   "forward_pe": "17.0",
+   "peg": "0.88"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "6.9"
+    "value": "6.1"
    },
    {
     "name": "EV/EBITDA",
-    "value": "14.4"
+    "value": "12.6"
    },
    {
     "name": "EV/EBIT",
-    "value": "18.4"
+    "value": "16.1"
    },
    {
     "name": "P/E",
-    "value": "21.9"
+    "value": "19.1"
    },
    {
     "name": "EV/FCF",
-    "value": "58.5"
+    "value": "51.2"
    },
    {
     "name": "P/FCF",
-    "value": "57.3"
+    "value": "50.1"
    },
    {
     "name": "P/B",
-    "value": "6.0"
+    "value": "5.3"
    }
   ],
-  "intrinsic_value_low": 446.44,
-  "intrinsic_value_high": 608.01,
-  "margin_of_safety_pct": -21.7,
-  "interesting_below": 369.06,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow, capex held at depreciation: $68.0B a year: operating cash flow less depreciation and stock-based pay (median of the last three fiscal years and TTM). Capex is running at 4.2x depreciation, so most of it is expansion, not upkeep. (2) Damodaran: cash flow to the firm: Sales grow 7–13% for five years, fading to 3%; operating margin held at 38%; cost of capital 9.3%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 527.22,
+  "intrinsic_value_low": 449.81,
+  "intrinsic_value_high": 612.86,
+  "margin_of_safety_pct": -5.6,
+  "interesting_below": 371.93,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow, capex held at depreciation: $68.0B a year: operating cash flow less depreciation and stock-based pay (median of the last three fiscal years and TTM). Capex is running at 4.2x depreciation, so most of it is expansion, not upkeep. (2) Damodaran: cash flow to the firm: Sales grow 7–13% for five years, fading to 3%; operating margin held at 38%; cost of capital 9.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 531.34,
   "methods": [
    {
     "name": "Owner cash flow, capex held at depreciation",
@@ -585,9 +585,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 422.97,
-    "high": 553.74,
-    "basis": "Sales grow 7–13% for five years, fading to 3%; operating margin held at 38%; cost of capital 9.3%. Cash added, debt subtracted."
+    "low": 429.73,
+    "high": 563.43,
+    "basis": "Sales grow 7–13% for five years, fading to 3%; operating margin held at 38%; cost of capital 9.2%. Cash added, debt subtracted."
    }
   ],
   "stress_case": {
@@ -604,23 +604,23 @@
    "roc": 29.6,
    "reinvestment": 34,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
+   "cost_of_equity": 9.5,
    "cost_of_debt": 4.9,
    "debt_weight": 7,
-   "cost_of_capital": 9.3,
+   "cost_of_capital": 9.2,
    "terminal_growth": 3.0,
-   "terminal_roc": 14.3,
+   "terminal_roc": 14.2,
    "revenue_now": "$241.6B",
    "revenue_year10": "$515.4B",
-   "low": 422.97,
-   "high": 553.74,
-   "implied_growth": 16.3,
+   "low": 429.73,
+   "high": 563.43,
+   "implied_growth": 12.9,
    "implied_note": null
   }
  },
  "lenses": {
   "graham": {
-   "passed": 4,
+   "passed": 5,
    "total": 8,
    "tests": [
     {
@@ -637,7 +637,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$2.10 a share (0.3% yield)",
+     "value": "$2.10 a share (0.4% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -649,21 +649,21 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "30.9x three-year average earnings ($20.74); 21.9x trailing",
+     "value": "27.0x three-year average earnings ($20.74); 19.1x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 132; Graham number $265 vs price $642",
+     "value": "P/E × P/B = 101; Graham number $265 vs price $561",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 4.6% vs 10-year Treasury 5.10%",
+     "value": "Earnings yield 5.2% vs 10-year Treasury 5.04%",
      "threshold": "Earnings yield ≥ Treasury yield",
-     "pass": false
+     "pass": true
     },
     {
      "name": "No financial distress",
@@ -679,7 +679,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings -$4.3B (net income + depreciation − capex) = -0.3% yield vs 10-year Treasury 5.10%",
+     "value": "Owner earnings -$4.3B (net income + depreciation − capex) = -0.3% yield vs 10-year Treasury 5.04%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -728,8 +728,8 @@
    ]
   },
   "lynch": {
-   "passed": 4,
-   "total": 6,
+   "passed": 5,
+   "total": 7,
    "tests": [
     {
      "name": "The two-minute drill",
@@ -745,13 +745,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 1.01",
+     "value": "PEG 0.88",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
-     "pass": null
+     "pass": true
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(14% EPS growth + 0.3% yield) ÷ P/E 21.9 = 0.67",
+     "value": "(14% EPS growth + 0.4% yield) ÷ P/E 19.1 = 0.77",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -853,13 +853,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +5% over 52 weeks",
+     "value": "Share price -6% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -22%",
+     "value": "Margin of safety -6%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -871,13 +871,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($608); 30% downside to the low case",
+     "value": "9% upside to the high case vs 20% downside to the low case (0.5 to 1)",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -5.2,
-   "downside_pct": 30.4
+   "upside_pct": 9.3,
+   "downside_pct": 19.8
   }
  },
  "rules_of_the_road": [

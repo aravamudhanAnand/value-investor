@@ -5,13 +5,13 @@
  "sector": "Financials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-13",
+ "price_date": "2026-11-20",
  "currency": "USD",
- "price": 317.97,
- "market_cap": "$113.8B",
+ "price": 307.56,
+ "market_cap": "$110.1B",
  "verdict": "WATCHLIST",
  "overall_score": 72,
- "one_liner": "A wide-moat business worth owning, but it trades at 2.1x fair value. Interesting below about $107.",
+ "one_liner": "A wide-moat business worth owning, but it trades at 2.0x fair value. Interesting below about $108.",
  "scores": {
   "meaning": 9,
   "moat": 9,
@@ -20,7 +20,7 @@
   "financial_health": 9,
   "valuation": 1
  },
- "treasury_10y": 5.1,
+ "treasury_10y": 5.04,
  "profile": {
   "what": "CME Group operates the world's largest futures and options exchanges, including the Chicago Mercantile Exchange, CBOT, NYMEX and COMEX. Its contracts are the benchmarks for US interest rates, stock indices, oil, gold and grains.",
   "money": "It charges a fee for every contract traded and cleared, and sells market data. Volumes rise when markets are volatile and when more debt needs hedging. Costs are largely fixed, so margins are very high.",
@@ -30,100 +30,100 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 26.08,
+    "value": 25.23,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 15.5,
+    "sector_median": 14.88,
     "sector_n": 24
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 24.56,
+    "value": 23.76,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 24.46,
+    "sector_median": 23.19,
     "sector_n": 10
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 26.28,
+    "value": 25.42,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 27.84,
+    "sector_median": 26.22,
     "sector_n": 10
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 23.35,
+    "value": 22.59,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 20.48,
+    "sector_median": 19.24,
     "sector_n": 10
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 3.57,
+    "value": 3.69,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.31,
+    "sector_median": 1.38,
     "sector_n": 24
    }
   ],
   "peer_group": "Financials · established operating business",
   "peers": [
    {
-    "ticker": "MSCI",
-    "company": "MSCI",
-    "value": 34.86
-   },
-   {
     "ticker": "V",
     "company": "Visa",
-    "value": 34.84
+    "value": 32.89
    },
    {
     "ticker": "MA",
     "company": "Mastercard",
-    "value": 34.6
+    "value": 32.74
+   },
+   {
+    "ticker": "MSCI",
+    "company": "MSCI",
+    "value": 32.33
    },
    {
     "ticker": "MCO",
     "company": "Moody's",
-    "value": 31.04
+    "value": 28.52
    },
    {
     "ticker": "SPGI",
     "company": "S&P Global",
-    "value": 28.17
-   },
-   {
-    "ticker": "BLK",
-    "company": "BlackRock",
-    "value": 27.81
+    "value": 26.15
    },
    {
     "ticker": "CME",
     "company": "CME Group",
-    "value": 26.08
+    "value": 25.23
+   },
+   {
+    "ticker": "BLK",
+    "company": "BlackRock",
+    "value": 25.05
    },
    {
     "ticker": "ICE",
     "company": "Intercontinental Exchange",
-    "value": 25.21
+    "value": 24.01
    },
    {
     "ticker": "AON",
     "company": "Aon",
-    "value": 18.64
+    "value": 18.35
    },
    {
     "ticker": "PYPL",
     "company": "PayPal",
-    "value": 11.27
+    "value": 10.13
    }
   ]
  },
@@ -134,11 +134,11 @@
   "as_of": "2026-11-13",
   "low52": 218.31,
   "high52": 329.16,
-  "range_pos": 90,
-  "below_high": 3.4,
-  "target_vs_price": -0.3,
-  "target_vs_fair": 107.2,
-  "above_low": 45.7
+  "range_pos": 81,
+  "below_high": 6.6,
+  "target_vs_price": 3.1,
+  "target_vs_fair": 106.1,
+  "above_low": 40.9
  },
  "summary": {
   "sentence": "The dominant futures exchange: a near-monopoly that pays out almost everything it earns.",
@@ -472,8 +472,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "3.6%",
-      "threshold": "For reference; 10-year Treasury 5.10%",
+      "value": "3.7%",
+      "threshold": "For reference; 10-year Treasury 5.04%",
       "pass": null
      },
      {
@@ -490,7 +490,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "1.8%",
+      "value": "1.9%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -513,20 +513,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "3.8%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "4.0%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "3.7%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "3.8%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "4.1%",
-      "threshold": "≥ 10-year Treasury (5.10%)",
+      "value": "4.2%",
+      "threshold": "≥ 10-year Treasury (5.04%)",
       "pass": false
      }
     ]
@@ -543,53 +543,53 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "26.1"
+   "value": "25.2"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "26.3"
+   "value": "25.4"
   },
   "three_numbers": {
-   "pe": "26.1",
-   "forward_pe": "24.6",
-   "peg": "3.44"
+   "pe": "25.2",
+   "forward_pe": "23.8",
+   "peg": "3.33"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "16.6"
+    "value": "16.0"
    },
    {
     "name": "EV/EBITDA",
-    "value": "23.3"
+    "value": "22.6"
    },
    {
     "name": "EV/EBIT",
-    "value": "25.0"
+    "value": "24.2"
    },
    {
     "name": "P/E",
-    "value": "26.1"
+    "value": "25.2"
    },
    {
     "name": "EV/FCF",
-    "value": "26.6"
+    "value": "25.8"
    },
    {
     "name": "P/FCF",
-    "value": "26.3"
+    "value": "25.4"
    },
    {
     "name": "P/B",
-    "value": "4.3"
+    "value": "4.1"
    }
   ],
-  "intrinsic_value_low": 133.1,
-  "intrinsic_value_high": 172.94,
-  "margin_of_safety_pct": -107.8,
-  "interesting_below": 107.11,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $3.8B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 2–8% for five years, fading to 3%; operating margin held at 66%; cost of capital 8.8%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 153.02,
+  "intrinsic_value_low": 133.75,
+  "intrinsic_value_high": 173.87,
+  "margin_of_safety_pct": -100.0,
+  "interesting_below": 107.67,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $3.8B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 2–8% for five years, fading to 3%; operating margin held at 66%; cost of capital 8.7%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 153.81,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -599,9 +599,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 125.25,
-    "high": 146.71,
-    "basis": "Sales grow 2–8% for five years, fading to 3%; operating margin held at 66%; cost of capital 8.8%. Cash added, debt subtracted."
+    "low": 126.56,
+    "high": 148.57,
+    "basis": "Sales grow 2–8% for five years, fading to 3%; operating margin held at 66%; cost of capital 8.7%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -617,14 +617,14 @@
    "cost_of_equity": 8.9,
    "cost_of_debt": 4.9,
    "debt_weight": 3,
-   "cost_of_capital": 8.8,
+   "cost_of_capital": 8.7,
    "terminal_growth": 3.0,
-   "terminal_roc": 13.8,
+   "terminal_roc": 13.7,
    "revenue_now": "$7.0B",
    "revenue_year10": "$10.7B",
-   "low": 125.25,
-   "high": 146.71,
-   "implied_growth": 23.7,
+   "low": 126.56,
+   "high": 148.57,
+   "implied_growth": 22.8,
    "implied_note": null
   }
  },
@@ -647,7 +647,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$11.35 a share (3.6% yield)",
+     "value": "$11.35 a share (3.7% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -659,19 +659,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "32.1x three-year average earnings ($9.90); 26.1x trailing",
+     "value": "31.1x three-year average earnings ($9.90); 25.2x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 112; Graham number $143 vs price $318",
+     "value": "P/E × P/B = 105; Graham number $143 vs price $308",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 3.8% vs 10-year Treasury 5.10%",
+     "value": "Earnings yield 4.0% vs 10-year Treasury 5.04%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -689,7 +689,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $4.6B (net income + depreciation − capex) = 4.1% yield vs 10-year Treasury 5.10%",
+     "value": "Owner earnings $4.6B (net income + depreciation − capex) = 4.2% yield vs 10-year Treasury 5.04%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -755,13 +755,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 3.44",
+     "value": "PEG 3.33",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(11% EPS growth + 3.6% yield) ÷ P/E 26.1 = 0.57",
+     "value": "(11% EPS growth + 3.7% yield) ÷ P/E 25.2 = 0.59",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -863,13 +863,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +12% over 52 weeks",
+     "value": "Share price +13% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -108%",
+     "value": "Margin of safety -100%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -881,13 +881,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($173); 58% downside to the low case",
+     "value": "No upside even to the high-case value ($174); 57% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -45.6,
-   "downside_pct": 58.1
+   "upside_pct": -43.5,
+   "downside_pct": 56.5
   }
  },
  "rules_of_the_road": [
