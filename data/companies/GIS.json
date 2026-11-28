@@ -5,10 +5,10 @@
  "sector": "Consumer staples",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 35.74,
- "market_cap": "$19.1B",
+ "price": 35.85,
+ "market_cap": "$19.2B",
  "verdict": "PASS",
  "overall_score": 61,
  "one_liner": "Fails the quality test (weak financial health, its best days look to be behind it), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 2,
   "valuation": 8
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "General Mills is a packaged-food company whose brands include Cheerios, Pillsbury, Betty Crocker, Old El Paso, Nature Valley, Häagen-Dazs and Blue Buffalo pet food.",
   "money": "It sells to grocers, mass retailers and food-service customers. North American retail provides most of the profit.",
@@ -33,43 +33,43 @@
     "value": null,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 24.9,
+    "sector_median": 25.5,
     "sector_n": 18
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 11.52,
+    "value": 11.56,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 19.07,
+    "sector_median": 19.86,
     "sector_n": 19
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 12.33,
+    "value": 12.37,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 20.39,
+    "sector_median": 21.13,
     "sector_n": 19
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 9.44,
+    "value": 9.46,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 15.9,
+    "sector_median": 16.59,
     "sector_n": 19
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 6.83,
+    "value": 6.81,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.8,
+    "sector_median": 2.64,
     "sector_n": 19
    }
   ],
@@ -78,92 +78,92 @@
    {
     "ticker": "COST",
     "company": "Costco",
-    "value": 53.09
+    "value": 52.88
    },
    {
     "ticker": "WMT",
     "company": "Walmart",
-    "value": 46.36
-   },
-   {
-    "ticker": "MNST",
-    "company": "Monster Beverage",
-    "value": 40.45
+    "value": 48.24
    },
    {
     "ticker": "KR",
     "company": "The Kroger Co.",
-    "value": 39.79
+    "value": 40.33
+   },
+   {
+    "ticker": "MNST",
+    "company": "Monster Beverage",
+    "value": 39.44
    },
    {
     "ticker": "CL",
     "company": "Colgate-Palmolive",
-    "value": 39.02
+    "value": 39.43
    },
    {
     "ticker": "CHD",
     "company": "Church & Dwight",
-    "value": 35.64
+    "value": 36.21
    },
    {
     "ticker": "KO",
     "company": "Coca-Cola",
-    "value": 28.61
+    "value": 28.73
    },
    {
     "ticker": "PM",
     "company": "Philip Morris International",
-    "value": 26.87
+    "value": 27.42
    },
    {
     "ticker": "PG",
     "company": "Procter & Gamble",
-    "value": 25.51
-   },
-   {
-    "ticker": "MDLZ",
-    "company": "Mondelez International",
-    "value": 24.28
+    "value": 26.03
    },
    {
     "ticker": "HSY",
     "company": "The Hershey Company",
-    "value": 23.97
+    "value": 24.97
+   },
+   {
+    "ticker": "MDLZ",
+    "company": "Mondelez International",
+    "value": 24.82
    },
    {
     "ticker": "CLX",
     "company": "The Clorox Company",
-    "value": 21.77
+    "value": 23.13
    },
    {
     "ticker": "SYY",
     "company": "Sysco",
-    "value": 21.36
+    "value": 22.76
    },
    {
     "ticker": "PEP",
     "company": "PepsiCo",
-    "value": 17.68
-   },
-   {
-    "ticker": "TGT",
-    "company": "Target",
-    "value": 17.2
+    "value": 18.19
    },
    {
     "ticker": "DG",
     "company": "Dollar General",
-    "value": 16.95
+    "value": 18.03
+   },
+   {
+    "ticker": "TGT",
+    "company": "Target",
+    "value": 17.84
    },
    {
     "ticker": "MO",
     "company": "Altria",
-    "value": 15.76
+    "value": 16.19
    },
    {
     "ticker": "STZ",
     "company": "Constellation Brands",
-    "value": 12.75
+    "value": 12.67
    }
   ]
  },
@@ -175,10 +175,10 @@
   "low52": 31.18,
   "high52": 49.59,
   "range_pos": 25,
-  "below_high": 27.9,
-  "target_vs_price": 3.2,
-  "target_vs_fair": -20.2,
-  "above_low": 14.6
+  "below_high": 27.7,
+  "target_vs_price": 2.9,
+  "target_vs_fair": -22.1,
+  "above_low": 15.0
  },
  "summary": {
   "sentence": "A packaged-food stalwart with falling volumes and recent write-downs.",
@@ -514,7 +514,7 @@
      {
       "name": "Dividend yield",
       "value": "6.8%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -555,19 +555,19 @@
      {
       "name": "Earnings yield",
       "value": "-4.7%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "7.7%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "7.6%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
       "value": "-4.5%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      }
     ]
@@ -584,15 +584,15 @@
   "lifecycle_stage": "5 · Decline",
   "primary_metric": {
    "name": "Forward P/E",
-   "value": "11.5"
+   "value": "11.6"
   },
   "secondary_metric": {
    "name": "P/FCF",
-   "value": "12.3"
+   "value": "12.4"
   },
   "three_numbers": {
    "pe": null,
-   "forward_pe": "11.5",
+   "forward_pe": "11.6",
    "peg": null
   },
   "multiples": [
@@ -602,7 +602,7 @@
    },
    {
     "name": "EV/EBITDA",
-    "value": "9.4"
+    "value": "9.5"
    },
    {
     "name": "EV/EBIT",
@@ -614,23 +614,23 @@
    },
    {
     "name": "EV/FCF",
-    "value": "20.8"
+    "value": "20.9"
    },
    {
     "name": "P/FCF",
-    "value": "12.3"
+    "value": "12.4"
    },
    {
     "name": "P/B",
     "value": "2.6"
    }
   ],
-  "intrinsic_value_low": 39.8,
-  "intrinsic_value_high": 52.59,
-  "margin_of_safety_pct": 22.6,
-  "interesting_below": 32.34,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $1.9B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–5% for five years, fading to 3%; operating margin held at 16%; cost of capital 7.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 46.2,
+  "intrinsic_value_low": 40.76,
+  "intrinsic_value_high": 53.92,
+  "margin_of_safety_pct": 24.3,
+  "interesting_below": 33.14,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $1.9B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–5% for five years, fading to 3%; operating margin held at 16%; cost of capital 7.0%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 47.34,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -640,9 +640,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 38.17,
-    "high": 49.91,
-    "basis": "Sales grow 0–5% for five years, fading to 3%; operating margin held at 16%; cost of capital 7.2%. Cash added, debt subtracted."
+    "low": 40.1,
+    "high": 52.56,
+    "basis": "Sales grow 0–5% for five years, fading to 3%; operating margin held at 16%; cost of capital 7.0%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -655,17 +655,17 @@
    "roc": 13.8,
    "reinvestment": 15,
    "beta": 0.85,
-   "cost_of_equity": 8.9,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 8.7,
+   "cost_of_debt": 4.8,
    "debt_weight": 42,
-   "cost_of_capital": 7.2,
+   "cost_of_capital": 7.0,
    "terminal_growth": 3.0,
-   "terminal_roc": 9.2,
+   "terminal_roc": 9.0,
    "revenue_now": "$18.3B",
    "revenue_year10": "$23.0B",
-   "low": 38.17,
-   "high": 49.91,
-   "implied_growth": -0.7,
+   "low": 40.1,
+   "high": 52.56,
+   "implied_growth": -1.3,
    "implied_note": null
   }
  },
@@ -712,7 +712,7 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield -4.7% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield -4.7% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -730,7 +730,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings -$859M (net income + depreciation − capex) = -4.5% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings -$859M (net income + depreciation − capex) = -4.5% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -905,13 +905,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -26% over 52 weeks",
+     "value": "Share price -24% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": true
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety 23%",
+     "value": "Margin of safety 24%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -923,12 +923,12 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "47% upside to the high case; price is already below the low-case value",
+     "value": "50% upside to the high case; price is already below the low-case value",
      "threshold": "Upside at least 3x the downside",
      "pass": true
     }
    ],
-   "upside_pct": 47.2,
+   "upside_pct": 50.4,
    "downside_pct": 0.0
   }
  },

@@ -1,29 +1,73 @@
 {
  "as_of": "2026-11-12",
- "prices_as_of": "2026-11-20",
+ "prices_as_of": "2026-11-27",
  "framework_version": "2.5.0",
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "companies": [
+  {
+   "ticker": "INTU",
+   "slug": "INTU",
+   "company": "Intuit",
+   "sector": "Technology",
+   "verdict": "WATCHLIST",
+   "score": 83,
+   "price": 271.94,
+   "mos": 28.3,
+   "moat": "Wide",
+   "quality": 8.38,
+   "value_per_dollar": 1.395,
+   "interesting_below": 265.64,
+   "scores": {
+    "meaning": 9,
+    "moat": 8,
+    "industry": 6,
+    "management": 8,
+    "financial_health": 10,
+    "valuation": 8
+   },
+   "lenses": {
+    "graham": [
+     5,
+     8
+    ],
+    "buffett": [
+     8,
+     8
+    ],
+    "lynch": [
+     6,
+     6
+    ],
+    "munger": [
+     6,
+     7
+    ],
+    "pabrai": [
+     5,
+     6
+    ]
+   }
+  },
   {
    "ticker": "CPRT",
    "slug": "CPRT",
    "company": "Copart",
    "sector": "Industrials",
    "verdict": "WATCHLIST",
-   "score": 83,
-   "price": 31.09,
-   "mos": -9.7,
+   "score": 81,
+   "price": 33.2,
+   "mos": -15.4,
    "moat": "Wide",
    "quality": 9.12,
-   "value_per_dollar": 0.912,
-   "interesting_below": 19.84,
+   "value_per_dollar": 0.867,
+   "interesting_below": 20.14,
    "scores": {
     "meaning": 9,
     "moat": 9,
     "industry": 8,
     "management": 9,
     "financial_health": 10,
-    "valuation": 5
+    "valuation": 4
    },
    "lenses": {
     "graham": [
@@ -43,52 +87,8 @@
      6
     ],
     "pabrai": [
-     5,
+     4,
      7
-    ]
-   }
-  },
-  {
-   "ticker": "INTU",
-   "slug": "INTU",
-   "company": "Intuit",
-   "sector": "Technology",
-   "verdict": "WATCHLIST",
-   "score": 83,
-   "price": 270.44,
-   "mos": 27.7,
-   "moat": "Wide",
-   "quality": 8.38,
-   "value_per_dollar": 1.384,
-   "interesting_below": 261.93,
-   "scores": {
-    "meaning": 9,
-    "moat": 8,
-    "industry": 6,
-    "management": 8,
-    "financial_health": 10,
-    "valuation": 8
-   },
-   "lenses": {
-    "graham": [
-     5,
-     8
-    ],
-    "buffett": [
-     8,
-     8
-    ],
-    "lynch": [
-     7,
-     7
-    ],
-    "munger": [
-     6,
-     7
-    ],
-    "pabrai": [
-     5,
-     6
     ]
    }
   },
@@ -99,12 +99,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 80,
-   "price": 144.91,
-   "mos": 26.5,
+   "price": 150.39,
+   "mos": 24.7,
    "moat": "Wide",
    "quality": 8.06,
-   "value_per_dollar": 1.36,
-   "interesting_below": 138.0,
+   "value_per_dollar": 1.328,
+   "interesting_below": 139.81,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -143,11 +143,11 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 80,
-   "price": 570.0,
-   "mos": 19.0,
+   "price": 580.79,
+   "mos": 17.5,
    "moat": "Wide",
    "quality": 8.25,
-   "value_per_dollar": 1.235,
+   "value_per_dollar": 1.212,
    "interesting_below": 492.84,
    "scores": {
     "meaning": 9,
@@ -187,12 +187,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 80,
-   "price": 79.11,
-   "mos": 25.4,
+   "price": 82.45,
+   "mos": 23.7,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 1.341,
-   "interesting_below": 74.25,
+   "value_per_dollar": 1.311,
+   "interesting_below": 75.67,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -231,12 +231,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 78,
-   "price": 1102.15,
-   "mos": -164.9,
+   "price": 1097.81,
+   "mos": -159.9,
    "moat": "Wide",
    "quality": 9.44,
-   "value_per_dollar": 0.377,
-   "interesting_below": 291.21,
+   "value_per_dollar": 0.385,
+   "interesting_below": 295.72,
    "scores": {
     "meaning": 10,
     "moat": 10,
@@ -275,12 +275,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 78,
-   "price": 235.63,
-   "mos": -17.1,
+   "price": 242.92,
+   "mos": -19.1,
    "moat": "Wide",
    "quality": 8.69,
-   "value_per_dollar": 0.854,
-   "interesting_below": 140.88,
+   "value_per_dollar": 0.84,
+   "interesting_below": 142.76,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -319,12 +319,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 77,
-   "price": 220.01,
-   "mos": -143.4,
+   "price": 228.58,
+   "mos": -148.3,
    "moat": "Wide",
    "quality": 9.38,
-   "value_per_dollar": 0.411,
-   "interesting_below": 63.26,
+   "value_per_dollar": 0.403,
+   "interesting_below": 64.43,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -357,106 +357,18 @@
    }
   },
   {
-   "ticker": "PAYX",
-   "slug": "PAYX",
-   "company": "Paychex",
-   "sector": "Industrials",
-   "verdict": "WATCHLIST",
-   "score": 77,
-   "price": 112.63,
-   "mos": -28.9,
-   "moat": "Wide",
-   "quality": 8.62,
-   "value_per_dollar": 0.776,
-   "interesting_below": 61.16,
-   "scores": {
-    "meaning": 9,
-    "moat": 8,
-    "industry": 8,
-    "management": 8,
-    "financial_health": 10,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     6,
-     7
-    ],
-    "lynch": [
-     3,
-     7
-    ],
-    "munger": [
-     6,
-     6
-    ],
-    "pabrai": [
-     4,
-     7
-    ]
-   }
-  },
-  {
-   "ticker": "ADBE",
-   "slug": "ADBE",
-   "company": "Adobe",
-   "sector": "Technology",
-   "verdict": "TOO_HARD",
-   "score": 76,
-   "price": 217.71,
-   "mos": 22.0,
-   "moat": "Wide",
-   "quality": 7.44,
-   "value_per_dollar": 1.282,
-   "interesting_below": 195.31,
-   "scores": {
-    "meaning": 8,
-    "moat": 7,
-    "industry": 4,
-    "management": 8,
-    "financial_health": 9,
-    "valuation": 8
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     8,
-     8
-    ],
-    "lynch": [
-     3,
-     4
-    ],
-    "munger": [
-     4,
-     7
-    ],
-    "pabrai": [
-     5,
-     7
-    ]
-   }
-  },
-  {
    "ticker": "ADP",
    "slug": "ADP",
    "company": "Automatic Data Processing",
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 76,
-   "price": 301.71,
-   "mos": -43.3,
+   "price": 319.43,
+   "mos": -49.4,
    "moat": "Wide",
    "quality": 8.69,
-   "value_per_dollar": 0.698,
-   "interesting_below": 147.37,
+   "value_per_dollar": 0.669,
+   "interesting_below": 149.62,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -495,12 +407,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 76,
-   "price": 676.21,
-   "mos": -175.7,
+   "price": 719.23,
+   "mos": -188.6,
    "moat": "Wide",
    "quality": 9.25,
-   "value_per_dollar": 0.363,
-   "interesting_below": 171.71,
+   "value_per_dollar": 0.346,
+   "interesting_below": 174.43,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -539,11 +451,11 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 76,
-   "price": 231.39,
-   "mos": -21.2,
+   "price": 239.14,
+   "mos": -25.2,
    "moat": "Narrow",
    "quality": 8.56,
-   "value_per_dollar": 0.825,
+   "value_per_dollar": 0.798,
    "interesting_below": 133.66,
    "scores": {
     "meaning": 8,
@@ -577,62 +489,18 @@
    }
   },
   {
-   "ticker": "CB",
-   "slug": "CB",
-   "company": "Chubb",
-   "sector": "Financials",
-   "verdict": "WATCHLIST",
-   "score": 75,
-   "price": 371.63,
-   "mos": -14.1,
-   "moat": "Narrow",
-   "quality": 8.12,
-   "value_per_dollar": 0.876,
-   "interesting_below": 227.92,
-   "scores": {
-    "meaning": 7,
-    "moat": 7,
-    "industry": 7,
-    "management": 9,
-    "financial_health": 10,
-    "valuation": 5
-   },
-   "lenses": {
-    "graham": [
-     4,
-     6
-    ],
-    "buffett": [
-     2,
-     4
-    ],
-    "lynch": [
-     3,
-     4
-    ],
-    "munger": [
-     2,
-     3
-    ],
-    "pabrai": [
-     1,
-     5
-    ]
-   }
-  },
-  {
    "ticker": "COR",
    "slug": "COR",
    "company": "Cencora",
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 75,
-   "price": 339.09,
-   "mos": -17.3,
+   "price": 354.34,
+   "mos": -20.4,
    "moat": "Wide",
    "quality": 8.38,
-   "value_per_dollar": 0.853,
-   "interesting_below": 202.36,
+   "value_per_dollar": 0.831,
+   "interesting_below": 206.01,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -665,18 +533,62 @@
    }
   },
   {
+   "ticker": "PAYX",
+   "slug": "PAYX",
+   "company": "Paychex",
+   "sector": "Industrials",
+   "verdict": "WATCHLIST",
+   "score": 75,
+   "price": 118.13,
+   "mos": -32.9,
+   "moat": "Wide",
+   "quality": 8.62,
+   "value_per_dollar": 0.752,
+   "interesting_below": 62.21,
+   "scores": {
+    "meaning": 9,
+    "moat": 8,
+    "industry": 8,
+    "management": 8,
+    "financial_health": 10,
+    "valuation": 3
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     5,
+     7
+    ],
+    "lynch": [
+     3,
+     7
+    ],
+    "munger": [
+     6,
+     6
+    ],
+    "pabrai": [
+     4,
+     7
+    ]
+   }
+  },
+  {
    "ticker": "STZ",
    "slug": "STZ",
    "company": "Constellation Brands",
    "sector": "Consumer staples",
    "verdict": "PASS",
    "score": 75,
-   "price": 141.87,
-   "mos": 24.0,
+   "price": 140.98,
+   "mos": 26.3,
    "moat": "Wide",
    "quality": 7.38,
-   "value_per_dollar": 1.316,
-   "interesting_below": 130.68,
+   "value_per_dollar": 1.356,
+   "interesting_below": 133.85,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -709,62 +621,18 @@
    }
   },
   {
-   "ticker": "V",
-   "slug": "V",
-   "company": "Visa",
-   "sector": "Financials",
-   "verdict": "WATCHLIST",
-   "score": 75,
-   "price": 401.87,
-   "mos": -65.0,
-   "moat": "Wide",
-   "quality": 8.87,
-   "value_per_dollar": 0.606,
-   "interesting_below": 170.49,
-   "scores": {
-    "meaning": 9,
-    "moat": 10,
-    "industry": 7,
-    "management": 8,
-    "financial_health": 9,
-    "valuation": 2
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     7,
-     8
-    ],
-    "lynch": [
-     4,
-     5
-    ],
-    "munger": [
-     5,
-     6
-    ],
-    "pabrai": [
-     3,
-     6
-    ]
-   }
-  },
-  {
    "ticker": "WM",
    "slug": "WM",
    "company": "Waste Management",
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 75,
-   "price": 239.63,
-   "mos": -129.8,
+   "price": 246.49,
+   "mos": -130.0,
    "moat": "Wide",
    "quality": 9.12,
    "value_per_dollar": 0.435,
-   "interesting_below": 73.0,
+   "interesting_below": 75.01,
    "scores": {
     "meaning": 10,
     "moat": 10,
@@ -797,17 +665,61 @@
    }
   },
   {
+   "ticker": "ADBE",
+   "slug": "ADBE",
+   "company": "Adobe",
+   "sector": "Technology",
+   "verdict": "TOO_HARD",
+   "score": 74,
+   "price": 234.79,
+   "mos": 16.7,
+   "moat": "Wide",
+   "quality": 7.44,
+   "value_per_dollar": 1.2,
+   "interesting_below": 197.22,
+   "scores": {
+    "meaning": 8,
+    "moat": 7,
+    "industry": 4,
+    "management": 8,
+    "financial_health": 9,
+    "valuation": 7
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     8,
+     8
+    ],
+    "lynch": [
+     3,
+     4
+    ],
+    "munger": [
+     4,
+     7
+    ],
+    "pabrai": [
+     5,
+     7
+    ]
+   }
+  },
+  {
    "ticker": "AXP",
    "slug": "AXP",
    "company": "American Express",
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 301.7,
-   "mos": -76.1,
+   "price": 316.4,
+   "mos": -84.7,
    "moat": "Wide",
    "quality": 8.94,
-   "value_per_dollar": 0.568,
+   "value_per_dollar": 0.541,
    "interesting_below": 119.9,
    "scores": {
     "meaning": 9,
@@ -847,12 +759,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 3255.43,
-   "mos": -23.4,
+   "price": 3399.21,
+   "mos": -26.4,
    "moat": "Wide",
    "quality": 8.19,
-   "value_per_dollar": 0.81,
-   "interesting_below": 1846.28,
+   "value_per_dollar": 0.791,
+   "interesting_below": 1882.5,
    "scores": {
     "meaning": 10,
     "moat": 8,
@@ -891,12 +803,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 50.61,
-   "mos": -148.2,
+   "price": 53.41,
+   "mos": -157.3,
    "moat": "Wide",
    "quality": 8.94,
-   "value_per_dollar": 0.403,
-   "interesting_below": 14.27,
+   "value_per_dollar": 0.389,
+   "interesting_below": 14.53,
    "scores": {
     "meaning": 10,
     "moat": 8,
@@ -935,12 +847,12 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 466.83,
-   "mos": -62.9,
+   "price": 487.94,
+   "mos": -67.1,
    "moat": "Wide",
    "quality": 8.69,
-   "value_per_dollar": 0.614,
-   "interesting_below": 200.6,
+   "value_per_dollar": 0.598,
+   "interesting_below": 204.35,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -979,12 +891,12 @@
    "sector": "Communication services",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 56.73,
-   "mos": -8.0,
+   "price": 60.93,
+   "mos": -14.2,
    "moat": "Wide",
    "quality": 8.06,
-   "value_per_dollar": 0.926,
-   "interesting_below": 36.76,
+   "value_per_dollar": 0.876,
+   "interesting_below": 37.36,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -1023,12 +935,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 246.59,
-   "mos": -122.7,
+   "price": 253.26,
+   "mos": -123.7,
    "moat": "Wide",
    "quality": 8.94,
-   "value_per_dollar": 0.449,
-   "interesting_below": 77.52,
+   "value_per_dollar": 0.447,
+   "interesting_below": 79.26,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -1067,12 +979,12 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 439.57,
-   "mos": -41.7,
+   "price": 461.24,
+   "mos": -46.1,
    "moat": "Wide",
    "quality": 8.56,
-   "value_per_dollar": 0.706,
-   "interesting_below": 217.19,
+   "value_per_dollar": 0.685,
+   "interesting_below": 221.03,
    "scores": {
     "meaning": 8,
     "moat": 9,
@@ -1111,12 +1023,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 74,
-   "price": 287.29,
-   "mos": -72.1,
+   "price": 297.89,
+   "mos": -74.7,
    "moat": "Wide",
    "quality": 9.06,
-   "value_per_dollar": 0.581,
-   "interesting_below": 116.85,
+   "value_per_dollar": 0.572,
+   "interesting_below": 119.34,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -1149,89 +1061,45 @@
    }
   },
   {
-   "ticker": "URI",
-   "slug": "URI",
-   "company": "United Rentals",
-   "sector": "Industrials",
+   "ticker": "CB",
+   "slug": "CB",
+   "company": "Chubb",
+   "sector": "Financials",
    "verdict": "WATCHLIST",
-   "score": 74,
-   "price": 973.43,
-   "mos": 1.6,
+   "score": 73,
+   "price": 381.02,
+   "mos": -17.0,
    "moat": "Narrow",
-   "quality": 7.81,
-   "value_per_dollar": 1.017,
-   "interesting_below": 692.79,
+   "quality": 8.12,
+   "value_per_dollar": 0.855,
+   "interesting_below": 227.92,
    "scores": {
-    "meaning": 8,
+    "meaning": 7,
     "moat": 7,
     "industry": 7,
-    "management": 8,
-    "financial_health": 9,
-    "valuation": 6
+    "management": 9,
+    "financial_health": 10,
+    "valuation": 4
    },
    "lenses": {
     "graham": [
      4,
-     8
+     6
     ],
     "buffett": [
      2,
-     8
+     4
     ],
     "lynch": [
-     4,
-     6
+     3,
+     4
     ],
     "munger": [
-     5,
-     6
+     2,
+     3
     ],
     "pabrai": [
      1,
-     5
-    ]
-   }
-  },
-  {
-   "ticker": "ACN",
-   "slug": "ACN",
-   "company": "Accenture",
-   "sector": "Technology",
-   "verdict": "WATCHLIST",
-   "score": 73,
-   "price": 221.17,
-   "mos": 7.0,
-   "moat": "Narrow",
-   "quality": 7.62,
-   "value_per_dollar": 1.076,
-   "interesting_below": 166.53,
-   "scores": {
-    "meaning": 8,
-    "moat": 6,
-    "industry": 6,
-    "management": 8,
-    "financial_health": 10,
-    "valuation": 6
-   },
-   "lenses": {
-    "graham": [
-     5,
-     8
-    ],
-    "buffett": [
-     6,
-     8
-    ],
-    "lynch": [
-     5,
-     7
-    ],
-    "munger": [
-     4,
-     6
-    ],
-    "pabrai": [
-     2,
      5
     ]
    }
@@ -1243,12 +1111,12 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 73,
-   "price": 625.59,
-   "mos": -59.7,
+   "price": 666.96,
+   "mos": -67.8,
    "moat": "Wide",
    "quality": 8.62,
-   "value_per_dollar": 0.626,
-   "interesting_below": 274.21,
+   "value_per_dollar": 0.596,
+   "interesting_below": 278.28,
    "scores": {
     "meaning": 9,
     "moat": 10,
@@ -1281,38 +1149,38 @@
    }
   },
   {
-   "ticker": "META",
-   "slug": "META",
-   "company": "Meta Platforms",
-   "sector": "Communication services",
+   "ticker": "V",
+   "slug": "V",
+   "company": "Visa",
+   "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 73,
-   "price": 560.84,
-   "mos": -5.6,
+   "price": 429.56,
+   "mos": -73.8,
    "moat": "Wide",
-   "quality": 7.88,
-   "value_per_dollar": 0.947,
-   "interesting_below": 371.93,
+   "quality": 8.87,
+   "value_per_dollar": 0.575,
+   "interesting_below": 172.96,
    "scores": {
-    "meaning": 8,
-    "moat": 9,
-    "industry": 6,
-    "management": 7,
-    "financial_health": 8,
-    "valuation": 5
+    "meaning": 9,
+    "moat": 10,
+    "industry": 7,
+    "management": 8,
+    "financial_health": 9,
+    "valuation": 1
    },
    "lenses": {
     "graham": [
-     5,
+     4,
      8
     ],
     "buffett": [
-     6,
+     7,
      8
     ],
     "lynch": [
-     5,
-     7
+     4,
+     5
     ],
     "munger": [
      5,
@@ -1331,12 +1199,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 222.9,
-   "mos": -95.5,
+   "price": 230.35,
+   "mos": -98.7,
    "moat": "Wide",
    "quality": 8.69,
-   "value_per_dollar": 0.511,
-   "interesting_below": 79.81,
+   "value_per_dollar": 0.503,
+   "interesting_below": 81.14,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -1356,7 +1224,7 @@
     ],
     "lynch": [
      5,
-     6
+     7
     ],
     "munger": [
      6,
@@ -1364,50 +1232,6 @@
     ],
     "pabrai": [
      4,
-     7
-    ]
-   }
-  },
-  {
-   "ticker": "AON",
-   "slug": "AON",
-   "company": "Aon",
-   "sector": "Financials",
-   "verdict": "WATCHLIST",
-   "score": 72,
-   "price": 333.07,
-   "mos": -29.1,
-   "moat": "Wide",
-   "quality": 8.06,
-   "value_per_dollar": 0.775,
-   "interesting_below": 180.65,
-   "scores": {
-    "meaning": 8,
-    "moat": 8,
-    "industry": 8,
-    "management": 7,
-    "financial_health": 9,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     5,
-     8
-    ],
-    "lynch": [
-     5,
-     6
-    ],
-    "munger": [
-     6,
-     7
-    ],
-    "pabrai": [
-     3,
      7
     ]
    }
@@ -1419,12 +1243,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 98.71,
-   "mos": -57.8,
+   "price": 99.76,
+   "mos": -56.8,
    "moat": "Wide",
    "quality": 8.56,
-   "value_per_dollar": 0.634,
-   "interesting_below": 43.79,
+   "value_per_dollar": 0.638,
+   "interesting_below": 44.52,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -1463,12 +1287,12 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 307.56,
-   "mos": -100.0,
+   "price": 313.1,
+   "mos": -100.4,
    "moat": "Wide",
    "quality": 8.69,
-   "value_per_dollar": 0.5,
-   "interesting_below": 107.67,
+   "value_per_dollar": 0.499,
+   "interesting_below": 109.35,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -1507,12 +1331,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 341.5,
-   "mos": -42.0,
+   "price": 363.36,
+   "mos": -48.5,
    "moat": "Wide",
    "quality": 8.31,
-   "value_per_dollar": 0.704,
-   "interesting_below": 168.34,
+   "value_per_dollar": 0.673,
+   "interesting_below": 171.27,
    "scores": {
     "meaning": 9,
     "moat": 7,
@@ -1551,12 +1375,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 1357.35,
-   "mos": -72.1,
+   "price": 1431.87,
+   "mos": -78.4,
    "moat": "Wide",
    "quality": 8.81,
-   "value_per_dollar": 0.581,
-   "interesting_below": 551.93,
+   "value_per_dollar": 0.561,
+   "interesting_below": 561.92,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -1595,11 +1419,11 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 310.53,
-   "mos": -17.6,
+   "price": 322.96,
+   "mos": -22.4,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 0.85,
+   "value_per_dollar": 0.817,
    "interesting_below": 184.76,
    "scores": {
     "meaning": 7,
@@ -1639,12 +1463,12 @@
    "sector": "Materials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 502.83,
-   "mos": -147.1,
+   "price": 532.61,
+   "mos": -156.1,
    "moat": "Wide",
    "quality": 8.75,
-   "value_per_dollar": 0.405,
-   "interesting_below": 142.47,
+   "value_per_dollar": 0.39,
+   "interesting_below": 145.57,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -1683,12 +1507,12 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 610.48,
-   "mos": -55.3,
+   "price": 637.41,
+   "mos": -59.3,
    "moat": "Wide",
    "quality": 8.44,
-   "value_per_dollar": 0.644,
-   "interesting_below": 275.12,
+   "value_per_dollar": 0.628,
+   "interesting_below": 280.1,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -1727,12 +1551,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 484.52,
+   "price": 492.85,
    "mos": -59.0,
    "moat": "Wide",
    "quality": 8.5,
    "value_per_dollar": 0.629,
-   "interesting_below": 213.3,
+   "interesting_below": 216.96,
    "scores": {
     "meaning": 8,
     "moat": 9,
@@ -1771,12 +1595,12 @@
    "sector": "Industrials",
    "verdict": "PASS",
    "score": 72,
-   "price": 76.05,
-   "mos": -15.9,
+   "price": 79.5,
+   "mos": -18.8,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 0.863,
-   "interesting_below": 45.94,
+   "value_per_dollar": 0.842,
+   "interesting_below": 46.86,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -1815,12 +1639,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 169.37,
-   "mos": -70.5,
+   "price": 172.86,
+   "mos": -71.0,
    "moat": "Wide",
    "quality": 8.75,
-   "value_per_dollar": 0.586,
-   "interesting_below": 69.52,
+   "value_per_dollar": 0.585,
+   "interesting_below": 70.75,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -1859,12 +1683,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 139.62,
-   "mos": -73.0,
+   "price": 143.77,
+   "mos": -74.8,
    "moat": "Wide",
    "quality": 8.81,
-   "value_per_dollar": 0.578,
-   "interesting_below": 56.5,
+   "value_per_dollar": 0.572,
+   "interesting_below": 57.57,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -1903,12 +1727,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 72,
-   "price": 386.29,
-   "mos": -77.8,
+   "price": 406.13,
+   "mos": -84.2,
    "moat": "Wide",
    "quality": 8.69,
-   "value_per_dollar": 0.563,
-   "interesting_below": 152.12,
+   "value_per_dollar": 0.543,
+   "interesting_below": 154.36,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -1941,18 +1765,150 @@
    }
   },
   {
+   "ticker": "URI",
+   "slug": "URI",
+   "company": "United Rentals",
+   "sector": "Industrials",
+   "verdict": "WATCHLIST",
+   "score": 72,
+   "price": 1042.35,
+   "mos": -4.2,
+   "moat": "Narrow",
+   "quality": 7.81,
+   "value_per_dollar": 0.96,
+   "interesting_below": 700.14,
+   "scores": {
+    "meaning": 8,
+    "moat": 7,
+    "industry": 7,
+    "management": 8,
+    "financial_health": 9,
+    "valuation": 5
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     2,
+     8
+    ],
+    "lynch": [
+     4,
+     6
+    ],
+    "munger": [
+     5,
+     6
+    ],
+    "pabrai": [
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "ticker": "VRSK",
+   "slug": "VRSK",
+   "company": "Verisk Analytics",
+   "sector": "Industrials",
+   "verdict": "WATCHLIST",
+   "score": 72,
+   "price": 203.76,
+   "mos": -29.9,
+   "moat": "Wide",
+   "quality": 8.0,
+   "value_per_dollar": 0.77,
+   "interesting_below": 109.84,
+   "scores": {
+    "meaning": 9,
+    "moat": 9,
+    "industry": 8,
+    "management": 7,
+    "financial_health": 7,
+    "valuation": 4
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     5,
+     8
+    ],
+    "lynch": [
+     3,
+     7
+    ],
+    "munger": [
+     5,
+     6
+    ],
+    "pabrai": [
+     3,
+     7
+    ]
+   }
+  },
+  {
+   "ticker": "ACN",
+   "slug": "ACN",
+   "company": "Accenture",
+   "sector": "Technology",
+   "verdict": "WATCHLIST",
+   "score": 71,
+   "price": 241.84,
+   "mos": -0.6,
+   "moat": "Narrow",
+   "quality": 7.62,
+   "value_per_dollar": 0.994,
+   "interesting_below": 168.31,
+   "scores": {
+    "meaning": 8,
+    "moat": 6,
+    "industry": 6,
+    "management": 8,
+    "financial_health": 10,
+    "valuation": 5
+   },
+   "lenses": {
+    "graham": [
+     5,
+     8
+    ],
+    "buffett": [
+     6,
+     8
+    ],
+    "lynch": [
+     5,
+     7
+    ],
+    "munger": [
+     4,
+     6
+    ],
+    "pabrai": [
+     2,
+     5
+    ]
+   }
+  },
+  {
    "ticker": "ISRG",
    "slug": "ISRG",
    "company": "Intuitive Surgical",
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 71,
-   "price": 399.05,
-   "mos": -216.3,
+   "price": 430.18,
+   "mos": -234.1,
    "moat": "Wide",
    "quality": 8.62,
-   "value_per_dollar": 0.316,
-   "interesting_below": 88.32,
+   "value_per_dollar": 0.299,
+   "interesting_below": 90.13,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -1991,12 +1947,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 71,
-   "price": 1069.43,
-   "mos": -23.4,
+   "price": 1075.66,
+   "mos": -22.2,
    "moat": "Wide",
    "quality": 7.87,
-   "value_per_dollar": 0.81,
-   "interesting_below": 606.5,
+   "value_per_dollar": 0.819,
+   "interesting_below": 616.42,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -2029,18 +1985,106 @@
    }
   },
   {
+   "ticker": "META",
+   "slug": "META",
+   "company": "Meta Platforms",
+   "sector": "Communication services",
+   "verdict": "WATCHLIST",
+   "score": 71,
+   "price": 628.96,
+   "mos": -16.9,
+   "moat": "Wide",
+   "quality": 7.88,
+   "value_per_dollar": 0.855,
+   "interesting_below": 376.51,
+   "scores": {
+    "meaning": 8,
+    "moat": 9,
+    "industry": 6,
+    "management": 7,
+    "financial_health": 8,
+    "valuation": 4
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     6,
+     8
+    ],
+    "lynch": [
+     5,
+     7
+    ],
+    "munger": [
+     5,
+     6
+    ],
+    "pabrai": [
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "ticker": "AON",
+   "slug": "AON",
+   "company": "Aon",
+   "sector": "Financials",
+   "verdict": "WATCHLIST",
+   "score": 70,
+   "price": 348.43,
+   "mos": -32.2,
+   "moat": "Wide",
+   "quality": 8.06,
+   "value_per_dollar": 0.756,
+   "interesting_below": 184.49,
+   "scores": {
+    "meaning": 8,
+    "moat": 8,
+    "industry": 8,
+    "management": 7,
+    "financial_health": 9,
+    "valuation": 3
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     5,
+     8
+    ],
+    "lynch": [
+     5,
+     6
+    ],
+    "munger": [
+     6,
+     7
+    ],
+    "pabrai": [
+     3,
+     7
+    ]
+   }
+  },
+  {
    "ticker": "CAH",
    "slug": "CAH",
    "company": "Cardinal Health",
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 272.81,
-   "mos": -20.2,
+   "price": 282.86,
+   "mos": -22.9,
    "moat": "Wide",
    "quality": 7.69,
-   "value_per_dollar": 0.832,
-   "interesting_below": 158.87,
+   "value_per_dollar": 0.813,
+   "interesting_below": 161.07,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -2073,62 +2117,18 @@
    }
   },
   {
-   "ticker": "CAT",
-   "slug": "CAT",
-   "company": "Caterpillar",
-   "sector": "Industrials",
-   "verdict": "WATCHLIST",
-   "score": 70,
-   "price": 510.45,
-   "mos": -47.3,
-   "moat": "Wide",
-   "quality": 8.0,
-   "value_per_dollar": 0.679,
-   "interesting_below": 242.59,
-   "scores": {
-    "meaning": 9,
-    "moat": 8,
-    "industry": 7,
-    "management": 8,
-    "financial_health": 8,
-    "valuation": 3
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     5,
-     8
-    ],
-    "lynch": [
-     5,
-     7
-    ],
-    "munger": [
-     5,
-     6
-    ],
-    "pabrai": [
-     4,
-     7
-    ]
-   }
-  },
-  {
    "ticker": "CDNS",
    "slug": "CDNS",
    "company": "Cadence Design Systems",
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 281.58,
-   "mos": -224.9,
+   "price": 303.91,
+   "mos": -244.8,
    "moat": "Wide",
    "quality": 8.56,
-   "value_per_dollar": 0.308,
-   "interesting_below": 60.67,
+   "value_per_dollar": 0.29,
+   "interesting_below": 61.71,
    "scores": {
     "meaning": 8,
     "moat": 9,
@@ -2167,12 +2167,12 @@
    "sector": "Health care",
    "verdict": "BUY_ZONE",
    "score": 70,
-   "price": 270.9,
-   "mos": 43.5,
+   "price": 272.12,
+   "mos": 44.2,
    "moat": "Narrow",
    "quality": 6.56,
-   "value_per_dollar": 1.77,
-   "interesting_below": 335.57,
+   "value_per_dollar": 1.791,
+   "interesting_below": 341.14,
    "scores": {
     "meaning": 7,
     "moat": 6,
@@ -2205,62 +2205,18 @@
    }
   },
   {
-   "ticker": "CMI",
-   "slug": "CMI",
-   "company": "Cummins",
-   "sector": "Industrials",
-   "verdict": "WATCHLIST",
-   "score": 70,
-   "price": 403.61,
-   "mos": -26.0,
-   "moat": "Narrow",
-   "quality": 7.81,
-   "value_per_dollar": 0.794,
-   "interesting_below": 224.2,
-   "scores": {
-    "meaning": 9,
-    "moat": 7,
-    "industry": 6,
-    "management": 8,
-    "financial_health": 9,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     5,
-     8
-    ],
-    "buffett": [
-     7,
-     8
-    ],
-    "lynch": [
-     4,
-     6
-    ],
-    "munger": [
-     3,
-     4
-    ],
-    "pabrai": [
-     2,
-     5
-    ]
-   }
-  },
-  {
    "ticker": "ECL",
    "slug": "ECL",
    "company": "Ecolab",
    "sector": "Materials",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 294.7,
-   "mos": -154.5,
+   "price": 311.67,
+   "mos": -163.6,
    "moat": "Wide",
    "quality": 8.5,
-   "value_per_dollar": 0.393,
-   "interesting_below": 81.06,
+   "value_per_dollar": 0.379,
+   "interesting_below": 82.76,
    "scores": {
     "meaning": 10,
     "moat": 8,
@@ -2299,12 +2255,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 475.57,
-   "mos": 8.1,
+   "price": 500.97,
+   "mos": 4.8,
    "moat": "Narrow",
    "quality": 7.25,
-   "value_per_dollar": 1.088,
-   "interesting_below": 362.2,
+   "value_per_dollar": 1.051,
+   "interesting_below": 368.5,
    "scores": {
     "meaning": 9,
     "moat": 7,
@@ -2343,12 +2299,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 175.48,
-   "mos": -44.0,
+   "price": 182.77,
+   "mos": -47.6,
    "moat": "Wide",
    "quality": 8.06,
-   "value_per_dollar": 0.694,
-   "interesting_below": 85.29,
+   "value_per_dollar": 0.678,
+   "interesting_below": 86.68,
    "scores": {
     "meaning": 10,
     "moat": 8,
@@ -2381,62 +2337,18 @@
    }
   },
   {
-   "ticker": "LMT",
-   "slug": "LMT",
-   "company": "Lockheed Martin",
-   "sector": "Industrials",
-   "verdict": "WATCHLIST",
-   "score": 70,
-   "price": 565.5,
-   "mos": -46.4,
-   "moat": "Wide",
-   "quality": 7.94,
-   "value_per_dollar": 0.683,
-   "interesting_below": 270.31,
-   "scores": {
-    "meaning": 9,
-    "moat": 8,
-    "industry": 8,
-    "management": 7,
-    "financial_health": 8,
-    "valuation": 3
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     4,
-     8
-    ],
-    "lynch": [
-     3,
-     6
-    ],
-    "munger": [
-     6,
-     7
-    ],
-    "pabrai": [
-     4,
-     7
-    ]
-   }
-  },
-  {
    "ticker": "MCD",
    "slug": "MCD",
    "company": "McDonald's",
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 273.24,
-   "mos": -60.0,
+   "price": 282.62,
+   "mos": -61.8,
    "moat": "Wide",
    "quality": 8.25,
-   "value_per_dollar": 0.625,
-   "interesting_below": 119.52,
+   "value_per_dollar": 0.618,
+   "interesting_below": 122.28,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -2475,12 +2387,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 43.69,
-   "mos": -116.0,
+   "price": 42.59,
+   "mos": -107.0,
    "moat": "Wide",
    "quality": 8.56,
-   "value_per_dollar": 0.463,
-   "interesting_below": 14.16,
+   "value_per_dollar": 0.483,
+   "interesting_below": 14.4,
    "scores": {
     "meaning": 10,
     "moat": 8,
@@ -2513,62 +2425,18 @@
    }
   },
   {
-   "ticker": "NVDA",
-   "slug": "NVDA",
-   "company": "NVIDIA",
-   "sector": "Technology",
-   "verdict": "TOO_HARD",
-   "score": 70,
-   "price": 125.53,
-   "mos": -19.4,
-   "moat": "Wide",
-   "quality": 7.69,
-   "value_per_dollar": 0.837,
-   "interesting_below": 73.58,
-   "scores": {
-    "meaning": 7,
-    "moat": 8,
-    "industry": 3,
-    "management": 9,
-    "financial_health": 9,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     6,
-     8
-    ],
-    "buffett": [
-     7,
-     8
-    ],
-    "lynch": [
-     5,
-     6
-    ],
-    "munger": [
-     3,
-     5
-    ],
-    "pabrai": [
-     3,
-     7
-    ]
-   }
-  },
-  {
    "ticker": "ORLY",
    "slug": "ORLY",
    "company": "O'Reilly Automotive",
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 92.65,
-   "mos": -57.7,
+   "price": 96.28,
+   "mos": -61.0,
    "moat": "Wide",
    "quality": 8.19,
-   "value_per_dollar": 0.634,
-   "interesting_below": 41.11,
+   "value_per_dollar": 0.621,
+   "interesting_below": 41.85,
    "scores": {
     "meaning": 10,
     "moat": 8,
@@ -2588,7 +2456,7 @@
     ],
     "lynch": [
      3,
-     5
+     6
     ],
     "munger": [
      5,
@@ -2607,12 +2475,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 140.54,
-   "mos": -38.7,
+   "price": 144.6,
+   "mos": -39.5,
    "moat": "Wide",
    "quality": 8.0,
-   "value_per_dollar": 0.721,
-   "interesting_below": 70.93,
+   "value_per_dollar": 0.717,
+   "interesting_below": 72.54,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -2651,12 +2519,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 184.09,
+   "price": 187.8,
    "mos": -45.6,
    "moat": "Wide",
    "quality": 8.06,
    "value_per_dollar": 0.687,
-   "interesting_below": 88.49,
+   "interesting_below": 90.29,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -2695,12 +2563,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 213.46,
-   "mos": -85.1,
+   "price": 224.21,
+   "mos": -91.4,
    "moat": "Narrow",
    "quality": 8.44,
-   "value_per_dollar": 0.54,
-   "interesting_below": 80.73,
+   "value_per_dollar": 0.523,
+   "interesting_below": 82.01,
    "scores": {
     "meaning": 10,
     "moat": 7,
@@ -2739,12 +2607,12 @@
    "sector": "Materials",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 339.74,
-   "mos": -101.6,
+   "price": 363.24,
+   "mos": -111.6,
    "moat": "Wide",
    "quality": 8.5,
-   "value_per_dollar": 0.496,
-   "interesting_below": 117.95,
+   "value_per_dollar": 0.473,
+   "interesting_below": 120.15,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -2777,62 +2645,18 @@
    }
   },
   {
-   "ticker": "TEL",
-   "slug": "TEL",
-   "company": "TE Connectivity",
-   "sector": "Technology",
-   "verdict": "WATCHLIST",
-   "score": 70,
-   "price": 199.97,
-   "mos": -27.2,
-   "moat": "Narrow",
-   "quality": 7.69,
-   "value_per_dollar": 0.786,
-   "interesting_below": 110.01,
-   "scores": {
-    "meaning": 9,
-    "moat": 7,
-    "industry": 7,
-    "management": 8,
-    "financial_health": 8,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     5,
-     8
-    ],
-    "buffett": [
-     6,
-     8
-    ],
-    "lynch": [
-     4,
-     6
-    ],
-    "munger": [
-     6,
-     7
-    ],
-    "pabrai": [
-     2,
-     5
-    ]
-   }
-  },
-  {
    "ticker": "UBER",
    "slug": "UBER",
    "company": "Uber Technologies",
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 70,
-   "price": 63.47,
-   "mos": -6.3,
+   "price": 66.63,
+   "mos": -10.2,
    "moat": "Wide",
    "quality": 7.44,
-   "value_per_dollar": 0.941,
-   "interesting_below": 41.79,
+   "value_per_dollar": 0.907,
+   "interesting_below": 42.31,
    "scores": {
     "meaning": 9,
     "moat": 7,
@@ -2865,150 +2689,18 @@
    }
   },
   {
-   "ticker": "VRSK",
-   "slug": "VRSK",
-   "company": "Verisk Analytics",
-   "sector": "Industrials",
-   "verdict": "WATCHLIST",
-   "score": 70,
-   "price": 202.09,
-   "mos": -31.2,
-   "moat": "Wide",
-   "quality": 8.0,
-   "value_per_dollar": 0.762,
-   "interesting_below": 107.79,
-   "scores": {
-    "meaning": 9,
-    "moat": 9,
-    "industry": 8,
-    "management": 7,
-    "financial_health": 7,
-    "valuation": 3
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     5,
-     8
-    ],
-    "lynch": [
-     3,
-     7
-    ],
-    "munger": [
-     5,
-     6
-    ],
-    "pabrai": [
-     3,
-     7
-    ]
-   }
-  },
-  {
-   "ticker": "YUM",
-   "slug": "YUM",
-   "company": "Yum! Brands",
-   "sector": "Consumer discretionary",
-   "verdict": "WATCHLIST",
-   "score": 70,
-   "price": 160.7,
-   "mos": -49.3,
-   "moat": "Wide",
-   "quality": 8.06,
-   "value_per_dollar": 0.67,
-   "interesting_below": 75.35,
-   "scores": {
-    "meaning": 10,
-    "moat": 8,
-    "industry": 8,
-    "management": 7,
-    "financial_health": 8,
-    "valuation": 3
-   },
-   "lenses": {
-    "graham": [
-     3,
-     8
-    ],
-    "buffett": [
-     4,
-     8
-    ],
-    "lynch": [
-     3,
-     7
-    ],
-    "munger": [
-     5,
-     6
-    ],
-    "pabrai": [
-     3,
-     7
-    ]
-   }
-  },
-  {
-   "ticker": "BSX",
-   "slug": "BSX",
-   "company": "Boston Scientific",
-   "sector": "Health care",
-   "verdict": "WATCHLIST",
-   "score": 69,
-   "price": 41.98,
-   "mos": -22.9,
-   "moat": "Narrow",
-   "quality": 7.62,
-   "value_per_dollar": 0.814,
-   "interesting_below": 23.91,
-   "scores": {
-    "meaning": 7,
-    "moat": 7,
-    "industry": 6,
-    "management": 7,
-    "financial_health": 10,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     6,
-     8
-    ],
-    "lynch": [
-     4,
-     4
-    ],
-    "munger": [
-     5,
-     6
-    ],
-    "pabrai": [
-     2,
-     5
-    ]
-   }
-  },
-  {
    "ticker": "CHD",
    "slug": "CHD",
    "company": "Church & Dwight",
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 69,
-   "price": 110.84,
-   "mos": -93.1,
+   "price": 112.62,
+   "mos": -93.3,
    "moat": "Narrow",
    "quality": 8.38,
-   "value_per_dollar": 0.518,
-   "interesting_below": 40.17,
+   "value_per_dollar": 0.517,
+   "interesting_below": 40.77,
    "scores": {
     "meaning": 10,
     "moat": 7,
@@ -3047,12 +2739,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 69,
-   "price": 309.62,
-   "mos": -107.0,
+   "price": 323.94,
+   "mos": -112.4,
    "moat": "Wide",
    "quality": 8.38,
-   "value_per_dollar": 0.483,
-   "interesting_below": 104.7,
+   "value_per_dollar": 0.471,
+   "interesting_below": 106.75,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -3091,12 +2783,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 69,
-   "price": 310.0,
-   "mos": -74.9,
+   "price": 334.27,
+   "mos": -85.6,
    "moat": "Wide",
    "quality": 8.38,
-   "value_per_dollar": 0.572,
-   "interesting_below": 124.07,
+   "value_per_dollar": 0.539,
+   "interesting_below": 126.07,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -3135,12 +2827,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 342.56,
-   "mos": -171.3,
+   "price": 358.54,
+   "mos": -179.7,
    "moat": "Wide",
    "quality": 8.31,
-   "value_per_dollar": 0.369,
-   "interesting_below": 88.39,
+   "value_per_dollar": 0.357,
+   "interesting_below": 89.72,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -3179,12 +2871,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 244.48,
-   "mos": -71.9,
+   "price": 251.88,
+   "mos": -74.3,
    "moat": "Wide",
    "quality": 8.31,
-   "value_per_dollar": 0.582,
-   "interesting_below": 99.58,
+   "value_per_dollar": 0.574,
+   "interesting_below": 101.16,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -3217,18 +2909,62 @@
    }
   },
   {
+   "ticker": "CAT",
+   "slug": "CAT",
+   "company": "Caterpillar",
+   "sector": "Industrials",
+   "verdict": "WATCHLIST",
+   "score": 68,
+   "price": 561.74,
+   "mos": -59.5,
+   "moat": "Wide",
+   "quality": 8.0,
+   "value_per_dollar": 0.627,
+   "interesting_below": 246.47,
+   "scores": {
+    "meaning": 9,
+    "moat": 8,
+    "industry": 7,
+    "management": 8,
+    "financial_health": 8,
+    "valuation": 2
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     5,
+     8
+    ],
+    "lynch": [
+     4,
+     6
+    ],
+    "munger": [
+     5,
+     6
+    ],
+    "pabrai": [
+     4,
+     7
+    ]
+   }
+  },
+  {
    "ticker": "CMCSA",
    "slug": "CMCSA",
    "company": "Comcast",
    "sector": "Communication services",
    "verdict": "PASS",
    "score": 68,
-   "price": 24.9,
-   "mos": 49.2,
+   "price": 26.08,
+   "mos": 47.5,
    "moat": "Narrow",
    "quality": 6.25,
-   "value_per_dollar": 1.968,
-   "interesting_below": 34.3,
+   "value_per_dollar": 1.904,
+   "interesting_below": 34.76,
    "scores": {
     "meaning": 8,
     "moat": 5,
@@ -3261,46 +2997,46 @@
    }
   },
   {
-   "ticker": "CRM",
-   "slug": "CRM",
-   "company": "Salesforce",
-   "sector": "Technology",
+   "ticker": "CMI",
+   "slug": "CMI",
+   "company": "Cummins",
+   "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 180.62,
-   "mos": -8.2,
-   "moat": "Wide",
-   "quality": 7.19,
-   "value_per_dollar": 0.924,
-   "interesting_below": 116.88,
+   "price": 431.16,
+   "mos": -32.9,
+   "moat": "Narrow",
+   "quality": 7.81,
+   "value_per_dollar": 0.753,
+   "interesting_below": 227.13,
    "scores": {
-    "meaning": 8,
+    "meaning": 9,
     "moat": 7,
-    "industry": 5,
-    "management": 6,
+    "industry": 6,
+    "management": 8,
     "financial_health": 9,
-    "valuation": 5
+    "valuation": 3
    },
    "lenses": {
     "graham": [
-     4,
+     5,
      8
     ],
     "buffett": [
-     6,
+     7,
      8
     ],
     "lynch": [
-     6,
-     7
+     4,
+     6
     ],
     "munger": [
-     5,
-     6
+     3,
+     4
     ],
     "pabrai": [
-     3,
-     6
+     2,
+     5
     ]
    }
   },
@@ -3311,12 +3047,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 339.04,
-   "mos": -51.8,
+   "price": 362.15,
+   "mos": -59.6,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 0.659,
-   "interesting_below": 156.31,
+   "value_per_dollar": 0.627,
+   "interesting_below": 158.88,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -3355,12 +3091,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 261.51,
-   "mos": -157.8,
+   "price": 278.74,
+   "mos": -171.4,
    "moat": "Wide",
    "quality": 8.25,
-   "value_per_dollar": 0.388,
-   "interesting_below": 71.01,
+   "value_per_dollar": 0.369,
+   "interesting_below": 71.9,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -3399,12 +3135,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 96.99,
-   "mos": -128.1,
+   "price": 97.4,
+   "mos": -124.9,
    "moat": "Wide",
    "quality": 8.25,
-   "value_per_dollar": 0.438,
-   "interesting_below": 29.77,
+   "value_per_dollar": 0.445,
+   "interesting_below": 30.31,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -3443,12 +3179,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 1347.11,
-   "mos": -127.2,
+   "price": 1392.38,
+   "mos": -129.3,
    "moat": "Wide",
    "quality": 8.19,
-   "value_per_dollar": 0.44,
-   "interesting_below": 415.12,
+   "value_per_dollar": 0.436,
+   "interesting_below": 425.09,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -3481,18 +3217,62 @@
    }
   },
   {
+   "ticker": "LMT",
+   "slug": "LMT",
+   "company": "Lockheed Martin",
+   "sector": "Industrials",
+   "verdict": "WATCHLIST",
+   "score": 68,
+   "price": 605.88,
+   "mos": -54.5,
+   "moat": "Wide",
+   "quality": 7.94,
+   "value_per_dollar": 0.647,
+   "interesting_below": 274.44,
+   "scores": {
+    "meaning": 9,
+    "moat": 8,
+    "industry": 8,
+    "management": 7,
+    "financial_health": 8,
+    "valuation": 2
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     4,
+     8
+    ],
+    "lynch": [
+     3,
+     6
+    ],
+    "munger": [
+     6,
+     7
+    ],
+    "pabrai": [
+     4,
+     7
+    ]
+   }
+  },
+  {
    "ticker": "MSI",
    "slug": "MSI",
    "company": "Motorola Solutions",
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 520.21,
-   "mos": -140.2,
+   "price": 544.83,
+   "mos": -147.5,
    "moat": "Wide",
    "quality": 8.25,
-   "value_per_dollar": 0.416,
-   "interesting_below": 151.61,
+   "value_per_dollar": 0.404,
+   "interesting_below": 154.09,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -3531,12 +3311,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 1666.88,
-   "mos": -124.0,
+   "price": 1680.49,
+   "mos": -121.8,
    "moat": "Wide",
    "quality": 8.31,
-   "value_per_dollar": 0.446,
-   "interesting_below": 520.86,
+   "value_per_dollar": 0.451,
+   "interesting_below": 530.27,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -3569,25 +3349,25 @@
    }
   },
   {
-   "ticker": "PCAR",
-   "slug": "PCAR",
-   "company": "PACCAR",
-   "sector": "Industrials",
-   "verdict": "PASS",
+   "ticker": "NVDA",
+   "slug": "NVDA",
+   "company": "NVIDIA",
+   "sector": "Technology",
+   "verdict": "TOO_HARD",
    "score": 68,
-   "price": 102.2,
-   "mos": -24.4,
-   "moat": "Narrow",
-   "quality": 7.5,
-   "value_per_dollar": 0.804,
-   "interesting_below": 57.49,
+   "price": 150.49,
+   "mos": -41.0,
+   "moat": "Wide",
+   "quality": 7.69,
+   "value_per_dollar": 0.709,
+   "interesting_below": 74.71,
    "scores": {
-    "meaning": 9,
-    "moat": 7,
-    "industry": 6,
+    "meaning": 7,
+    "moat": 8,
+    "industry": 3,
     "management": 9,
-    "financial_health": 7,
-    "valuation": 4
+    "financial_health": 9,
+    "valuation": 3
    },
    "lenses": {
     "graham": [
@@ -3595,20 +3375,20 @@
      8
     ],
     "buffett": [
-     1,
-     7
+     7,
+     8
     ],
     "lynch": [
-     4,
+     5,
      6
     ],
     "munger": [
-     4,
-     4
+     3,
+     5
     ],
     "pabrai": [
-     1,
-     5
+     2,
+     7
     ]
    }
   },
@@ -3619,12 +3399,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 871.86,
-   "mos": -114.6,
+   "price": 912.36,
+   "mos": -121.0,
    "moat": "Wide",
    "quality": 8.25,
-   "value_per_dollar": 0.466,
-   "interesting_below": 284.33,
+   "value_per_dollar": 0.453,
+   "interesting_below": 289.02,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -3644,7 +3424,7 @@
     ],
     "lynch": [
      3,
-     5
+     6
     ],
     "munger": [
      4,
@@ -3657,45 +3437,133 @@
    }
   },
   {
-   "ticker": "RCL",
-   "slug": "RCL",
-   "company": "Royal Caribbean Group",
-   "sector": "Consumer discretionary",
+   "ticker": "TEL",
+   "slug": "TEL",
+   "company": "TE Connectivity",
+   "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 68,
-   "price": 296.48,
-   "mos": -25.8,
+   "price": 217.82,
+   "mos": -37.0,
    "moat": "Narrow",
-   "quality": 7.44,
-   "value_per_dollar": 0.795,
-   "interesting_below": 164.91,
+   "quality": 7.69,
+   "value_per_dollar": 0.73,
+   "interesting_below": 111.33,
    "scores": {
     "meaning": 9,
     "moat": 7,
     "industry": 7,
     "management": 8,
-    "financial_health": 7,
-    "valuation": 4
+    "financial_health": 8,
+    "valuation": 3
    },
    "lenses": {
     "graham": [
-     2,
-     7
+     4,
+     8
     ],
     "buffett": [
-     1,
-     7
+     5,
+     8
     ],
     "lynch": [
      4,
+     6
+    ],
+    "munger": [
+     6,
+     7
+    ],
+    "pabrai": [
+     2,
      5
+    ]
+   }
+  },
+  {
+   "ticker": "YUM",
+   "slug": "YUM",
+   "company": "Yum! Brands",
+   "sector": "Consumer discretionary",
+   "verdict": "WATCHLIST",
+   "score": 68,
+   "price": 166.97,
+   "mos": -51.7,
+   "moat": "Wide",
+   "quality": 8.06,
+   "value_per_dollar": 0.659,
+   "interesting_below": 77.07,
+   "scores": {
+    "meaning": 10,
+    "moat": 8,
+    "industry": 8,
+    "management": 7,
+    "financial_health": 8,
+    "valuation": 2
+   },
+   "lenses": {
+    "graham": [
+     3,
+     8
+    ],
+    "buffett": [
+     4,
+     8
+    ],
+    "lynch": [
+     3,
+     7
     ],
     "munger": [
      5,
      6
     ],
     "pabrai": [
-     1,
+     3,
+     7
+    ]
+   }
+  },
+  {
+   "ticker": "BSX",
+   "slug": "BSX",
+   "company": "Boston Scientific",
+   "sector": "Health care",
+   "verdict": "WATCHLIST",
+   "score": 67,
+   "price": 45.25,
+   "mos": -30.7,
+   "moat": "Narrow",
+   "quality": 7.62,
+   "value_per_dollar": 0.765,
+   "interesting_below": 24.23,
+   "scores": {
+    "meaning": 7,
+    "moat": 7,
+    "industry": 6,
+    "management": 7,
+    "financial_health": 10,
+    "valuation": 3
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     6,
+     8
+    ],
+    "lynch": [
+     3,
+     3
+    ],
+    "munger": [
+     5,
+     6
+    ],
+    "pabrai": [
+     2,
      5
     ]
    }
@@ -3707,12 +3575,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 67,
-   "price": 35.55,
-   "mos": -56.4,
+   "price": 37.32,
+   "mos": -61.8,
    "moat": "Narrow",
    "quality": 7.87,
-   "value_per_dollar": 0.639,
-   "interesting_below": 15.91,
+   "value_per_dollar": 0.618,
+   "interesting_below": 16.14,
    "scores": {
     "meaning": 10,
     "moat": 7,
@@ -3732,7 +3600,7 @@
     ],
     "lynch": [
      3,
-     5
+     6
     ],
     "munger": [
      5,
@@ -3751,12 +3619,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 67,
-   "price": 126.87,
-   "mos": -145.5,
+   "price": 140.86,
+   "mos": -169.3,
    "moat": "Wide",
    "quality": 8.12,
-   "value_per_dollar": 0.407,
-   "interesting_below": 36.18,
+   "value_per_dollar": 0.371,
+   "interesting_below": 36.61,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -3775,8 +3643,8 @@
      8
     ],
     "lynch": [
-     4,
-     6
+     3,
+     5
     ],
     "munger": [
      5,
@@ -3795,12 +3663,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 170.38,
-   "mos": -152.8,
+   "price": 180.05,
+   "mos": -163.2,
    "moat": "Wide",
    "quality": 8.0,
-   "value_per_dollar": 0.396,
-   "interesting_below": 47.18,
+   "value_per_dollar": 0.38,
+   "interesting_below": 47.89,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -3839,12 +3707,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 170.36,
-   "mos": -84.9,
+   "price": 179.16,
+   "mos": -92.5,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 0.541,
-   "interesting_below": 64.5,
+   "value_per_dollar": 0.52,
+   "interesting_below": 65.16,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -3883,11 +3751,11 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 47.04,
-   "mos": -22.9,
+   "price": 49.07,
+   "mos": -28.2,
    "moat": "Wide",
    "quality": 7.25,
-   "value_per_dollar": 0.813,
+   "value_per_dollar": 0.78,
    "interesting_below": 26.79,
    "scores": {
     "meaning": 7,
@@ -3927,12 +3795,12 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 1101.72,
-   "mos": -100.1,
+   "price": 1166.96,
+   "mos": -106.7,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 0.5,
-   "interesting_below": 385.5,
+   "value_per_dollar": 0.484,
+   "interesting_below": 395.27,
    "scores": {
     "meaning": 9,
     "moat": 9,
@@ -3965,18 +3833,62 @@
    }
   },
   {
+   "ticker": "CRM",
+   "slug": "CRM",
+   "company": "Salesforce",
+   "sector": "Technology",
+   "verdict": "WATCHLIST",
+   "score": 66,
+   "price": 198.21,
+   "mos": -17.6,
+   "moat": "Wide",
+   "quality": 7.19,
+   "value_per_dollar": 0.85,
+   "interesting_below": 117.98,
+   "scores": {
+    "meaning": 8,
+    "moat": 7,
+    "industry": 5,
+    "management": 6,
+    "financial_health": 9,
+    "valuation": 4
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     6,
+     8
+    ],
+    "lynch": [
+     6,
+     7
+    ],
+    "munger": [
+     5,
+     6
+    ],
+    "pabrai": [
+     2,
+     6
+    ]
+   }
+  },
+  {
    "ticker": "EW",
    "slug": "EW",
    "company": "Edwards Lifesciences",
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 101.85,
-   "mos": -166.9,
+   "price": 106.0,
+   "mos": -173.2,
    "moat": "Wide",
    "quality": 8.0,
-   "value_per_dollar": 0.375,
-   "interesting_below": 26.71,
+   "value_per_dollar": 0.366,
+   "interesting_below": 27.16,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -4009,62 +3921,18 @@
    }
   },
   {
-   "ticker": "ITW",
-   "slug": "ITW",
-   "company": "Illinois Tool Works",
-   "sector": "Industrials",
-   "verdict": "PASS",
-   "score": 66,
-   "price": 273.57,
-   "mos": -66.7,
-   "moat": "Wide",
-   "quality": 7.81,
-   "value_per_dollar": 0.6,
-   "interesting_below": 114.85,
-   "scores": {
-    "meaning": 9,
-    "moat": 8,
-    "industry": 8,
-    "management": 9,
-    "financial_health": 6,
-    "valuation": 2
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     5,
-     8
-    ],
-    "lynch": [
-     2,
-     7
-    ],
-    "munger": [
-     5,
-     7
-    ],
-    "pabrai": [
-     4,
-     7
-    ]
-   }
-  },
-  {
    "ticker": "NOC",
    "slug": "NOC",
    "company": "Northrop Grumman",
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 534.31,
-   "mos": -53.5,
+   "price": 561.47,
+   "mos": -58.5,
    "moat": "Wide",
    "quality": 7.81,
-   "value_per_dollar": 0.651,
-   "interesting_below": 243.63,
+   "value_per_dollar": 0.631,
+   "interesting_below": 247.94,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -4103,12 +3971,12 @@
    "sector": "Industrials",
    "verdict": "PASS",
    "score": 66,
-   "price": 311.01,
-   "mos": -146.7,
+   "price": 327.4,
+   "mos": -152.4,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 0.405,
-   "interesting_below": 88.26,
+   "value_per_dollar": 0.396,
+   "interesting_below": 90.8,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -4147,12 +4015,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 168.09,
-   "mos": -99.0,
+   "price": 176.01,
+   "mos": -104.9,
    "moat": "Wide",
    "quality": 8.06,
-   "value_per_dollar": 0.502,
-   "interesting_below": 59.12,
+   "value_per_dollar": 0.488,
+   "interesting_below": 60.14,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -4185,25 +4053,25 @@
    }
   },
   {
-   "ticker": "PYPL",
-   "slug": "PYPL",
-   "company": "PayPal",
-   "sector": "Financials",
-   "verdict": "TOO_HARD",
+   "ticker": "PCAR",
+   "slug": "PCAR",
+   "company": "PACCAR",
+   "sector": "Industrials",
+   "verdict": "PASS",
    "score": 66,
-   "price": 53.29,
-   "mos": 36.4,
+   "price": 109.97,
+   "mos": -32.9,
    "moat": "Narrow",
-   "quality": 5.94,
-   "value_per_dollar": 1.571,
-   "interesting_below": 58.62,
+   "quality": 7.5,
+   "value_per_dollar": 0.752,
+   "interesting_below": 57.92,
    "scores": {
-    "meaning": 6,
-    "moat": 5,
-    "industry": 4,
-    "management": 6,
-    "financial_health": 8,
-    "valuation": 9
+    "meaning": 9,
+    "moat": 7,
+    "industry": 6,
+    "management": 9,
+    "financial_health": 7,
+    "valuation": 3
    },
    "lenses": {
     "graham": [
@@ -4211,20 +4079,64 @@
      8
     ],
     "buffett": [
-     7,
-     8
+     1,
+     7
     ],
     "lynch": [
-     2,
-     4
+     3,
+     5
     ],
     "munger": [
+     4,
+     4
+    ],
+    "pabrai": [
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "ticker": "RCL",
+   "slug": "RCL",
+   "company": "Royal Caribbean Group",
+   "sector": "Consumer discretionary",
+   "verdict": "WATCHLIST",
+   "score": 66,
+   "price": 315.35,
+   "mos": -32.1,
+   "moat": "Narrow",
+   "quality": 7.44,
+   "value_per_dollar": 0.757,
+   "interesting_below": 167.08,
+   "scores": {
+    "meaning": 9,
+    "moat": 7,
+    "industry": 7,
+    "management": 8,
+    "financial_health": 7,
+    "valuation": 3
+   },
+   "lenses": {
+    "graham": [
      2,
+     7
+    ],
+    "buffett": [
+     1,
+     7
+    ],
+    "lynch": [
+     4,
+     5
+    ],
+    "munger": [
+     5,
      6
     ],
     "pabrai": [
-     3,
-     6
+     1,
+     5
     ]
    }
   },
@@ -4235,12 +4147,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 361.93,
-   "mos": -112.3,
+   "price": 394.25,
+   "mos": -128.1,
    "moat": "Wide",
    "quality": 7.94,
-   "value_per_dollar": 0.471,
-   "interesting_below": 119.33,
+   "value_per_dollar": 0.438,
+   "interesting_below": 121.01,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -4279,12 +4191,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 1121.22,
-   "mos": -55.7,
+   "price": 1175.32,
+   "mos": -59.0,
    "moat": "Wide",
    "quality": 7.75,
-   "value_per_dollar": 0.642,
-   "interesting_below": 503.98,
+   "value_per_dollar": 0.629,
+   "interesting_below": 517.42,
    "scores": {
     "meaning": 8,
     "moat": 9,
@@ -4323,12 +4235,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 66,
-   "price": 127.95,
-   "mos": -320.7,
+   "price": 133.13,
+   "mos": -329.5,
    "moat": "Wide",
    "quality": 8.0,
-   "value_per_dollar": 0.238,
-   "interesting_below": 21.29,
+   "value_per_dollar": 0.233,
+   "interesting_below": 21.7,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -4367,12 +4279,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 65,
-   "price": 302.63,
-   "mos": -92.3,
+   "price": 322.04,
+   "mos": -102.5,
    "moat": "Wide",
    "quality": 7.87,
-   "value_per_dollar": 0.52,
-   "interesting_below": 110.17,
+   "value_per_dollar": 0.494,
+   "interesting_below": 111.32,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -4411,12 +4323,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 65,
-   "price": 304.41,
-   "mos": -208.1,
+   "price": 312.34,
+   "mos": -211.1,
    "moat": "Wide",
    "quality": 7.87,
-   "value_per_dollar": 0.325,
-   "interesting_below": 69.15,
+   "value_per_dollar": 0.321,
+   "interesting_below": 70.27,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -4443,7 +4355,7 @@
      5
     ],
     "pabrai": [
-     2,
+     3,
      7
     ]
    }
@@ -4455,7 +4367,7 @@
    "sector": "Utilities",
    "verdict": "PASS",
    "score": 65,
-   "price": 83.45,
+   "price": 84.95,
    "mos": null,
    "moat": "Wide",
    "quality": 7.62,
@@ -4499,12 +4411,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 65,
-   "price": 669.54,
-   "mos": -187.8,
+   "price": 683.04,
+   "mos": -188.4,
    "moat": "Wide",
    "quality": 7.87,
    "value_per_dollar": 0.347,
-   "interesting_below": 162.83,
+   "interesting_below": 165.76,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -4543,12 +4455,12 @@
    "sector": "Communication services",
    "verdict": "PASS",
    "score": 65,
-   "price": 165.6,
-   "mos": 12.3,
+   "price": 170.19,
+   "mos": 11.8,
    "moat": "Narrow",
    "quality": 6.37,
-   "value_per_dollar": 1.14,
-   "interesting_below": 132.12,
+   "value_per_dollar": 1.134,
+   "interesting_below": 135.08,
    "scores": {
     "meaning": 9,
     "moat": 6,
@@ -4575,7 +4487,7 @@
      6
     ],
     "pabrai": [
-     4,
+     3,
      6
     ]
    }
@@ -4587,12 +4499,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 103.0,
-   "mos": -129.5,
+   "price": 108.07,
+   "mos": -137.0,
    "moat": "Wide",
    "quality": 7.75,
-   "value_per_dollar": 0.436,
-   "interesting_below": 31.42,
+   "value_per_dollar": 0.422,
+   "interesting_below": 31.92,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -4631,12 +4543,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 345.92,
-   "mos": -211.8,
+   "price": 346.0,
+   "mos": -207.0,
    "moat": "Wide",
    "quality": 7.69,
-   "value_per_dollar": 0.321,
-   "interesting_below": 77.65,
+   "value_per_dollar": 0.326,
+   "interesting_below": 78.9,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -4675,12 +4587,12 @@
    "sector": "Consumer discretionary",
    "verdict": "PASS",
    "score": 64,
-   "price": 246.82,
-   "mos": -110.8,
+   "price": 254.12,
+   "mos": -112.5,
    "moat": "Wide",
    "quality": 7.81,
-   "value_per_dollar": 0.474,
-   "interesting_below": 81.94,
+   "value_per_dollar": 0.471,
+   "interesting_below": 83.71,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -4691,7 +4603,7 @@
    },
    "lenses": {
     "graham": [
-     2,
+     3,
      8
     ],
     "buffett": [
@@ -4719,12 +4631,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 64,
-   "price": 167.62,
-   "mos": -132.0,
+   "price": 174.73,
+   "mos": -139.4,
    "moat": "Narrow",
    "quality": 7.75,
-   "value_per_dollar": 0.431,
-   "interesting_below": 50.56,
+   "value_per_dollar": 0.418,
+   "interesting_below": 51.08,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -4763,11 +4675,11 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 141.24,
-   "mos": -82.1,
+   "price": 149.66,
+   "mos": -92.9,
    "moat": "Wide",
    "quality": 7.69,
-   "value_per_dollar": 0.549,
+   "value_per_dollar": 0.518,
    "interesting_below": 54.31,
    "scores": {
     "meaning": 8,
@@ -4801,62 +4713,18 @@
    }
   },
   {
-   "ticker": "DELL",
-   "slug": "DELL",
-   "company": "Dell Technologies",
-   "sector": "Technology",
-   "verdict": "TOO_HARD",
-   "score": 64,
-   "price": 278.02,
-   "mos": -29.6,
-   "moat": "Narrow",
-   "quality": 7.0,
-   "value_per_dollar": 0.772,
-   "interesting_below": 150.18,
-   "scores": {
-    "meaning": 7,
-    "moat": 6,
-    "industry": 4,
-    "management": 8,
-    "financial_health": 9,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     6,
-     8
-    ],
-    "lynch": [
-     3,
-     6
-    ],
-    "munger": [
-     4,
-     5
-    ],
-    "pabrai": [
-     1,
-     6
-    ]
-   }
-  },
-  {
    "ticker": "DG",
    "slug": "DG",
    "company": "Dollar General",
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 130.53,
-   "mos": -30.8,
+   "price": 138.84,
+   "mos": -36.7,
    "moat": "Narrow",
    "quality": 7.25,
-   "value_per_dollar": 0.764,
-   "interesting_below": 69.85,
+   "value_per_dollar": 0.731,
+   "interesting_below": 71.08,
    "scores": {
     "meaning": 10,
     "moat": 7,
@@ -4871,7 +4739,7 @@
      8
     ],
     "buffett": [
-     3,
+     2,
      8
     ],
     "lynch": [
@@ -4895,12 +4763,12 @@
    "sector": "Communication services",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 117.98,
-   "mos": -73.2,
+   "price": 127.24,
+   "mos": -83.5,
    "moat": "Wide",
    "quality": 7.75,
-   "value_per_dollar": 0.577,
-   "interesting_below": 47.68,
+   "value_per_dollar": 0.545,
+   "interesting_below": 48.53,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -4939,7 +4807,7 @@
    "sector": "Utilities",
    "verdict": "PASS",
    "score": 64,
-   "price": 129.78,
+   "price": 131.91,
    "mos": null,
    "moat": "Wide",
    "quality": 7.56,
@@ -4983,12 +4851,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 311.33,
-   "mos": -113.0,
+   "price": 325.92,
+   "mos": -119.4,
    "moat": "Narrow",
    "quality": 7.81,
-   "value_per_dollar": 0.469,
-   "interesting_below": 102.31,
+   "value_per_dollar": 0.456,
+   "interesting_below": 104.0,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -5027,12 +4895,12 @@
    "sector": "Communication services",
    "verdict": "TOO_HARD",
    "score": 64,
-   "price": 265.29,
-   "mos": -59.2,
+   "price": 274.96,
+   "mos": -63.1,
    "moat": "Wide",
    "quality": 7.56,
-   "value_per_dollar": 0.628,
-   "interesting_below": 116.63,
+   "value_per_dollar": 0.613,
+   "interesting_below": 118.0,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -5071,12 +4939,12 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 170.0,
-   "mos": -60.7,
+   "price": 178.49,
+   "mos": -65.5,
    "moat": "Wide",
    "quality": 7.56,
-   "value_per_dollar": 0.622,
-   "interesting_below": 74.07,
+   "value_per_dollar": 0.604,
+   "interesting_below": 75.51,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -5109,18 +4977,62 @@
    }
   },
   {
+   "ticker": "ITW",
+   "slug": "ITW",
+   "company": "Illinois Tool Works",
+   "sector": "Industrials",
+   "verdict": "PASS",
+   "score": 64,
+   "price": 284.14,
+   "mos": -70.1,
+   "moat": "Wide",
+   "quality": 7.81,
+   "value_per_dollar": 0.588,
+   "interesting_below": 116.96,
+   "scores": {
+    "meaning": 9,
+    "moat": 8,
+    "industry": 8,
+    "management": 9,
+    "financial_health": 6,
+    "valuation": 1
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     5,
+     8
+    ],
+    "lynch": [
+     2,
+     7
+    ],
+    "munger": [
+     5,
+     7
+    ],
+    "pabrai": [
+     4,
+     7
+    ]
+   }
+  },
+  {
    "ticker": "MAR",
    "slug": "MAR",
    "company": "Marriott International",
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 406.64,
-   "mos": -184.0,
+   "price": 421.01,
+   "mos": -188.1,
    "moat": "Wide",
    "quality": 7.81,
-   "value_per_dollar": 0.352,
-   "interesting_below": 100.22,
+   "value_per_dollar": 0.347,
+   "interesting_below": 102.29,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -5159,12 +5071,12 @@
    "sector": "Consumer staples",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 66.28,
+   "price": 67.77,
    "mos": -110.7,
    "moat": "Wide",
    "quality": 7.69,
    "value_per_dollar": 0.475,
-   "interesting_below": 22.02,
+   "interesting_below": 22.52,
    "scores": {
     "meaning": 10,
     "moat": 8,
@@ -5203,12 +5115,12 @@
    "sector": "Consumer staples",
    "verdict": "PASS",
    "score": 64,
-   "price": 74.87,
-   "mos": -4.6,
+   "price": 76.89,
+   "mos": -5.6,
    "moat": "Wide",
    "quality": 6.75,
-   "value_per_dollar": 0.956,
-   "interesting_below": 50.1,
+   "value_per_dollar": 0.947,
+   "interesting_below": 50.96,
    "scores": {
     "meaning": 9,
     "moat": 7,
@@ -5219,7 +5131,7 @@
    },
    "lenses": {
     "graham": [
-     6,
+     5,
      8
     ],
     "buffett": [
@@ -5241,62 +5153,18 @@
    }
   },
   {
-   "ticker": "ORCL",
-   "slug": "ORCL",
-   "company": "Oracle",
-   "sector": "Technology",
-   "verdict": "PASS",
-   "score": 64,
-   "price": 101.19,
-   "mos": -26.1,
-   "moat": "Wide",
-   "quality": 7.0,
-   "value_per_dollar": 0.793,
-   "interesting_below": 56.17,
-   "scores": {
-    "meaning": 8,
-    "moat": 8,
-    "industry": 5,
-    "management": 6,
-    "financial_health": 7,
-    "valuation": 4
-   },
-   "lenses": {
-    "graham": [
-     4,
-     8
-    ],
-    "buffett": [
-     1,
-     8
-    ],
-    "lynch": [
-     6,
-     7
-    ],
-    "munger": [
-     4,
-     6
-    ],
-    "pabrai": [
-     3,
-     6
-    ]
-   }
-  },
-  {
    "ticker": "PWR",
    "slug": "PWR",
    "company": "Quanta Services",
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 559.03,
-   "mos": -248.1,
+   "price": 580.6,
+   "mos": -255.7,
    "moat": "Narrow",
    "quality": 7.81,
-   "value_per_dollar": 0.287,
-   "interesting_below": 112.42,
+   "value_per_dollar": 0.281,
+   "interesting_below": 114.25,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -5329,17 +5197,61 @@
    }
   },
   {
+   "ticker": "PYPL",
+   "slug": "PYPL",
+   "company": "PayPal",
+   "sector": "Financials",
+   "verdict": "TOO_HARD",
+   "score": 64,
+   "price": 59.14,
+   "mos": 29.7,
+   "moat": "Narrow",
+   "quality": 5.94,
+   "value_per_dollar": 1.423,
+   "interesting_below": 58.9,
+   "scores": {
+    "meaning": 6,
+    "moat": 5,
+    "industry": 4,
+    "management": 6,
+    "financial_health": 8,
+    "valuation": 8
+   },
+   "lenses": {
+    "graham": [
+     5,
+     8
+    ],
+    "buffett": [
+     7,
+     8
+    ],
+    "lynch": [
+     2,
+     4
+    ],
+    "munger": [
+     2,
+     6
+    ],
+    "pabrai": [
+     2,
+     6
+    ]
+   }
+  },
+  {
    "ticker": "SCHW",
    "slug": "SCHW",
    "company": "Charles Schwab",
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 90.16,
-   "mos": -85.9,
+   "price": 94.06,
+   "mos": -94.0,
    "moat": "Wide",
    "quality": 7.69,
-   "value_per_dollar": 0.538,
+   "value_per_dollar": 0.516,
    "interesting_below": 33.94,
    "scores": {
     "meaning": 8,
@@ -5379,7 +5291,7 @@
    "sector": "Utilities",
    "verdict": "PASS",
    "score": 64,
-   "price": 93.13,
+   "price": 95.04,
    "mos": null,
    "moat": "Wide",
    "quality": 7.56,
@@ -5423,12 +5335,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 64,
-   "price": 515.02,
-   "mos": -130.8,
+   "price": 534.57,
+   "mos": -135.8,
    "moat": "Wide",
    "quality": 7.75,
-   "value_per_dollar": 0.433,
-   "interesting_below": 156.18,
+   "value_per_dollar": 0.424,
+   "interesting_below": 158.67,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -5467,12 +5379,12 @@
    "sector": "Communication services",
    "verdict": "PASS",
    "score": 64,
-   "price": 46.48,
-   "mos": 22.2,
+   "price": 47.54,
+   "mos": 22.5,
    "moat": "Narrow",
    "quality": 6.0,
-   "value_per_dollar": 1.285,
-   "interesting_below": 41.8,
+   "value_per_dollar": 1.29,
+   "interesting_below": 42.92,
    "scores": {
     "meaning": 9,
     "moat": 5,
@@ -5511,12 +5423,12 @@
    "sector": "Health care",
    "verdict": "TOO_HARD",
    "score": 63,
-   "price": 79.32,
-   "mos": -87.4,
+   "price": 85.15,
+   "mos": -99.0,
    "moat": "Narrow",
    "quality": 7.62,
-   "value_per_dollar": 0.534,
-   "interesting_below": 29.62,
+   "value_per_dollar": 0.502,
+   "interesting_below": 29.95,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -5555,12 +5467,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 63,
-   "price": 80.64,
-   "mos": -51.0,
+   "price": 84.62,
+   "mos": -55.5,
    "moat": "Wide",
    "quality": 7.38,
-   "value_per_dollar": 0.662,
-   "interesting_below": 37.39,
+   "value_per_dollar": 0.643,
+   "interesting_below": 38.09,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -5599,12 +5511,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 63,
-   "price": 263.75,
-   "mos": -359.5,
+   "price": 281.85,
+   "mos": -380.2,
    "moat": "Wide",
    "quality": 7.62,
-   "value_per_dollar": 0.218,
-   "interesting_below": 40.18,
+   "value_per_dollar": 0.208,
+   "interesting_below": 41.08,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -5643,12 +5555,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 63,
-   "price": 339.85,
-   "mos": -4.9,
+   "price": 351.41,
+   "mos": -6.9,
    "moat": "Wide",
    "quality": 6.62,
-   "value_per_dollar": 0.954,
-   "interesting_below": 226.85,
+   "value_per_dollar": 0.936,
+   "interesting_below": 230.19,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -5687,12 +5599,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 63,
-   "price": 174.52,
-   "mos": -128.8,
+   "price": 181.93,
+   "mos": -135.1,
    "moat": "Wide",
    "quality": 7.62,
-   "value_per_dollar": 0.437,
-   "interesting_below": 53.4,
+   "value_per_dollar": 0.425,
+   "interesting_below": 54.17,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -5719,7 +5631,7 @@
      7
     ],
     "pabrai": [
-     4,
+     3,
      6
     ]
    }
@@ -5731,12 +5643,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 62,
-   "price": 69.72,
-   "mos": -101.0,
+   "price": 75.14,
+   "mos": -112.9,
    "moat": "Narrow",
    "quality": 7.56,
-   "value_per_dollar": 0.497,
-   "interesting_below": 24.28,
+   "value_per_dollar": 0.47,
+   "interesting_below": 24.71,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -5755,8 +5667,8 @@
      8
     ],
     "lynch": [
-     4,
-     6
+     3,
+     5
     ],
     "munger": [
      3,
@@ -5769,25 +5681,25 @@
    }
   },
   {
-   "ticker": "CDW",
-   "slug": "CDW",
-   "company": "CDW",
+   "ticker": "DELL",
+   "slug": "DELL",
+   "company": "Dell Technologies",
    "sector": "Technology",
-   "verdict": "PASS",
+   "verdict": "TOO_HARD",
    "score": 62,
-   "price": 161.78,
-   "mos": -21.1,
+   "price": 316.96,
+   "mos": -46.6,
    "moat": "Narrow",
-   "quality": 6.69,
-   "value_per_dollar": 0.825,
-   "interesting_below": 93.48,
+   "quality": 7.0,
+   "value_per_dollar": 0.682,
+   "interesting_below": 151.29,
    "scores": {
-    "meaning": 8,
+    "meaning": 7,
     "moat": 6,
-    "industry": 6,
-    "management": 7,
-    "financial_health": 7,
-    "valuation": 4
+    "industry": 4,
+    "management": 8,
+    "financial_health": 9,
+    "valuation": 3
    },
    "lenses": {
     "graham": [
@@ -5795,7 +5707,7 @@
      8
     ],
     "buffett": [
-     4,
+     6,
      8
     ],
     "lynch": [
@@ -5803,12 +5715,12 @@
      6
     ],
     "munger": [
-     5,
-     7
+     4,
+     5
     ],
     "pabrai": [
      1,
-     5
+     6
     ]
    }
   },
@@ -5819,12 +5731,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 62,
-   "price": 356.25,
-   "mos": -173.4,
+   "price": 369.94,
+   "mos": -178.5,
    "moat": "Wide",
    "quality": 7.5,
-   "value_per_dollar": 0.366,
-   "interesting_below": 91.22,
+   "value_per_dollar": 0.359,
+   "interesting_below": 92.98,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -5857,62 +5769,18 @@
    }
   },
   {
-   "ticker": "MS",
-   "slug": "MS",
-   "company": "Morgan Stanley",
-   "sector": "Financials",
-   "verdict": "WATCHLIST",
-   "score": 62,
-   "price": 165.67,
-   "mos": -47.7,
-   "moat": "Wide",
-   "quality": 6.94,
-   "value_per_dollar": 0.677,
-   "interesting_below": 78.52,
-   "scores": {
-    "meaning": 7,
-    "moat": 7,
-    "industry": 7,
-    "management": 8,
-    "financial_health": 6,
-    "valuation": 3
-   },
-   "lenses": {
-    "graham": [
-     4,
-     6
-    ],
-    "buffett": [
-     4,
-     4
-    ],
-    "lynch": [
-     2,
-     4
-    ],
-    "munger": [
-     2,
-     3
-    ],
-    "pabrai": [
-     2,
-     6
-    ]
-   }
-  },
-  {
    "ticker": "NOW",
    "slug": "NOW",
    "company": "ServiceNow",
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 62,
-   "price": 87.61,
-   "mos": -117.8,
+   "price": 92.8,
+   "mos": -128.0,
    "moat": "Wide",
    "quality": 7.44,
-   "value_per_dollar": 0.459,
-   "interesting_below": 28.16,
+   "value_per_dollar": 0.439,
+   "interesting_below": 28.5,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -5945,18 +5813,62 @@
    }
   },
   {
+   "ticker": "ORCL",
+   "slug": "ORCL",
+   "company": "Oracle",
+   "sector": "Technology",
+   "verdict": "PASS",
+   "score": 62,
+   "price": 107.13,
+   "mos": -31.2,
+   "moat": "Wide",
+   "quality": 7.0,
+   "value_per_dollar": 0.762,
+   "interesting_below": 57.17,
+   "scores": {
+    "meaning": 8,
+    "moat": 8,
+    "industry": 5,
+    "management": 6,
+    "financial_health": 7,
+    "valuation": 3
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     1,
+     8
+    ],
+    "lynch": [
+     6,
+     7
+    ],
+    "munger": [
+     4,
+     6
+    ],
+    "pabrai": [
+     3,
+     6
+    ]
+   }
+  },
+  {
    "ticker": "ROP",
    "slug": "ROP",
    "company": "Roper Technologies",
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 62,
-   "price": 459.83,
-   "mos": -58.3,
+   "price": 484.45,
+   "mos": -64.8,
    "moat": "Narrow",
    "quality": 7.31,
-   "value_per_dollar": 0.632,
-   "interesting_below": 203.29,
+   "value_per_dollar": 0.607,
+   "interesting_below": 205.78,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -5995,12 +5907,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 62,
-   "price": 190.17,
-   "mos": -128.8,
+   "price": 198.48,
+   "mos": -133.3,
    "moat": "Wide",
    "quality": 7.44,
-   "value_per_dollar": 0.437,
-   "interesting_below": 58.19,
+   "value_per_dollar": 0.429,
+   "interesting_below": 59.56,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -6039,12 +5951,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 61,
-   "price": 220.36,
-   "mos": -153.8,
+   "price": 228.89,
+   "mos": -159.8,
    "moat": "Wide",
    "quality": 7.38,
-   "value_per_dollar": 0.394,
-   "interesting_below": 60.77,
+   "value_per_dollar": 0.385,
+   "interesting_below": 61.67,
    "scores": {
     "meaning": 8,
     "moat": 8,
@@ -6083,12 +5995,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 61,
-   "price": 150.93,
-   "mos": -107.1,
+   "price": 162.29,
+   "mos": -119.0,
    "moat": "Wide",
    "quality": 7.38,
-   "value_per_dollar": 0.483,
-   "interesting_below": 51.02,
+   "value_per_dollar": 0.457,
+   "interesting_below": 51.87,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -6099,7 +6011,7 @@
    },
    "lenses": {
     "graham": [
-     5,
+     4,
      8
     ],
     "buffett": [
@@ -6127,12 +6039,12 @@
    "sector": "Technology",
    "verdict": "PASS",
    "score": 61,
-   "price": 694.31,
-   "mos": -27.0,
+   "price": 708.57,
+   "mos": -26.9,
    "moat": "Narrow",
    "quality": 6.62,
    "value_per_dollar": 0.788,
-   "interesting_below": 382.82,
+   "interesting_below": 390.94,
    "scores": {
     "meaning": 8,
     "moat": 6,
@@ -6143,7 +6055,7 @@
    },
    "lenses": {
     "graham": [
-     3,
+     4,
      8
     ],
     "buffett": [
@@ -6171,12 +6083,12 @@
    "sector": "Consumer staples",
    "verdict": "PASS",
    "score": 61,
-   "price": 35.74,
-   "mos": 22.6,
+   "price": 35.85,
+   "mos": 24.3,
    "moat": "Narrow",
    "quality": 5.62,
-   "value_per_dollar": 1.293,
-   "interesting_below": 32.34,
+   "value_per_dollar": 1.321,
+   "interesting_below": 33.14,
    "scores": {
     "meaning": 10,
     "moat": 6,
@@ -6215,12 +6127,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 61,
-   "price": 270.47,
-   "mos": -148.3,
+   "price": 275.51,
+   "mos": -149.5,
    "moat": "Narrow",
    "quality": 7.38,
-   "value_per_dollar": 0.403,
-   "interesting_below": 76.24,
+   "value_per_dollar": 0.401,
+   "interesting_below": 77.3,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -6259,12 +6171,12 @@
    "sector": "Consumer discretionary",
    "verdict": "PASS",
    "score": 61,
-   "price": 220.84,
-   "mos": -20.2,
+   "price": 236.46,
+   "mos": -26.6,
    "moat": "Wide",
    "quality": 6.62,
-   "value_per_dollar": 0.832,
-   "interesting_below": 128.62,
+   "value_per_dollar": 0.79,
+   "interesting_below": 130.77,
    "scores": {
     "meaning": 9,
     "moat": 7,
@@ -6303,12 +6215,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 61,
-   "price": 183.27,
-   "mos": -107.3,
+   "price": 192.69,
+   "mos": -115.2,
    "moat": "Wide",
    "quality": 7.38,
-   "value_per_dollar": 0.482,
-   "interesting_below": 61.89,
+   "value_per_dollar": 0.465,
+   "interesting_below": 62.67,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -6347,11 +6259,11 @@
    "sector": "Financials",
    "verdict": "WATCHLIST",
    "score": 61,
-   "price": 56.05,
-   "mos": -19.8,
+   "price": 59.29,
+   "mos": -26.7,
    "moat": "Narrow",
    "quality": 6.56,
-   "value_per_dollar": 0.835,
+   "value_per_dollar": 0.789,
    "interesting_below": 32.76,
    "scores": {
     "meaning": 8,
@@ -6363,7 +6275,7 @@
    },
    "lenses": {
     "graham": [
-     5,
+     4,
      6
     ],
     "buffett": [
@@ -6385,18 +6297,62 @@
    }
   },
   {
+   "ticker": "CDW",
+   "slug": "CDW",
+   "company": "CDW",
+   "sector": "Technology",
+   "verdict": "PASS",
+   "score": 60,
+   "price": 179.1,
+   "mos": -32.8,
+   "moat": "Narrow",
+   "quality": 6.69,
+   "value_per_dollar": 0.753,
+   "interesting_below": 94.4,
+   "scores": {
+    "meaning": 8,
+    "moat": 6,
+    "industry": 6,
+    "management": 7,
+    "financial_health": 7,
+    "valuation": 3
+   },
+   "lenses": {
+    "graham": [
+     3,
+     8
+    ],
+    "buffett": [
+     4,
+     8
+    ],
+    "lynch": [
+     3,
+     6
+    ],
+    "munger": [
+     5,
+     7
+    ],
+    "pabrai": [
+     1,
+     5
+    ]
+   }
+  },
+  {
    "ticker": "CSCO",
    "slug": "CSCO",
    "company": "Cisco Systems",
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 60,
-   "price": 90.64,
-   "mos": -150.9,
+   "price": 97.04,
+   "mos": -165.0,
    "moat": "Narrow",
    "quality": 7.19,
-   "value_per_dollar": 0.399,
-   "interesting_below": 25.29,
+   "value_per_dollar": 0.377,
+   "interesting_below": 25.64,
    "scores": {
     "meaning": 8,
     "moat": 6,
@@ -6435,12 +6391,12 @@
    "sector": "Industrials",
    "verdict": "PASS",
    "score": 60,
-   "price": 49.1,
-   "mos": -85.5,
+   "price": 51.38,
+   "mos": -90.1,
    "moat": "Wide",
    "quality": 7.19,
-   "value_per_dollar": 0.539,
-   "interesting_below": 18.52,
+   "value_per_dollar": 0.526,
+   "interesting_below": 18.92,
    "scores": {
     "meaning": 10,
     "moat": 9,
@@ -6479,12 +6435,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 60,
-   "price": 303.99,
-   "mos": -18.3,
+   "price": 311.6,
+   "mos": -18.5,
    "moat": "Narrow",
    "quality": 6.5,
-   "value_per_dollar": 0.845,
-   "interesting_below": 179.86,
+   "value_per_dollar": 0.844,
+   "interesting_below": 184.14,
    "scores": {
     "meaning": 9,
     "moat": 6,
@@ -6523,12 +6479,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 60,
-   "price": 124.56,
-   "mos": -129.4,
+   "price": 139.48,
+   "mos": -154.2,
    "moat": "Narrow",
    "quality": 7.31,
-   "value_per_dollar": 0.436,
-   "interesting_below": 38.02,
+   "value_per_dollar": 0.393,
+   "interesting_below": 38.4,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -6567,12 +6523,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 60,
-   "price": 94.38,
-   "mos": -329.7,
+   "price": 105.08,
+   "mos": -369.8,
    "moat": "Narrow",
    "quality": 7.25,
-   "value_per_dollar": 0.233,
-   "interesting_below": 15.37,
+   "value_per_dollar": 0.213,
+   "interesting_below": 15.66,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -6605,45 +6561,45 @@
    }
   },
   {
-   "ticker": "REGN",
-   "slug": "REGN",
-   "company": "Regeneron Pharmaceuticals",
-   "sector": "Health care",
-   "verdict": "TOO_HARD",
+   "ticker": "MS",
+   "slug": "MS",
+   "company": "Morgan Stanley",
+   "sector": "Financials",
+   "verdict": "WATCHLIST",
    "score": 60,
-   "price": 920.69,
-   "mos": -67.0,
-   "moat": "Narrow",
+   "price": 170.88,
+   "mos": -52.3,
+   "moat": "Wide",
    "quality": 6.94,
-   "value_per_dollar": 0.599,
-   "interesting_below": 385.87,
+   "value_per_dollar": 0.656,
+   "interesting_below": 78.52,
    "scores": {
     "meaning": 7,
     "moat": 7,
-    "industry": 5,
+    "industry": 7,
     "management": 8,
-    "financial_health": 7,
+    "financial_health": 6,
     "valuation": 2
    },
    "lenses": {
     "graham": [
      4,
-     8
+     6
     ],
     "buffett": [
      4,
-     8
+     4
     ],
     "lynch": [
-     3,
-     6
+     2,
+     4
     ],
     "munger": [
-     3,
-     5
+     2,
+     3
     ],
     "pabrai": [
-     1,
+     2,
      6
     ]
    }
@@ -6655,12 +6611,12 @@
    "sector": "Technology",
    "verdict": "WATCHLIST",
    "score": 60,
-   "price": 396.17,
-   "mos": -641.8,
+   "price": 420.07,
+   "mos": -671.9,
    "moat": "Wide",
    "quality": 7.25,
-   "value_per_dollar": 0.135,
-   "interesting_below": 37.38,
+   "value_per_dollar": 0.13,
+   "interesting_below": 38.1,
    "scores": {
     "meaning": 7,
     "moat": 8,
@@ -6699,12 +6655,12 @@
    "sector": "Consumer staples",
    "verdict": "PASS",
    "score": 60,
-   "price": 78.17,
-   "mos": -31.3,
+   "price": 83.31,
+   "mos": -37.5,
    "moat": "Narrow",
    "quality": 6.75,
-   "value_per_dollar": 0.762,
-   "interesting_below": 41.67,
+   "value_per_dollar": 0.727,
+   "interesting_below": 42.4,
    "scores": {
     "meaning": 10,
     "moat": 7,
@@ -6737,18 +6693,62 @@
    }
   },
   {
+   "ticker": "ELV",
+   "slug": "ELV",
+   "company": "Elevance Health",
+   "sector": "Health care",
+   "verdict": "TOO_HARD",
+   "score": 59,
+   "price": 393.22,
+   "mos": 0.6,
+   "moat": "Narrow",
+   "quality": 5.88,
+   "value_per_dollar": 1.006,
+   "interesting_below": 276.85,
+   "scores": {
+    "meaning": 6,
+    "moat": 6,
+    "industry": 5,
+    "management": 6,
+    "financial_health": 6,
+    "valuation": 6
+   },
+   "lenses": {
+    "graham": [
+     3,
+     7
+    ],
+    "buffett": [
+     3,
+     7
+    ],
+    "lynch": [
+     3,
+     7
+    ],
+    "munger": [
+     4,
+     6
+    ],
+    "pabrai": [
+     1,
+     5
+    ]
+   }
+  },
+  {
    "ticker": "JCI",
    "slug": "JCI",
    "company": "Johnson Controls International",
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 59,
-   "price": 130.18,
-   "mos": -159.6,
+   "price": 137.16,
+   "mos": -168.6,
    "moat": "Narrow",
    "quality": 7.12,
-   "value_per_dollar": 0.385,
-   "interesting_below": 35.11,
+   "value_per_dollar": 0.372,
+   "interesting_below": 35.75,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -6787,12 +6787,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 59,
-   "price": 99.94,
-   "mos": -87.9,
+   "price": 95.41,
+   "mos": -75.2,
    "moat": "Wide",
    "quality": 7.06,
-   "value_per_dollar": 0.532,
-   "interesting_below": 37.24,
+   "value_per_dollar": 0.571,
+   "interesting_below": 38.12,
    "scores": {
     "meaning": 9,
     "moat": 7,
@@ -6825,106 +6825,18 @@
    }
   },
   {
-   "ticker": "QCOM",
-   "slug": "QCOM",
-   "company": "Qualcomm",
-   "sector": "Technology",
-   "verdict": "TOO_HARD",
-   "score": 59,
-   "price": 149.94,
-   "mos": -65.2,
-   "moat": "Narrow",
-   "quality": 6.81,
-   "value_per_dollar": 0.605,
-   "interesting_below": 63.55,
-   "scores": {
-    "meaning": 7,
-    "moat": 6,
-    "industry": 4,
-    "management": 7,
-    "financial_health": 9,
-    "valuation": 2
-   },
-   "lenses": {
-    "graham": [
-     5,
-     8
-    ],
-    "buffett": [
-     7,
-     8
-    ],
-    "lynch": [
-     1,
-     5
-    ],
-    "munger": [
-     2,
-     5
-    ],
-    "pabrai": [
-     1,
-     6
-    ]
-   }
-  },
-  {
-   "ticker": "ZBH",
-   "slug": "ZBH",
-   "company": "Zimmer Biomet Holdings",
-   "sector": "Health care",
-   "verdict": "PASS",
-   "score": 59,
-   "price": 101.1,
-   "mos": -65.2,
-   "moat": "Wide",
-   "quality": 6.81,
-   "value_per_dollar": 0.605,
-   "interesting_below": 42.85,
-   "scores": {
-    "meaning": 9,
-    "moat": 7,
-    "industry": 7,
-    "management": 6,
-    "financial_health": 6,
-    "valuation": 2
-   },
-   "lenses": {
-    "graham": [
-     3,
-     8
-    ],
-    "buffett": [
-     4,
-     8
-    ],
-    "lynch": [
-     3,
-     6
-    ],
-    "munger": [
-     5,
-     6
-    ],
-    "pabrai": [
-     2,
-     6
-    ]
-   }
-  },
-  {
    "ticker": "AMD",
    "slug": "AMD",
    "company": "Advanced Micro Devices",
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 58,
-   "price": 424.39,
-   "mos": -678.4,
+   "price": 424.54,
+   "mos": -666.5,
    "moat": "Narrow",
    "quality": 7.06,
-   "value_per_dollar": 0.128,
-   "interesting_below": 38.16,
+   "value_per_dollar": 0.13,
+   "interesting_below": 38.77,
    "scores": {
     "meaning": 7,
     "moat": 6,
@@ -6963,12 +6875,12 @@
    "sector": "Industrials",
    "verdict": "PASS",
    "score": 58,
-   "price": 609.25,
-   "mos": -324.5,
+   "price": 654.24,
+   "mos": -343.3,
    "moat": "Wide",
    "quality": 7.0,
-   "value_per_dollar": 0.236,
-   "interesting_below": 100.47,
+   "value_per_dollar": 0.226,
+   "interesting_below": 103.32,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -7001,33 +6913,33 @@
    }
   },
   {
-   "ticker": "NXPI",
-   "slug": "NXPI",
-   "company": "NXP Semiconductors",
-   "sector": "Technology",
+   "ticker": "REGN",
+   "slug": "REGN",
+   "company": "Regeneron Pharmaceuticals",
+   "sector": "Health care",
    "verdict": "TOO_HARD",
    "score": 58,
-   "price": 235.15,
-   "mos": -66.8,
+   "price": 992.14,
+   "mos": -78.3,
    "moat": "Narrow",
-   "quality": 6.75,
-   "value_per_dollar": 0.6,
-   "interesting_below": 98.69,
+   "quality": 6.94,
+   "value_per_dollar": 0.561,
+   "interesting_below": 389.59,
    "scores": {
     "meaning": 7,
     "moat": 7,
     "industry": 5,
-    "management": 7,
+    "management": 8,
     "financial_health": 7,
-    "valuation": 2
+    "valuation": 1
    },
    "lenses": {
     "graham": [
-     5,
+     4,
      8
     ],
     "buffett": [
-     7,
+     4,
      8
     ],
     "lynch": [
@@ -7036,7 +6948,7 @@
     ],
     "munger": [
      3,
-     6
+     5
     ],
     "pabrai": [
      1,
@@ -7051,12 +6963,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 58,
-   "price": 103.13,
-   "mos": -192.8,
+   "price": 108.8,
+   "mos": -203.4,
    "moat": "Wide",
    "quality": 6.94,
-   "value_per_dollar": 0.342,
-   "interesting_below": 24.65,
+   "value_per_dollar": 0.33,
+   "interesting_below": 25.11,
    "scores": {
     "meaning": 9,
     "moat": 7,
@@ -7095,12 +7007,12 @@
    "sector": "Communication services",
    "verdict": "PASS",
    "score": 58,
-   "price": 22.31,
-   "mos": 36.1,
+   "price": 23.21,
+   "mos": 35.0,
    "moat": "Narrow",
    "quality": 5.0,
-   "value_per_dollar": 1.564,
-   "interesting_below": 24.42,
+   "value_per_dollar": 1.539,
+   "interesting_below": 25.0,
    "scores": {
     "meaning": 9,
     "moat": 5,
@@ -7139,12 +7051,12 @@
    "sector": "Energy",
    "verdict": "PASS",
    "score": 57,
-   "price": 136.12,
-   "mos": -36.2,
+   "price": 136.8,
+   "mos": -34.7,
    "moat": "Narrow",
    "quality": 6.38,
-   "value_per_dollar": 0.734,
-   "interesting_below": 69.97,
+   "value_per_dollar": 0.742,
+   "interesting_below": 71.08,
    "scores": {
     "meaning": 8,
     "moat": 5,
@@ -7177,106 +7089,18 @@
    }
   },
   {
-   "ticker": "ELV",
-   "slug": "ELV",
-   "company": "Elevance Health",
-   "sector": "Health care",
-   "verdict": "TOO_HARD",
-   "score": 57,
-   "price": 394.48,
-   "mos": -1.3,
-   "moat": "Narrow",
-   "quality": 5.88,
-   "value_per_dollar": 0.987,
-   "interesting_below": 272.51,
-   "scores": {
-    "meaning": 6,
-    "moat": 6,
-    "industry": 5,
-    "management": 6,
-    "financial_health": 6,
-    "valuation": 5
-   },
-   "lenses": {
-    "graham": [
-     3,
-     7
-    ],
-    "buffett": [
-     3,
-     7
-    ],
-    "lynch": [
-     3,
-     7
-    ],
-    "munger": [
-     4,
-     6
-    ],
-    "pabrai": [
-     1,
-     5
-    ]
-   }
-  },
-  {
-   "ticker": "IBM",
-   "slug": "IBM",
-   "company": "IBM",
-   "sector": "Technology",
-   "verdict": "WATCHLIST",
-   "score": 57,
-   "price": 224.44,
-   "mos": -66.3,
-   "moat": "Narrow",
-   "quality": 6.62,
-   "value_per_dollar": 0.601,
-   "interesting_below": 94.47,
-   "scores": {
-    "meaning": 7,
-    "moat": 6,
-    "industry": 6,
-    "management": 6,
-    "financial_health": 8,
-    "valuation": 2
-   },
-   "lenses": {
-    "graham": [
-     5,
-     8
-    ],
-    "buffett": [
-     4,
-     8
-    ],
-    "lynch": [
-     2,
-     6
-    ],
-    "munger": [
-     2,
-     4
-    ],
-    "pabrai": [
-     1,
-     5
-    ]
-   }
-  },
-  {
    "ticker": "KR",
    "slug": "KR",
    "company": "The Kroger Co.",
    "sector": "Consumer staples",
    "verdict": "PASS",
    "score": 57,
-   "price": 68.44,
-   "mos": -17.6,
+   "price": 69.36,
+   "mos": -16.5,
    "moat": "Narrow",
    "quality": 6.12,
-   "value_per_dollar": 0.85,
-   "interesting_below": 40.74,
+   "value_per_dollar": 0.859,
+   "interesting_below": 41.69,
    "scores": {
     "meaning": 10,
     "moat": 6,
@@ -7315,12 +7139,12 @@
    "sector": "Energy",
    "verdict": "PASS",
    "score": 57,
-   "price": 159.99,
-   "mos": -49.2,
+   "price": 160.18,
+   "mos": -47.3,
    "moat": "Narrow",
    "quality": 6.38,
-   "value_per_dollar": 0.67,
-   "interesting_below": 75.09,
+   "value_per_dollar": 0.679,
+   "interesting_below": 76.12,
    "scores": {
     "meaning": 8,
     "moat": 5,
@@ -7359,12 +7183,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 56,
-   "price": 286.2,
-   "mos": -113.6,
+   "price": 291.88,
+   "mos": -114.6,
    "moat": "Narrow",
    "quality": 6.75,
-   "value_per_dollar": 0.468,
-   "interesting_below": 93.8,
+   "value_per_dollar": 0.466,
+   "interesting_below": 95.21,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -7403,12 +7227,12 @@
    "sector": "Real estate",
    "verdict": "PASS",
    "score": 56,
-   "price": 184.21,
-   "mos": -88.2,
+   "price": 184.93,
+   "mos": -83.9,
    "moat": "Wide",
    "quality": 6.69,
-   "value_per_dollar": 0.531,
-   "interesting_below": 68.52,
+   "value_per_dollar": 0.544,
+   "interesting_below": 70.4,
    "scores": {
     "meaning": 9,
     "moat": 8,
@@ -7447,12 +7271,12 @@
    "sector": "Health care",
    "verdict": "PASS",
    "score": 56,
-   "price": 58.8,
-   "mos": 19.6,
+   "price": 61.12,
+   "mos": 17.5,
    "moat": "Narrow",
    "quality": 5.25,
-   "value_per_dollar": 1.243,
-   "interesting_below": 51.18,
+   "value_per_dollar": 1.211,
+   "interesting_below": 51.83,
    "scores": {
     "meaning": 8,
     "moat": 5,
@@ -7491,12 +7315,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 56,
-   "price": 699.33,
-   "mos": -143.1,
+   "price": 735.31,
+   "mos": -152.5,
    "moat": "Narrow",
    "quality": 6.81,
-   "value_per_dollar": 0.411,
-   "interesting_below": 201.41,
+   "value_per_dollar": 0.396,
+   "interesting_below": 203.83,
    "scores": {
     "meaning": 7,
     "moat": 6,
@@ -7535,12 +7359,12 @@
    "sector": "Consumer discretionary",
    "verdict": "PASS",
    "score": 56,
-   "price": 78.71,
-   "mos": 37.0,
+   "price": 85.2,
+   "mos": 32.5,
    "moat": "None",
    "quality": 4.75,
-   "value_per_dollar": 1.588,
-   "interesting_below": 87.47,
+   "value_per_dollar": 1.481,
+   "interesting_below": 88.34,
    "scores": {
     "meaning": 8,
     "moat": 3,
@@ -7551,7 +7375,7 @@
    },
    "lenses": {
     "graham": [
-     5,
+     4,
      8
     ],
     "buffett": [
@@ -7579,11 +7403,11 @@
    "sector": "Financials",
    "verdict": "TOO_HARD",
    "score": 56,
-   "price": 790.69,
-   "mos": -44.2,
+   "price": 812.87,
+   "mos": -48.3,
    "moat": "Narrow",
    "quality": 6.19,
-   "value_per_dollar": 0.693,
+   "value_per_dollar": 0.674,
    "interesting_below": 383.71,
    "scores": {
     "meaning": 6,
@@ -7595,7 +7419,7 @@
    },
    "lenses": {
     "graham": [
-     5,
+     4,
      6
     ],
     "buffett": [
@@ -7623,7 +7447,7 @@
    "sector": "Industrials",
    "verdict": "TOO_HARD",
    "score": 56,
-   "price": 212.64,
+   "price": 228.48,
    "mos": null,
    "moat": "Narrow",
    "quality": 6.5,
@@ -7661,29 +7485,29 @@
    }
   },
   {
-   "ticker": "NKE",
-   "slug": "NKE",
-   "company": "Nike",
-   "sector": "Consumer discretionary",
-   "verdict": "PASS",
+   "ticker": "NXPI",
+   "slug": "NXPI",
+   "company": "NXP Semiconductors",
+   "sector": "Technology",
+   "verdict": "TOO_HARD",
    "score": 56,
-   "price": 32.92,
-   "mos": -34.6,
+   "price": 253.19,
+   "mos": -77.6,
    "moat": "Narrow",
-   "quality": 6.19,
-   "value_per_dollar": 0.743,
-   "interesting_below": 17.12,
+   "quality": 6.75,
+   "value_per_dollar": 0.563,
+   "interesting_below": 99.78,
    "scores": {
-    "meaning": 9,
-    "moat": 6,
-    "industry": 6,
-    "management": 5,
-    "financial_health": 6,
-    "valuation": 3
+    "meaning": 7,
+    "moat": 7,
+    "industry": 5,
+    "management": 7,
+    "financial_health": 7,
+    "valuation": 1
    },
    "lenses": {
     "graham": [
-     6,
+     5,
      8
     ],
     "buffett": [
@@ -7692,38 +7516,82 @@
     ],
     "lynch": [
      2,
-     6
+     5
     ],
     "munger": [
-     4,
-     5
+     3,
+     6
     ],
     "pabrai": [
-     3,
-     5
+     1,
+     6
     ]
    }
   },
   {
-   "ticker": "UPS",
-   "slug": "UPS",
-   "company": "United Parcel Service",
-   "sector": "Industrials",
+   "ticker": "QCOM",
+   "slug": "QCOM",
+   "company": "Qualcomm",
+   "sector": "Technology",
+   "verdict": "TOO_HARD",
+   "score": 56,
+   "price": 179.27,
+   "mos": -96.4,
+   "moat": "Narrow",
+   "quality": 6.81,
+   "value_per_dollar": 0.509,
+   "interesting_below": 63.91,
+   "scores": {
+    "meaning": 7,
+    "moat": 6,
+    "industry": 4,
+    "management": 7,
+    "financial_health": 9,
+    "valuation": 1
+   },
+   "lenses": {
+    "graham": [
+     5,
+     8
+    ],
+    "buffett": [
+     7,
+     8
+    ],
+    "lynch": [
+     1,
+     5
+    ],
+    "munger": [
+     2,
+     5
+    ],
+    "pabrai": [
+     1,
+     6
+    ]
+   }
+  },
+  {
+   "ticker": "ZBH",
+   "slug": "ZBH",
+   "company": "Zimmer Biomet Holdings",
+   "sector": "Health care",
    "verdict": "PASS",
    "score": 56,
-   "price": 106.22,
-   "mos": -27.4,
-   "moat": "Narrow",
-   "quality": 6.0,
-   "value_per_dollar": 0.785,
-   "interesting_below": 58.35,
+   "price": 110.43,
+   "mos": -78.2,
+   "moat": "Wide",
+   "quality": 6.81,
+   "value_per_dollar": 0.561,
+   "interesting_below": 43.39,
    "scores": {
     "meaning": 9,
-    "moat": 6,
+    "moat": 7,
     "industry": 7,
     "management": 6,
-    "financial_health": 4,
-    "valuation": 4
+    "financial_health": 6,
+    "valuation": 1
    },
    "lenses": {
     "graham": [
@@ -7731,11 +7599,11 @@
      8
     ],
     "buffett": [
-     3,
+     4,
      8
     ],
     "lynch": [
-     2,
+     3,
      6
     ],
     "munger": [
@@ -7749,18 +7617,62 @@
    }
   },
   {
+   "ticker": "IBM",
+   "slug": "IBM",
+   "company": "IBM",
+   "sector": "Technology",
+   "verdict": "WATCHLIST",
+   "score": 55,
+   "price": 248.08,
+   "mos": -82.2,
+   "moat": "Narrow",
+   "quality": 6.62,
+   "value_per_dollar": 0.549,
+   "interesting_below": 95.3,
+   "scores": {
+    "meaning": 7,
+    "moat": 6,
+    "industry": 6,
+    "management": 6,
+    "financial_health": 8,
+    "valuation": 1
+   },
+   "lenses": {
+    "graham": [
+     4,
+     8
+    ],
+    "buffett": [
+     4,
+     8
+    ],
+    "lynch": [
+     2,
+     6
+    ],
+    "munger": [
+     2,
+     4
+    ],
+    "pabrai": [
+     0,
+     5
+    ]
+   }
+  },
+  {
    "ticker": "MU",
    "slug": "MU",
    "company": "Micron Technology",
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 55,
-   "price": 594.51,
-   "mos": -50.7,
+   "price": 646.95,
+   "mos": -61.0,
    "moat": "Narrow",
    "quality": 6.38,
-   "value_per_dollar": 0.664,
-   "interesting_below": 276.15,
+   "value_per_dollar": 0.621,
+   "interesting_below": 281.27,
    "scores": {
     "meaning": 7,
     "moat": 5,
@@ -7799,12 +7711,12 @@
    "sector": "Consumer staples",
    "verdict": "PASS",
    "score": 55,
-   "price": 165.83,
-   "mos": -55.6,
+   "price": 171.97,
+   "mos": -59.2,
    "moat": "Narrow",
    "quality": 6.38,
-   "value_per_dollar": 0.643,
-   "interesting_below": 74.59,
+   "value_per_dollar": 0.628,
+   "interesting_below": 75.63,
    "scores": {
     "meaning": 9,
     "moat": 6,
@@ -7843,12 +7755,12 @@
    "sector": "Consumer staples",
    "verdict": "PASS",
    "score": 54,
-   "price": 104.73,
-   "mos": -134.0,
+   "price": 111.26,
+   "mos": -143.0,
    "moat": "Narrow",
    "quality": 6.56,
-   "value_per_dollar": 0.427,
-   "interesting_below": 31.33,
+   "value_per_dollar": 0.412,
+   "interesting_below": 32.05,
    "scores": {
     "meaning": 10,
     "moat": 7,
@@ -7887,12 +7799,12 @@
    "sector": "Consumer discretionary",
    "verdict": "WATCHLIST",
    "score": 54,
-   "price": 115.59,
-   "mos": -113.9,
+   "price": 113.33,
+   "mos": -106.0,
    "moat": "Narrow",
    "quality": 6.44,
-   "value_per_dollar": 0.468,
-   "interesting_below": 37.83,
+   "value_per_dollar": 0.485,
+   "interesting_below": 38.51,
    "scores": {
     "meaning": 8,
     "moat": 6,
@@ -7931,12 +7843,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 54,
-   "price": 133.72,
-   "mos": -88.1,
+   "price": 141.32,
+   "mos": -95.9,
    "moat": "Narrow",
    "quality": 6.44,
-   "value_per_dollar": 0.532,
-   "interesting_below": 49.77,
+   "value_per_dollar": 0.51,
+   "interesting_below": 50.49,
    "scores": {
     "meaning": 8,
     "moat": 6,
@@ -7969,18 +7881,62 @@
    }
   },
   {
+   "ticker": "NKE",
+   "slug": "NKE",
+   "company": "Nike",
+   "sector": "Consumer discretionary",
+   "verdict": "PASS",
+   "score": 54,
+   "price": 37.32,
+   "mos": -51.2,
+   "moat": "Narrow",
+   "quality": 6.19,
+   "value_per_dollar": 0.661,
+   "interesting_below": 17.28,
+   "scores": {
+    "meaning": 9,
+    "moat": 6,
+    "industry": 6,
+    "management": 5,
+    "financial_health": 6,
+    "valuation": 2
+   },
+   "lenses": {
+    "graham": [
+     6,
+     8
+    ],
+    "buffett": [
+     7,
+     8
+    ],
+    "lynch": [
+     2,
+     6
+    ],
+    "munger": [
+     4,
+     5
+    ],
+    "pabrai": [
+     3,
+     5
+    ]
+   }
+  },
+  {
    "ticker": "PFE",
    "slug": "PFE",
    "company": "Pfizer",
    "sector": "Health care",
    "verdict": "PASS",
    "score": 54,
-   "price": 27.4,
-   "mos": -22.5,
+   "price": 28.52,
+   "mos": -25.5,
    "moat": "Narrow",
    "quality": 5.75,
-   "value_per_dollar": 0.816,
-   "interesting_below": 15.65,
+   "value_per_dollar": 0.797,
+   "interesting_below": 15.91,
    "scores": {
     "meaning": 8,
     "moat": 5,
@@ -8013,17 +7969,61 @@
    }
   },
   {
+   "ticker": "UPS",
+   "slug": "UPS",
+   "company": "United Parcel Service",
+   "sector": "Industrials",
+   "verdict": "PASS",
+   "score": 54,
+   "price": 112.63,
+   "mos": -33.0,
+   "moat": "Narrow",
+   "quality": 6.0,
+   "value_per_dollar": 0.752,
+   "interesting_below": 59.28,
+   "scores": {
+    "meaning": 9,
+    "moat": 6,
+    "industry": 7,
+    "management": 6,
+    "financial_health": 4,
+    "valuation": 3
+   },
+   "lenses": {
+    "graham": [
+     2,
+     8
+    ],
+    "buffett": [
+     3,
+     8
+    ],
+    "lynch": [
+     2,
+     6
+    ],
+    "munger": [
+     5,
+     6
+    ],
+    "pabrai": [
+     2,
+     6
+    ]
+   }
+  },
+  {
    "ticker": "WFC",
    "slug": "WFC",
    "company": "Wells Fargo",
    "sector": "Financials",
    "verdict": "PASS",
    "score": 54,
-   "price": 78.62,
-   "mos": -19.1,
+   "price": 82.28,
+   "mos": -24.7,
    "moat": "Narrow",
    "quality": 5.75,
-   "value_per_dollar": 0.839,
+   "value_per_dollar": 0.802,
    "interesting_below": 46.19,
    "scores": {
     "meaning": 7,
@@ -8063,12 +8063,12 @@
    "sector": "Energy",
    "verdict": "PASS",
    "score": 53,
-   "price": 208.37,
-   "mos": -78.7,
+   "price": 212.45,
+   "mos": -79.7,
    "moat": "Narrow",
    "quality": 6.38,
-   "value_per_dollar": 0.56,
-   "interesting_below": 81.63,
+   "value_per_dollar": 0.557,
+   "interesting_below": 82.77,
    "scores": {
     "meaning": 8,
     "moat": 5,
@@ -8079,7 +8079,7 @@
    },
    "lenses": {
     "graham": [
-     4,
+     5,
      8
     ],
     "buffett": [
@@ -8107,12 +8107,12 @@
    "sector": "Health care",
    "verdict": "PASS",
    "score": 53,
-   "price": 245.82,
-   "mos": -76.0,
+   "price": 249.39,
+   "mos": -75.2,
    "moat": "Narrow",
    "quality": 6.38,
-   "value_per_dollar": 0.568,
-   "interesting_below": 97.76,
+   "value_per_dollar": 0.571,
+   "interesting_below": 99.64,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -8151,12 +8151,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 53,
-   "price": 143.49,
-   "mos": -322.3,
+   "price": 172.17,
+   "mos": -398.0,
    "moat": "Narrow",
    "quality": 6.37,
-   "value_per_dollar": 0.237,
-   "interesting_below": 23.78,
+   "value_per_dollar": 0.201,
+   "interesting_below": 24.2,
    "scores": {
     "meaning": 6,
     "moat": 6,
@@ -8195,12 +8195,12 @@
    "sector": "Health care",
    "verdict": "WATCHLIST",
    "score": 52,
-   "price": 435.64,
-   "mos": -155.1,
+   "price": 474.08,
+   "mos": -174.2,
    "moat": "Narrow",
    "quality": 6.25,
-   "value_per_dollar": 0.392,
-   "interesting_below": 119.55,
+   "value_per_dollar": 0.365,
+   "interesting_below": 121.03,
    "scores": {
     "meaning": 8,
     "moat": 6,
@@ -8233,17 +8233,61 @@
    }
   },
   {
+   "ticker": "SPG",
+   "slug": "SPG",
+   "company": "Simon Property Group",
+   "sector": "Real estate",
+   "verdict": "PASS",
+   "score": 52,
+   "price": 235.27,
+   "mos": -194.0,
+   "moat": "Narrow",
+   "quality": 6.25,
+   "value_per_dollar": 0.34,
+   "interesting_below": 56.01,
+   "scores": {
+    "meaning": 9,
+    "moat": 6,
+    "industry": 6,
+    "management": 8,
+    "financial_health": 4,
+    "valuation": 1
+   },
+   "lenses": {
+    "graham": [
+     4,
+     7
+    ],
+    "buffett": [
+     3,
+     6
+    ],
+    "lynch": [
+     3,
+     5
+    ],
+    "munger": [
+     4,
+     5
+    ],
+    "pabrai": [
+     1,
+     5
+    ]
+   }
+  },
+  {
    "ticker": "COF",
    "slug": "COF",
    "company": "Capital One",
    "sector": "Financials",
    "verdict": "PASS",
-   "score": 52,
-   "price": 178.66,
-   "mos": -46.1,
+   "score": 51,
+   "price": 184.93,
+   "mos": -51.2,
    "moat": "Narrow",
    "quality": 5.81,
-   "value_per_dollar": 0.685,
+   "value_per_dollar": 0.661,
    "interesting_below": 85.62,
    "scores": {
     "meaning": 7,
@@ -8251,7 +8295,7 @@
     "industry": 6,
     "management": 7,
     "financial_health": 4,
-    "valuation": 3
+    "valuation": 2
    },
    "lenses": {
     "graham": [
@@ -8277,62 +8321,18 @@
    }
   },
   {
-   "ticker": "SPG",
-   "slug": "SPG",
-   "company": "Simon Property Group",
-   "sector": "Real estate",
-   "verdict": "PASS",
-   "score": 52,
-   "price": 224.35,
-   "mos": -184.0,
-   "moat": "Narrow",
-   "quality": 6.25,
-   "value_per_dollar": 0.352,
-   "interesting_below": 55.3,
-   "scores": {
-    "meaning": 9,
-    "moat": 6,
-    "industry": 6,
-    "management": 8,
-    "financial_health": 4,
-    "valuation": 1
-   },
-   "lenses": {
-    "graham": [
-     4,
-     7
-    ],
-    "buffett": [
-     3,
-     6
-    ],
-    "lynch": [
-     4,
-     6
-    ],
-    "munger": [
-     4,
-     5
-    ],
-    "pabrai": [
-     1,
-     5
-    ]
-   }
-  },
-  {
    "ticker": "PANW",
    "slug": "PANW",
    "company": "Palo Alto Networks",
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 51,
-   "price": 343.32,
-   "mos": -817.2,
+   "price": 366.76,
+   "mos": -876.2,
    "moat": "Narrow",
    "quality": 6.12,
-   "value_per_dollar": 0.109,
-   "interesting_below": 26.2,
+   "value_per_dollar": 0.102,
+   "interesting_below": 26.3,
    "scores": {
     "meaning": 7,
     "moat": 6,
@@ -8371,12 +8371,12 @@
    "sector": "Industrials",
    "verdict": "PASS",
    "score": 50,
-   "price": 49.96,
-   "mos": -83.4,
+   "price": 54.55,
+   "mos": -98.4,
    "moat": "Narrow",
    "quality": 5.94,
-   "value_per_dollar": 0.545,
-   "interesting_below": 19.07,
+   "value_per_dollar": 0.504,
+   "interesting_below": 19.25,
    "scores": {
     "meaning": 8,
     "moat": 7,
@@ -8415,12 +8415,12 @@
    "sector": "Technology",
    "verdict": "PASS",
    "score": 50,
-   "price": 55.44,
-   "mos": -302.8,
+   "price": 60.37,
+   "mos": -333.0,
    "moat": "Narrow",
    "quality": 5.94,
-   "value_per_dollar": 0.248,
-   "interesting_below": 9.64,
+   "value_per_dollar": 0.231,
+   "interesting_below": 9.76,
    "scores": {
     "meaning": 7,
     "moat": 7,
@@ -8459,12 +8459,12 @@
    "sector": "Industrials",
    "verdict": "WATCHLIST",
    "score": 50,
-   "price": 177.99,
-   "mos": -139.9,
+   "price": 191.23,
+   "mos": -153.2,
    "moat": "Narrow",
    "quality": 6.06,
-   "value_per_dollar": 0.417,
-   "interesting_below": 51.94,
+   "value_per_dollar": 0.395,
+   "interesting_below": 52.88,
    "scores": {
     "meaning": 8,
     "moat": 5,
@@ -8503,11 +8503,11 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 49,
-   "price": 229.44,
-   "mos": -2223.4,
+   "price": 217.2,
+   "mos": -2099.5,
    "moat": "Narrow",
    "quality": 5.88,
-   "value_per_dollar": 0.043,
+   "value_per_dollar": 0.045,
    "interesting_below": 6.91,
    "scores": {
     "meaning": 7,
@@ -8547,12 +8547,12 @@
    "sector": "Health care",
    "verdict": "PASS",
    "score": 48,
-   "price": 166.43,
-   "mos": -78.5,
+   "price": 177.0,
+   "mos": -87.6,
    "moat": "Narrow",
    "quality": 5.75,
-   "value_per_dollar": 0.56,
-   "interesting_below": 65.26,
+   "value_per_dollar": 0.533,
+   "interesting_below": 66.04,
    "scores": {
     "meaning": 8,
     "moat": 6,
@@ -8591,12 +8591,12 @@
    "sector": "Health care",
    "verdict": "PASS",
    "score": 46,
-   "price": 80.84,
-   "mos": -5.6,
+   "price": 82.61,
+   "mos": -5.8,
    "moat": "Narrow",
    "quality": 4.44,
-   "value_per_dollar": 0.947,
-   "interesting_below": 53.56,
+   "value_per_dollar": 0.945,
+   "interesting_below": 54.65,
    "scores": {
     "meaning": 7,
     "moat": 4,
@@ -8635,7 +8635,7 @@
    "sector": "Industrials",
    "verdict": "PASS",
    "score": 43,
-   "price": 155.89,
+   "price": 167.24,
    "mos": null,
    "moat": "Narrow",
    "quality": 4.88,
@@ -8679,12 +8679,12 @@
    "sector": "Consumer discretionary",
    "verdict": "TOO_HARD",
    "score": 41,
-   "price": 345.82,
-   "mos": -939.0,
+   "price": 400.0,
+   "mos": -1097.1,
    "moat": "Narrow",
    "quality": 4.88,
-   "value_per_dollar": 0.096,
-   "interesting_below": 23.3,
+   "value_per_dollar": 0.084,
+   "interesting_below": 23.39,
    "scores": {
     "meaning": 5,
     "moat": 5,
@@ -8723,11 +8723,11 @@
    "sector": "Financials",
    "verdict": "TOO_HARD",
    "score": 40,
-   "price": 110.62,
-   "mos": -113.8,
+   "price": 115.59,
+   "mos": -123.4,
    "moat": "Narrow",
    "quality": 4.69,
-   "value_per_dollar": 0.468,
+   "value_per_dollar": 0.448,
    "interesting_below": 36.22,
    "scores": {
     "meaning": 6,
@@ -8767,12 +8767,12 @@
    "sector": "Technology",
    "verdict": "TOO_HARD",
    "score": 31,
-   "price": 51.28,
-   "mos": -434.2,
+   "price": 57.4,
+   "mos": -491.8,
    "moat": "None",
    "quality": 3.63,
-   "value_per_dollar": 0.187,
-   "interesting_below": 6.72,
+   "value_per_dollar": 0.169,
+   "interesting_below": 6.79,
    "scores": {
     "meaning": 6,
     "moat": 3,

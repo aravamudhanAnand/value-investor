@@ -5,13 +5,13 @@
  "sector": "Technology",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 345.92,
- "market_cap": "$167.6B",
+ "price": 346.0,
+ "market_cap": "$167.7B",
  "verdict": "WATCHLIST",
  "overall_score": 64,
- "one_liner": "A wide-moat business worth owning, but it trades at 3.1x fair value. Interesting below about $78.",
+ "one_liner": "A wide-moat business worth owning, but it trades at 3.1x fair value. Interesting below about $79.",
  "scores": {
   "meaning": 7,
   "moat": 8,
@@ -20,7 +20,7 @@
   "financial_health": 9,
   "valuation": 1
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Analog Devices designs chips that measure, convert and manage real-world signals such as temperature, sound, motion and power. It serves industrial, automotive, communications and consumer markets, and bought Maxim Integrated and Linear Technology.",
   "money": "It sells tens of thousands of long-lived products to a very wide customer base. Each chip is a small part of the customer's cost and stays in a design for years, which supports high margins. Industrial customers are the largest group.",
@@ -30,19 +30,19 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 25.21,
+    "value": 25.22,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 22.12,
+    "sector_median": 23.44,
     "sector_n": 41
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 41.08,
+    "value": 41.09,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 30.99,
+    "sector_median": 32.65,
     "sector_n": 40
    },
    {
@@ -51,7 +51,7 @@
     "value": 2.95,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 2.9,
+    "sector_median": 2.69,
     "sector_n": 12
    },
    {
@@ -60,7 +60,7 @@
     "value": 1.27,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 0.8,
+    "sector_median": 0.75,
     "sector_n": 39
    }
   ],
@@ -69,62 +69,62 @@
    {
     "ticker": "AMD",
     "company": "Advanced Micro Devices",
-    "value": 61.89
+    "value": 61.91
    },
    {
     "ticker": "TXN",
     "company": "Texas Instruments",
-    "value": 28.72
+    "value": 30.62
    },
    {
     "ticker": "KLAC",
     "company": "KLA",
-    "value": 25.26
+    "value": 28.02
    },
    {
     "ticker": "ADI",
     "company": "Analog Devices",
-    "value": 25.21
-   },
-   {
-    "ticker": "AMAT",
-    "company": "Applied Materials",
-    "value": 23.45
+    "value": 25.22
    },
    {
     "ticker": "MCHP",
     "company": "Microchip Technology",
-    "value": 23.33
+    "value": 25.11
    },
    {
-    "ticker": "LRCX",
-    "company": "Lam Research",
-    "value": 22.27
+    "ticker": "AMAT",
+    "company": "Applied Materials",
+    "value": 24.97
    },
    {
     "ticker": "GLW",
     "company": "Corning",
-    "value": 21.56
+    "value": 23.81
+   },
+   {
+    "ticker": "LRCX",
+    "company": "Lam Research",
+    "value": 23.44
    },
    {
     "ticker": "QCOM",
     "company": "Qualcomm",
-    "value": 15.89
+    "value": 18.84
    },
    {
     "ticker": "INTC",
     "company": "Intel",
-    "value": 14.05
+    "value": 15.75
    },
    {
     "ticker": "NXPI",
     "company": "NXP Semiconductors",
-    "value": 13.23
+    "value": 14.12
    },
    {
     "ticker": "MU",
     "company": "Micron Technology",
-    "value": 5.82
+    "value": 6.37
    }
   ]
  },
@@ -133,13 +133,13 @@
   "target": 472.44,
   "beta": 1.26,
   "as_of": "2026-11-10",
-  "low52": 225.0,
+  "low52": 258.04,
   "high52": 445.91,
-  "range_pos": 55,
+  "range_pos": 47,
   "below_high": 22.4,
-  "target_vs_price": 36.6,
-  "target_vs_fair": 325.9,
-  "above_low": 53.7
+  "target_vs_price": 36.5,
+  "target_vs_fair": 319.1,
+  "above_low": 34.1
  },
  "summary": {
   "sentence": "A high-margin analog chipmaker recovering from an industry downturn.",
@@ -472,7 +472,7 @@
      {
       "name": "Dividend yield",
       "value": "1.3%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -513,19 +513,19 @@
      {
       "name": "Earnings yield",
       "value": "2.4%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "2.7%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
       "value": "3.3%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      }
     ]
@@ -564,7 +564,7 @@
    },
    {
     "name": "EV/EBIT",
-    "value": "35.2"
+    "value": "35.3"
    },
    {
     "name": "P/E",
@@ -583,12 +583,12 @@
     "value": "5.0"
    }
   ],
-  "intrinsic_value_low": 96.86,
-  "intrinsic_value_high": 125.0,
-  "margin_of_safety_pct": -211.8,
-  "interesting_below": 77.65,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $3.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 4–10% for five years, fading to 3%; operating margin held at 36%; cost of capital 9.3%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 110.93,
+  "intrinsic_value_low": 98.35,
+  "intrinsic_value_high": 127.08,
+  "margin_of_safety_pct": -207.0,
+  "interesting_below": 78.9,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $3.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 4–10% for five years, fading to 3%; operating margin held at 36%; cost of capital 9.1%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 112.71,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -598,9 +598,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 82.91,
-    "high": 93.55,
-    "basis": "Sales grow 4–10% for five years, fading to 3%; operating margin held at 36%; cost of capital 9.3%. Cash added, debt subtracted."
+    "low": 85.88,
+    "high": 97.71,
+    "basis": "Sales grow 4–10% for five years, fading to 3%; operating margin held at 36%; cost of capital 9.1%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -613,17 +613,17 @@
    "roc": 11.0,
    "reinvestment": 64,
    "beta": 1.0,
-   "cost_of_equity": 9.5,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 9.3,
+   "cost_of_debt": 4.8,
    "debt_weight": 5,
-   "cost_of_capital": 9.3,
+   "cost_of_capital": 9.1,
    "terminal_growth": 3.0,
-   "terminal_roc": 14.3,
+   "terminal_roc": 14.1,
    "revenue_now": "$13.9B",
    "revenue_year10": "$24.4B",
-   "low": 82.91,
-   "high": 93.55,
-   "implied_growth": 32.2,
+   "low": 85.88,
+   "high": 97.71,
+   "implied_growth": 31.5,
    "implied_note": null
   }
  },
@@ -670,7 +670,7 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 2.4% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 2.4% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -688,7 +688,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $5.5B (net income + depreciation − capex) = 3.3% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $5.5B (net income + depreciation − capex) = 3.3% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -862,13 +862,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +49% over 52 weeks",
+     "value": "Share price +30% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -212%",
+     "value": "Margin of safety -207%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -880,13 +880,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($125); 72% downside to the low case",
+     "value": "No upside even to the high-case value ($127); 72% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -63.9,
-   "downside_pct": 72.0
+   "upside_pct": -63.3,
+   "downside_pct": 71.6
   }
  },
  "rules_of_the_road": [

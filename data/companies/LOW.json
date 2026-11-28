@@ -5,10 +5,10 @@
  "sector": "Consumer discretionary",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 220.84,
- "market_cap": "$123.9B",
+ "price": 236.46,
+ "market_cap": "$132.7B",
  "verdict": "PASS",
  "overall_score": 61,
  "one_liner": "Fails the quality test (weak financial health), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 4,
   "valuation": 4
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Lowe's is the second-largest US home-improvement retailer, with about 1,700 stores selling building materials, appliances, tools and garden supplies to homeowners and professional contractors.",
   "money": "It earns a retail margin on products sold in stores and online. Do-it-yourself homeowners are most of sales; Lowe's is growing its share of professional contractors. Sales follow home sales, home prices and renovation spending.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 18.67,
+    "value": 19.99,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 23.78,
+    "sector_median": 24.36,
     "sector_n": 20
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 17.69,
+    "value": 18.94,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 25.49,
+    "sector_median": 26.6,
     "sector_n": 19
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 17.7,
+    "value": 18.95,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 26.11,
+    "sector_median": 27.01,
     "sector_n": 18
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 12.79,
+    "value": 13.47,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 18.01,
+    "sector_median": 18.1,
     "sector_n": 20
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 2.26,
+    "value": 2.11,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 0.99,
+    "sector_median": 0.97,
     "sector_n": 20
    }
   ],
@@ -78,97 +78,97 @@
    {
     "ticker": "TSLA",
     "company": "Tesla",
-    "value": 380.02
+    "value": 439.56
    },
    {
     "ticker": "SBUX",
     "company": "Starbucks",
-    "value": 59.27
+    "value": 62.53
    },
    {
     "ticker": "HLT",
     "company": "Hilton Worldwide",
-    "value": 48.21
+    "value": 50.06
    },
    {
     "ticker": "MAR",
     "company": "Marriott International",
-    "value": 42.18
+    "value": 43.67
    },
    {
     "ticker": "ABNB",
     "company": "Airbnb",
-    "value": 38.54
+    "value": 40.53
    },
    {
     "ticker": "CMG",
     "company": "Chipotle Mexican Grill",
-    "value": 32.92
+    "value": 34.56
    },
    {
     "ticker": "ORLY",
     "company": "O'Reilly Automotive",
-    "value": 29.41
-   },
-   {
-    "ticker": "TJX",
-    "company": "TJX Companies",
-    "value": 25.86
+    "value": 30.57
    },
    {
     "ticker": "ROST",
     "company": "Ross Stores",
-    "value": 25.81
+    "value": 27.11
    },
    {
-    "ticker": "EBAY",
-    "company": "eBay",
-    "value": 23.83
+    "ticker": "TJX",
+    "company": "TJX Companies",
+    "value": 26.62
    },
    {
     "ticker": "HD",
     "company": "Home Depot",
-    "value": 23.73
+    "value": 25.34
+   },
+   {
+    "ticker": "EBAY",
+    "company": "eBay",
+    "value": 23.37
    },
    {
     "ticker": "MCD",
     "company": "McDonald's",
-    "value": 22.2
+    "value": 22.96
    },
    {
     "ticker": "AZO",
     "company": "AutoZone",
-    "value": 21.34
+    "value": 22.28
    },
    {
     "ticker": "YUM",
     "company": "Yum! Brands",
-    "value": 20.24
+    "value": 21.03
    },
    {
     "ticker": "AMZN",
     "company": "Amazon",
-    "value": 19.95
+    "value": 20.54
    },
    {
     "ticker": "LOW",
     "company": "Lowe's",
-    "value": 18.67
+    "value": 19.99
    },
    {
     "ticker": "RCL",
     "company": "Royal Caribbean Group",
-    "value": 17.55
-   },
-   {
-    "ticker": "BKNG",
-    "company": "Booking Holdings",
-    "value": 15.77
+    "value": 18.67
    },
    {
     "ticker": "NKE",
     "company": "Nike",
-    "value": 15.75
+    "value": 17.86
+   },
+   {
+    "ticker": "BKNG",
+    "company": "Booking Holdings",
+    "value": 16.36
    }
   ]
  },
@@ -179,11 +179,11 @@
   "as_of": "2026-10-27",
   "low52": 178.45,
   "high52": 293.06,
-  "range_pos": 37,
-  "below_high": 24.6,
-  "target_vs_price": 14.1,
-  "target_vs_fair": 37.1,
-  "above_low": 23.8
+  "range_pos": 51,
+  "below_high": 19.3,
+  "target_vs_price": 6.6,
+  "target_vs_fair": 34.9,
+  "above_low": 32.5
  },
  "summary": {
   "sentence": "The number-two home-improvement retailer, tied even more closely to do-it-yourself spending.",
@@ -515,8 +515,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "2.3%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "value": "2.1%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -533,7 +533,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "0.4%",
+      "value": "0.3%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -556,20 +556,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "5.4%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "5.0%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "5.4%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "5.1%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "5.5%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "5.2%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      }
     ]
@@ -586,53 +586,53 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "18.7"
+   "value": "20.0"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "17.7"
+   "value": "19.0"
   },
   "three_numbers": {
-   "pe": "18.7",
-   "forward_pe": "17.7",
-   "peg": "2.10"
+   "pe": "20.0",
+   "forward_pe": "18.9",
+   "peg": "2.24"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "1.8"
+    "value": "1.9"
    },
    {
     "name": "EV/EBITDA",
-    "value": "12.8"
+    "value": "13.5"
    },
    {
     "name": "EV/EBIT",
-    "value": "15.8"
+    "value": "16.7"
    },
    {
     "name": "P/E",
-    "value": "18.7"
+    "value": "20.0"
    },
    {
     "name": "EV/FCF",
-    "value": "23.3"
+    "value": "24.5"
    },
    {
     "name": "P/FCF",
-    "value": "17.7"
+    "value": "19.0"
    },
    {
     "name": "P/B",
     "value": "n/a"
    }
   ],
-  "intrinsic_value_low": 151.5,
-  "intrinsic_value_high": 216.0,
-  "margin_of_safety_pct": -20.2,
-  "interesting_below": 128.62,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $7.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 1–7% for five years, fading to 3%; operating margin held at 11%; cost of capital 7.9%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 183.75,
+  "intrinsic_value_low": 153.99,
+  "intrinsic_value_high": 219.63,
+  "margin_of_safety_pct": -26.6,
+  "interesting_below": 130.77,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $7.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 1–7% for five years, fading to 3%; operating margin held at 11%; cost of capital 7.7%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 186.81,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -642,9 +642,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 145.2,
-    "high": 208.96,
-    "basis": "Sales grow 1–7% for five years, fading to 3%; operating margin held at 11%; cost of capital 7.9%. Cash added, debt subtracted."
+    "low": 150.18,
+    "high": 216.23,
+    "basis": "Sales grow 1–7% for five years, fading to 3%; operating margin held at 11%; cost of capital 7.7%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -657,17 +657,17 @@
    "roc": 22.4,
    "reinvestment": 18,
    "beta": 0.85,
-   "cost_of_equity": 8.9,
-   "cost_of_debt": 4.9,
-   "debt_weight": 25,
-   "cost_of_capital": 7.9,
+   "cost_of_equity": 8.7,
+   "cost_of_debt": 4.8,
+   "debt_weight": 24,
+   "cost_of_capital": 7.7,
    "terminal_growth": 3.0,
-   "terminal_roc": 12.9,
+   "terminal_roc": 12.7,
    "revenue_now": "$90.4B",
    "revenue_year10": "$130.0B",
-   "low": 145.2,
-   "high": 208.96,
-   "implied_growth": 7.9,
+   "low": 150.18,
+   "high": 216.23,
+   "implied_growth": 8.5,
    "implied_note": null
   }
  },
@@ -690,7 +690,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$5.00 a share (2.3% yield)",
+     "value": "$5.00 a share (2.1% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -702,7 +702,7 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "17.8x three-year average earnings ($12.43); 18.7x trailing",
+     "value": "19.0x three-year average earnings ($12.43); 20.0x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
@@ -714,7 +714,7 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 5.4% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 5.0% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -732,7 +732,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $6.8B (net income + depreciation − capex) = 5.5% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $6.8B (net income + depreciation − capex) = 5.2% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -798,13 +798,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 2.10",
+     "value": "PEG 2.24",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(-0% EPS growth + 2.3% yield) ÷ P/E 18.7 = 0.10",
+     "value": "(-0% EPS growth + 2.1% yield) ÷ P/E 20.0 = 0.09",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -906,13 +906,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -6% over 52 weeks",
+     "value": "Share price -2% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -20%",
+     "value": "Margin of safety -27%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -924,13 +924,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($216); 31% downside to the low case",
+     "value": "No upside even to the high-case value ($220); 35% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -2.2,
-   "downside_pct": 31.4
+   "upside_pct": -7.1,
+   "downside_pct": 34.9
   }
  },
  "rules_of_the_road": [

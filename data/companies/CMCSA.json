@@ -5,10 +5,10 @@
  "sector": "Communication services",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 24.9,
- "market_cap": "$88.4B",
+ "price": 26.08,
+ "market_cap": "$92.6B",
  "verdict": "PASS",
  "overall_score": 68,
  "one_liner": "Fails the quality test (its best days look to be behind it), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 7,
   "valuation": 9
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Comcast is the largest US cable broadband provider (Xfinity) and owns NBCUniversal: the NBC network, Peacock streaming, Universal Pictures and Universal theme parks. In 2024 it decided to spin off most of its cable TV channels into a new company, Versant.",
   "money": "Connectivity is most of the profit: monthly broadband, mobile and TV bills from homes and businesses. NBCUniversal earns advertising, licensing, box-office and theme-park revenue. Broadband customer numbers are now slowly falling as fibre and 5G home internet compete.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 7.93,
+    "value": 8.31,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 15.14,
+    "sector_median": 16.01,
     "sector_n": 8
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 7.3,
+    "value": 7.65,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 14.41,
+    "sector_median": 15.21,
     "sector_n": 8
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 4.5,
+    "value": 4.71,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 15.06,
+    "sector_median": 15.96,
     "sector_n": 8
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 5.01,
+    "value": 5.14,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 10.13,
+    "sector_median": 10.59,
     "sector_n": 8
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 5.3,
+    "value": 5.06,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.05,
+    "sector_median": 1.96,
     "sector_n": 8
    }
   ],
@@ -78,42 +78,42 @@
    {
     "ticker": "DIS",
     "company": "Walt Disney",
-    "value": 24.38
+    "value": 26.29
    },
    {
     "ticker": "META",
     "company": "Meta Platforms",
-    "value": 19.12
+    "value": 21.44
    },
    {
     "ticker": "TMUS",
     "company": "T-Mobile US",
-    "value": 17.36
+    "value": 17.84
    },
    {
     "ticker": "NFLX",
     "company": "Netflix",
-    "value": 16.44
+    "value": 17.66
    },
    {
     "ticker": "GOOGL",
     "company": "Alphabet",
-    "value": 13.85
+    "value": 14.36
    },
    {
     "ticker": "T",
     "company": "AT&T",
-    "value": 11.99
+    "value": 12.48
    },
    {
     "ticker": "VZ",
     "company": "Verizon",
-    "value": 11.86
+    "value": 12.13
    },
    {
     "ticker": "CMCSA",
     "company": "Comcast",
-    "value": 7.93
+    "value": 8.31
    }
   ]
  },
@@ -124,11 +124,11 @@
   "as_of": "2026-11-06",
   "low52": 20.48,
   "high52": 32.86,
-  "range_pos": 36,
-  "below_high": 24.2,
-  "target_vs_price": 12.4,
-  "target_vs_fair": -42.9,
-  "above_low": 21.6
+  "range_pos": 45,
+  "below_high": 20.6,
+  "target_vs_price": 7.3,
+  "target_vs_fair": -43.7,
+  "above_low": 27.3
  },
  "summary": {
   "sentence": "A cable and media group that looks cheap because its core broadband base is slowly shrinking.",
@@ -459,8 +459,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "5.3%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "value": "5.1%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -477,7 +477,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "4.6%",
+      "value": "4.4%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -500,20 +500,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "12.6%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "12.0%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "20.6%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "19.7%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "16.6%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "15.9%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      }
     ]
@@ -530,15 +530,15 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "7.9"
+   "value": "8.3"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "4.5"
+   "value": "4.7"
   },
   "three_numbers": {
-   "pe": "7.9",
-   "forward_pe": "7.3",
+   "pe": "8.3",
+   "forward_pe": "7.6",
    "peg": null
   },
   "multiples": [
@@ -548,35 +548,35 @@
    },
    {
     "name": "EV/EBITDA",
-    "value": "5.0"
+    "value": "5.1"
    },
    {
     "name": "EV/EBIT",
-    "value": "9.3"
+    "value": "9.5"
    },
    {
     "name": "P/E",
-    "value": "7.9"
+    "value": "8.3"
    },
    {
     "name": "EV/FCF",
-    "value": "8.6"
+    "value": "8.8"
    },
    {
     "name": "P/FCF",
-    "value": "4.5"
+    "value": "4.7"
    },
    {
     "name": "P/B",
     "value": "1.0"
    }
   ],
-  "intrinsic_value_low": 45.69,
-  "intrinsic_value_high": 52.3,
-  "margin_of_safety_pct": 49.2,
-  "interesting_below": 34.3,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $16.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 15%; cost of capital 7.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 48.99,
+  "intrinsic_value_low": 46.3,
+  "intrinsic_value_high": 53.02,
+  "margin_of_safety_pct": 47.5,
+  "interesting_below": 34.76,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $16.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 15%; cost of capital 7.1%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 49.66,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -586,9 +586,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 36.23,
-    "high": 39.02,
-    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 15%; cost of capital 7.2%. Cash added, debt subtracted."
+    "low": 37.45,
+    "high": 40.47,
+    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 15%; cost of capital 7.1%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -601,17 +601,17 @@
    "roc": 8.2,
    "reinvestment": 0,
    "beta": 1.0,
-   "cost_of_equity": 9.5,
-   "cost_of_debt": 4.9,
-   "debt_weight": 50,
-   "cost_of_capital": 7.2,
+   "cost_of_equity": 9.3,
+   "cost_of_debt": 4.8,
+   "debt_weight": 49,
+   "cost_of_capital": 7.1,
    "terminal_growth": 3.0,
-   "terminal_roc": 9.2,
+   "terminal_roc": 9.1,
    "revenue_now": "$123.0B",
    "revenue_year10": "$134.5B",
-   "low": 36.23,
-   "high": 39.02,
-   "implied_growth": -4.0,
+   "low": 37.45,
+   "high": 40.47,
+   "implied_growth": -3.9,
    "implied_note": null
   }
  },
@@ -634,7 +634,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$1.32 a share (5.3% yield)",
+     "value": "$1.32 a share (5.1% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -646,19 +646,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "5.6x three-year average earnings ($4.41); 7.9x trailing",
+     "value": "5.9x three-year average earnings ($4.41); 8.3x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": true
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 8; Graham number $43 vs price $25",
+     "value": "P/E × P/B = 8; Graham number $43 vs price $26",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": true
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 12.6% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 12.0% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -676,7 +676,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $14.7B (net income + depreciation − capex) = 16.6% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $14.7B (net income + depreciation − capex) = 15.9% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -748,7 +748,7 @@
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(15% EPS growth + 5.3% yield) ÷ P/E 7.9 = 2.61",
+     "value": "(15% EPS growth + 5.1% yield) ÷ P/E 8.3 = 2.46",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": true
     },
@@ -850,13 +850,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -3% over 52 weeks",
+     "value": "Share price +4% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety 49%",
+     "value": "Margin of safety 47%",
      "threshold": "≥ 30%",
      "pass": true
     },
@@ -868,12 +868,12 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "110% upside to the high case; price is already below the low-case value",
+     "value": "103% upside to the high case; price is already below the low-case value",
      "threshold": "Upside at least 3x the downside",
      "pass": true
     }
    ],
-   "upside_pct": 110.0,
+   "upside_pct": 103.3,
    "downside_pct": 0.0
   }
  },

@@ -5,22 +5,22 @@
  "sector": "Industrials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 403.61,
- "market_cap": "$55.3B",
+ "price": 431.16,
+ "market_cap": "$59.1B",
  "verdict": "WATCHLIST",
- "overall_score": 70,
- "one_liner": "A narrow-moat business worth owning, but it trades at 1.3x fair value. Interesting below about $224.",
+ "overall_score": 68,
+ "one_liner": "A narrow-moat business worth owning, but it trades at 1.3x fair value. Interesting below about $227.",
  "scores": {
   "meaning": 9,
   "moat": 7,
   "industry": 6,
   "management": 8,
   "financial_health": 9,
-  "valuation": 4
+  "valuation": 3
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Cummins makes engines, power-generation equipment, and components such as filtration and emissions systems, and is developing battery and hydrogen products.",
   "money": "It sells engines and components to truck and equipment makers, generators to data centres and other users, and parts and service through its own distribution network.",
@@ -30,37 +30,37 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 10.88,
+    "value": 11.58,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 17.05,
+    "sector_median": 17.55,
     "sector_n": 41
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 16.84,
+    "value": 17.99,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 27.29,
+    "sector_median": 28.97,
     "sector_n": 40
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 6.25,
+    "value": 5.85,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 3.88,
+    "sector_median": 3.66,
     "sector_n": 18
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 2.18,
+    "value": 2.04,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.5,
+    "sector_median": 1.39,
     "sector_n": 42
    }
   ],
@@ -69,87 +69,87 @@
    {
     "ticker": "GEV",
     "company": "GE Vernova",
-    "value": 33.96
+    "value": 35.84
    },
    {
     "ticker": "GE",
     "company": "GE Aerospace",
-    "value": 28.37
+    "value": 29.64
    },
    {
     "ticker": "DE",
     "company": "Deere & Company",
-    "value": 25.8
+    "value": 27.21
    },
    {
     "ticker": "ROK",
     "company": "Rockwell Automation",
-    "value": 20.73
+    "value": 22.45
    },
    {
     "ticker": "ODFL",
     "company": "Old Dominion Freight Line",
-    "value": 19.32
+    "value": 20.24
    },
    {
     "ticker": "PCAR",
     "company": "PACCAR",
-    "value": 18.33
+    "value": 19.58
    },
    {
     "ticker": "CAT",
     "company": "Caterpillar",
-    "value": 15.82
+    "value": 17.19
    },
    {
     "ticker": "EMR",
     "company": "Emerson Electric",
-    "value": 15.81
+    "value": 16.86
    },
    {
     "ticker": "MMM",
     "company": "3M",
-    "value": 15.41
-   },
-   {
-    "ticker": "CSX",
-    "company": "CSX",
-    "value": 15.15
+    "value": 16.46
    },
    {
     "ticker": "URI",
     "company": "United Rentals",
-    "value": 15.08
+    "value": 15.92
+   },
+   {
+    "ticker": "CSX",
+    "company": "CSX",
+    "value": 15.74
    },
    {
     "ticker": "UNP",
     "company": "Union Pacific",
-    "value": 14.97
+    "value": 15.44
    },
    {
     "ticker": "NSC",
     "company": "Norfolk Southern",
-    "value": 14.75
+    "value": 15.39
    },
    {
     "ticker": "CMI",
     "company": "Cummins",
-    "value": 10.88
+    "value": 11.58
    },
    {
     "ticker": "HON",
     "company": "Honeywell",
-    "value": 10.64
+    "value": 11.23
    },
    {
     "ticker": "UPS",
     "company": "United Parcel Service",
-    "value": 9.47
+    "value": 9.92
    },
    {
     "ticker": "FDX",
     "company": "FedEx",
-    "value": 8.56
+    "value": 8.71
    }
   ]
  },
@@ -158,13 +158,13 @@
   "target": 716.66,
   "beta": 1.24,
   "as_of": "2026-11-06",
-  "low52": 400.96,
+  "low52": 400.51,
   "high52": 737.76,
-  "range_pos": 1,
-  "below_high": 45.3,
-  "target_vs_price": 77.6,
-  "target_vs_fair": 123.8,
-  "above_low": 0.7
+  "range_pos": 9,
+  "below_high": 41.6,
+  "target_vs_price": 66.2,
+  "target_vs_fair": 120.9,
+  "above_low": 7.7
  },
  "summary": {
   "sentence": "The leading independent engine maker, balancing diesel profits against new technology.",
@@ -497,8 +497,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "2.2%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "value": "2.0%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -538,20 +538,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "5.9%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "5.6%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "6.3%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "5.9%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "5.7%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "5.3%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      }
     ]
@@ -564,57 +564,57 @@
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 4,
+  "score": 3,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "16.8"
+   "value": "18.0"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "16.0"
+   "value": "17.1"
   },
   "three_numbers": {
-   "pe": "16.8",
-   "forward_pe": "12.4",
-   "peg": "0.81"
+   "pe": "18.0",
+   "forward_pe": "13.3",
+   "peg": "0.86"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "1.6"
+    "value": "1.7"
    },
    {
     "name": "EV/EBITDA",
-    "value": "10.9"
+    "value": "11.6"
    },
    {
     "name": "EV/EBIT",
-    "value": "13.7"
+    "value": "14.6"
    },
    {
     "name": "P/E",
-    "value": "16.8"
+    "value": "18.0"
    },
    {
     "name": "EV/FCF",
-    "value": "17.0"
+    "value": "18.0"
    },
    {
     "name": "P/FCF",
-    "value": "16.0"
+    "value": "17.1"
    },
    {
     "name": "P/B",
-    "value": "3.9"
+    "value": "4.1"
    }
   ],
-  "intrinsic_value_low": 275.23,
-  "intrinsic_value_high": 365.33,
-  "margin_of_safety_pct": -26.0,
-  "interesting_below": 224.2,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 3–9% for five years, fading to 3%; operating margin held at 12%; cost of capital 9.0%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 320.28,
+  "intrinsic_value_low": 278.68,
+  "intrinsic_value_high": 370.25,
+  "margin_of_safety_pct": -32.9,
+  "interesting_below": 227.13,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 3–9% for five years, fading to 3%; operating margin held at 12%; cost of capital 8.8%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
+  "fair_value": 324.47,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -624,9 +624,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 287.04,
-    "high": 358.6,
-    "basis": "Sales grow 3–9% for five years, fading to 3%; operating margin held at 12%; cost of capital 9.0%. Cash added, debt subtracted."
+    "low": 293.93,
+    "high": 368.45,
+    "basis": "Sales grow 3–9% for five years, fading to 3%; operating margin held at 12%; cost of capital 8.8%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -639,17 +639,17 @@
    "roc": 18.4,
    "reinvestment": 33,
    "beta": 1.0,
-   "cost_of_equity": 9.5,
-   "cost_of_debt": 4.9,
-   "debt_weight": 12,
-   "cost_of_capital": 9.0,
+   "cost_of_equity": 9.3,
+   "cost_of_debt": 4.8,
+   "debt_weight": 11,
+   "cost_of_capital": 8.8,
    "terminal_growth": 3.0,
-   "terminal_roc": 11.0,
+   "terminal_roc": 10.8,
    "revenue_now": "$35.8B",
    "revenue_year10": "$58.9B",
-   "low": 287.04,
-   "high": 358.6,
-   "implied_growth": 12.1,
+   "low": 293.93,
+   "high": 368.45,
+   "implied_growth": 13.1,
    "implied_note": null
   }
  },
@@ -672,7 +672,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$8.80 a share (2.2% yield)",
+     "value": "$8.80 a share (2.0% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -684,19 +684,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "22.4x three-year average earnings ($18.01); 16.8x trailing",
+     "value": "23.9x three-year average earnings ($18.01); 18.0x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 65; Graham number $238 vs price $404",
+     "value": "P/E × P/B = 74; Graham number $238 vs price $431",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 5.9% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 5.6% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -714,7 +714,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $3.1B (net income + depreciation − capex) = 5.7% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $3.1B (net income + depreciation − capex) = 5.3% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -780,13 +780,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 0.81",
+     "value": "PEG 0.86",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": true
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(9% EPS growth + 2.2% yield) ÷ P/E 16.8 = 0.65",
+     "value": "(9% EPS growth + 2.0% yield) ÷ P/E 18.0 = 0.60",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -888,13 +888,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -15% over 52 weeks",
+     "value": "Share price -13% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -26%",
+     "value": "Margin of safety -33%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -906,13 +906,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($365); 32% downside to the low case",
+     "value": "No upside even to the high-case value ($370); 35% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -9.5,
-   "downside_pct": 31.8
+   "upside_pct": -14.1,
+   "downside_pct": 35.4
   }
  },
  "rules_of_the_road": [

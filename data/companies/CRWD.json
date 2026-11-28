@@ -5,10 +5,10 @@
  "sector": "Technology",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 229.44,
- "market_cap": "$236.3B",
+ "price": 217.2,
+ "market_cap": "$223.7B",
  "verdict": "TOO_HARD",
  "overall_score": 49,
  "one_liner": "Goes in the too-hard pile: its industry is changing too fast to predict. No verdict on price.",
@@ -20,7 +20,7 @@
   "financial_health": 6,
   "valuation": 1
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "CrowdStrike sells cloud-based security software that protects laptops, servers and cloud workloads from attack. Its Falcon platform runs through a single small program on each device.",
   "money": "Customers pay annual subscriptions per device and per module, and tend to add modules over time. A faulty software update in 2024 caused a worldwide computer outage and tested customer loyalty.",
@@ -30,7 +30,7 @@
    {
     "key": "ps",
     "label": "Price / sales",
-    "value": 43.76,
+    "value": 41.43,
     "unit": "x",
     "note": "Used when profits are still small",
     "sector_median": null,
@@ -39,28 +39,28 @@
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 162.48,
+    "value": 153.81,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 18.8,
+    "sector_median": 19.37,
     "sector_n": 29
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 5736.0,
+    "value": 5430.0,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 30.99,
+    "sector_median": 32.65,
     "sector_n": 40
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 2172.31,
+    "value": 2054.33,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 22.12,
+    "sector_median": 23.44,
     "sector_n": 41
    }
   ],
@@ -69,12 +69,12 @@
    {
     "ticker": "PLTR",
     "company": "Palantir",
-    "value": 47.44
+    "value": 56.92
    },
    {
     "ticker": "CRWD",
     "company": "CrowdStrike",
-    "value": 43.76
+    "value": 41.43
    }
   ]
  },
@@ -85,11 +85,11 @@
   "as_of": "2026-11-11",
   "low52": 85.68,
   "high52": 286.99,
-  "range_pos": 71,
-  "below_high": 20.1,
-  "target_vs_price": 8.8,
+  "range_pos": 65,
+  "below_high": 24.3,
+  "target_vs_price": 15.0,
   "target_vs_fair": 2428.4,
-  "above_low": 167.8
+  "above_low": 153.5
  },
  "summary": {
   "sentence": "A fast-growing security software leader that has yet to earn a steady reported profit.",
@@ -425,7 +425,7 @@
      {
       "name": "Dividend yield",
       "value": "0.0%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -466,19 +466,19 @@
      {
       "name": "Earnings yield",
       "value": "0.0%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "0.2%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
       "value": "-0.1%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      }
     ]
@@ -495,25 +495,25 @@
   "lifecycle_stage": "2 · Hyper growth",
   "primary_metric": {
    "name": "Trailing P/S (forward not available)",
-   "value": "43.8"
+   "value": "41.4"
   },
   "secondary_metric": {
    "name": "Trailing P/Gross profit",
-   "value": "58.2"
+   "value": "55.1"
   },
   "three_numbers": {
-   "pe": "5736.0",
-   "forward_pe": "162.5",
-   "peg": "5.54"
+   "pe": "5430.0",
+   "forward_pe": "153.8",
+   "peg": "5.25"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "43.0"
+    "value": "40.7"
    },
    {
     "name": "EV/EBITDA",
-    "value": "2172.3"
+    "value": "2054.3"
    },
    {
     "name": "EV/EBIT",
@@ -521,24 +521,24 @@
    },
    {
     "name": "P/E",
-    "value": "5736.0"
+    "value": "5430.0"
    },
    {
     "name": "EV/FCF",
-    "value": "144.2"
+    "value": "136.4"
    },
    {
     "name": "P/FCF",
-    "value": "146.8"
+    "value": "139.0"
    },
    {
     "name": "P/B",
-    "value": "46.0"
+    "value": "43.5"
    }
   ],
   "intrinsic_value_low": 8.23,
   "intrinsic_value_high": 11.52,
-  "margin_of_safety_pct": -2223.4,
+  "margin_of_safety_pct": -2099.5,
   "interesting_below": 6.91,
   "method": "Fair value is the average of the one method that applies: (1) Owner cash flow: $303M a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
   "fair_value": 9.88,
@@ -590,13 +590,13 @@
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 263726; Graham number $2 vs price $229",
+     "value": "P/E × P/B = 236338; Graham number $2 vs price $217",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 0.0% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 0.0% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -614,7 +614,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings -$123M (net income + depreciation − capex) = -0.1% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings -$123M (net income + depreciation − capex) = -0.1% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -680,7 +680,7 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 5.54",
+     "value": "PEG 5.25",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
@@ -789,13 +789,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +87% over 52 weeks",
+     "value": "Share price +71% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -2223%",
+     "value": "Margin of safety -2099%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -812,8 +812,8 @@
      "pass": false
     }
    ],
-   "upside_pct": -95.0,
-   "downside_pct": 96.4
+   "upside_pct": -94.7,
+   "downside_pct": 96.2
   }
  },
  "rules_of_the_road": [

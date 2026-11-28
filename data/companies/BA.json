@@ -5,10 +5,10 @@
  "sector": "Industrials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 155.89,
- "market_cap": "$123.2B",
+ "price": 167.24,
+ "market_cap": "$132.2B",
  "verdict": "PASS",
  "overall_score": 43,
  "one_liner": "Fails the quality test (weak financial health, no free cash flow), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 2,
   "valuation": 2
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Boeing is one of two makers of large commercial jets (with Airbus) and a major defence and space contractor.",
   "money": "It sells aircraft to airlines and leasing companies, which pay most of the price on delivery, plus military aircraft, services and spare parts. Production problems and the 737 MAX crisis have caused years of losses and heavy debt.",
@@ -33,25 +33,25 @@
     "value": null,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 17.05,
+    "sector_median": 17.55,
     "sector_n": 41
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 58.17,
+    "value": 62.4,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 27.29,
+    "sector_median": 28.97,
     "sector_n": 40
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": -0.17,
+    "value": -0.16,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 3.88,
+    "sector_median": 3.66,
     "sector_n": 18
    },
    {
@@ -60,7 +60,7 @@
     "value": 0.0,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.5,
+    "sector_median": 1.39,
     "sector_n": 42
    }
   ],
@@ -69,87 +69,87 @@
    {
     "ticker": "GEV",
     "company": "GE Vernova",
-    "value": 33.96
+    "value": 35.84
    },
    {
     "ticker": "GE",
     "company": "GE Aerospace",
-    "value": 28.37
+    "value": 29.64
    },
    {
     "ticker": "DE",
     "company": "Deere & Company",
-    "value": 25.8
+    "value": 27.21
    },
    {
     "ticker": "ROK",
     "company": "Rockwell Automation",
-    "value": 20.73
+    "value": 22.45
    },
    {
     "ticker": "ODFL",
     "company": "Old Dominion Freight Line",
-    "value": 19.32
+    "value": 20.24
    },
    {
     "ticker": "PCAR",
     "company": "PACCAR",
-    "value": 18.33
+    "value": 19.58
    },
    {
     "ticker": "CAT",
     "company": "Caterpillar",
-    "value": 15.82
+    "value": 17.19
    },
    {
     "ticker": "EMR",
     "company": "Emerson Electric",
-    "value": 15.81
+    "value": 16.86
    },
    {
     "ticker": "MMM",
     "company": "3M",
-    "value": 15.41
-   },
-   {
-    "ticker": "CSX",
-    "company": "CSX",
-    "value": 15.15
+    "value": 16.46
    },
    {
     "ticker": "URI",
     "company": "United Rentals",
-    "value": 15.08
+    "value": 15.92
+   },
+   {
+    "ticker": "CSX",
+    "company": "CSX",
+    "value": 15.74
    },
    {
     "ticker": "UNP",
     "company": "Union Pacific",
-    "value": 14.97
+    "value": 15.44
    },
    {
     "ticker": "NSC",
     "company": "Norfolk Southern",
-    "value": 14.75
+    "value": 15.39
    },
    {
     "ticker": "CMI",
     "company": "Cummins",
-    "value": 10.88
+    "value": 11.58
    },
    {
     "ticker": "HON",
     "company": "Honeywell",
-    "value": 10.64
+    "value": 11.23
    },
    {
     "ticker": "UPS",
     "company": "United Parcel Service",
-    "value": 9.47
+    "value": 9.92
    },
    {
     "ticker": "FDX",
     "company": "FedEx",
-    "value": 8.56
+    "value": 8.71
    }
   ]
  },
@@ -160,11 +160,11 @@
   "as_of": "2026-11-06",
   "low52": 155.56,
   "high52": 254.35,
-  "range_pos": 0,
-  "below_high": 38.7,
-  "target_vs_price": 49.7,
+  "range_pos": 12,
+  "below_high": 34.2,
+  "target_vs_price": 39.5,
   "target_vs_fair": null,
-  "above_low": 0.2
+  "above_low": 7.5
  },
  "summary": {
   "sentence": "One half of the commercial-jet duopoly, rebuilding production and its balance sheet.",
@@ -488,7 +488,7 @@
      {
       "name": "Dividend yield",
       "value": "0.0%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -528,20 +528,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "1.7%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "1.6%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "-1.8%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "-1.7%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "0.4%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "0.3%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      }
     ]
@@ -558,21 +558,21 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "58.2"
+   "value": "62.4"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
    "value": "n/a"
   },
   "three_numbers": {
-   "pe": "58.2",
-   "forward_pe": "176.7",
-   "peg": "1.57"
+   "pe": "62.4",
+   "forward_pe": "189.5",
+   "peg": "1.69"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "1.6"
+    "value": "1.7"
    },
    {
     "name": "EV/EBITDA",
@@ -584,7 +584,7 @@
    },
    {
     "name": "P/E",
-    "value": "58.2"
+    "value": "62.4"
    },
    {
     "name": "EV/FCF",
@@ -596,7 +596,7 @@
    },
    {
     "name": "P/B",
-    "value": "20.1"
+    "value": "21.6"
    }
   ],
   "intrinsic_value_low": null,
@@ -646,13 +646,13 @@
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 1171; Graham number $22 vs price $156",
+     "value": "P/E × P/B = 1348; Graham number $22 vs price $167",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 1.7% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 1.6% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -670,7 +670,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $436M (net income + depreciation − capex) = 0.4% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $436M (net income + depreciation − capex) = 0.3% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -736,7 +736,7 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 1.57",
+     "value": "PEG 1.69",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": null
     },
@@ -845,7 +845,7 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -13% over 52 weeks",
+     "value": "Share price -12% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },

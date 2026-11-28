@@ -5,12 +5,12 @@
  "sector": "Financials",
  "is_financial": true,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 178.66,
- "market_cap": "$107.5B",
+ "price": 184.93,
+ "market_cap": "$111.2B",
  "verdict": "PASS",
- "overall_score": 52,
+ "overall_score": 51,
  "one_liner": "Fails the quality test (weak financial health), so price does not matter.",
  "scores": {
   "meaning": 7,
@@ -18,9 +18,9 @@
   "industry": 6,
   "management": 7,
   "financial_health": 4,
-  "valuation": 3
+  "valuation": 2
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Capital One is a large credit-card lender and consumer bank, with auto loans and commercial banking. It bought Discover Financial in 2025, gaining its own payment network.",
   "money": "Mostly interest on credit-card balances and auto loans, funded by online and branch deposits, plus card interchange fees. Credit losses are the main swing factor. Moving its debit cards and some credit cards onto the Discover network saves fees paid to Visa and Mastercard.",
@@ -30,19 +30,19 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 10.58,
+    "value": 10.95,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 14.88,
+    "sector_median": 15.34,
     "sector_n": 24
    },
    {
     "key": "pb",
     "label": "Price / book value",
-    "value": 0.98,
+    "value": 1.01,
     "unit": "x",
     "note": "Judge against return on equity",
-    "sector_median": 1.85,
+    "sector_median": 1.9,
     "sector_n": 14
    },
    {
@@ -57,10 +57,10 @@
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 1.79,
+    "value": 1.73,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.38,
+    "sector_median": 1.33,
     "sector_n": 24
    }
   ],
@@ -69,72 +69,72 @@
    {
     "ticker": "AXP",
     "company": "American Express",
-    "value": 17.02
+    "value": 17.85
    },
    {
     "ticker": "BNY",
     "company": "BNY",
-    "value": 15.64
+    "value": 16.57
    },
    {
     "ticker": "SCHW",
     "company": "Charles Schwab",
-    "value": 15.41
+    "value": 16.08
    },
    {
     "ticker": "BRK.B",
     "company": "Berkshire Hathaway",
-    "value": 14.34
-   },
-   {
-    "ticker": "MS",
-    "company": "Morgan Stanley",
-    "value": 13.14
+    "value": 14.61
    },
    {
     "ticker": "JPM",
     "company": "JPMorgan Chase",
-    "value": 13.04
+    "value": 13.56
+   },
+   {
+    "ticker": "MS",
+    "company": "Morgan Stanley",
+    "value": 13.55
    },
    {
     "ticker": "CB",
     "company": "Chubb",
-    "value": 13.01
+    "value": 13.34
    },
    {
     "ticker": "WFC",
     "company": "Wells Fargo",
-    "value": 12.13
+    "value": 12.7
    },
    {
     "ticker": "PGR",
     "company": "Progressive",
-    "value": 11.66
+    "value": 12.05
    },
    {
     "ticker": "GS",
     "company": "Goldman Sachs",
-    "value": 11.38
+    "value": 11.7
    },
    {
     "ticker": "BAC",
     "company": "Bank of America",
-    "value": 11.2
+    "value": 11.68
    },
    {
     "ticker": "USB",
     "company": "U.S. Bancorp",
-    "value": 10.9
+    "value": 11.54
    },
    {
     "ticker": "C",
     "company": "Citigroup",
-    "value": 10.85
+    "value": 11.33
    },
    {
     "ticker": "COF",
     "company": "Capital One",
-    "value": 10.58
+    "value": 10.95
    }
   ]
  },
@@ -145,11 +145,11 @@
   "as_of": "2026-10-26",
   "low52": 174.24,
   "high52": 259.64,
-  "range_pos": 5,
-  "below_high": 31.2,
-  "target_vs_price": 42.7,
+  "range_pos": 13,
+  "below_high": 28.8,
+  "target_vs_price": 37.9,
   "target_vs_fair": 108.5,
-  "above_low": 2.5
+  "above_low": 6.1
  },
  "summary": {
   "sentence": "A card lender betting that owning a payment network lifts its returns.",
@@ -369,8 +369,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "1.8%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "value": "1.7%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -392,13 +392,13 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "9.5%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "9.1%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Price to book",
-      "value": "0.98",
+      "value": "1.01",
       "threshold": "Compare with the justified P/B in M4",
       "pass": null
      }
@@ -412,29 +412,29 @@
   "ratio_gaps": "Not available from the data source: net interest margin, efficiency ratio, CET1 capital ratio, loan-loss reserves and tangible book value. Read them in the 10-K before acting."
  },
  "valuation": {
-  "score": 3,
+  "score": 2,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "10.6"
+   "value": "10.9"
   },
   "secondary_metric": {
    "name": "Price-to-book",
    "value": "1.0"
   },
   "three_numbers": {
-   "pe": "10.6",
-   "forward_pe": "7.8",
-   "peg": "0.73"
+   "pe": "10.9",
+   "forward_pe": "8.1",
+   "peg": "0.76"
   },
   "multiples": [
    {
     "name": "P/E",
-    "value": "10.6"
+    "value": "10.9"
    },
    {
     "name": "Forward P/E",
-    "value": "7.8"
+    "value": "8.1"
    },
    {
     "name": "P/B",
@@ -442,12 +442,12 @@
    },
    {
     "name": "P/S",
-    "value": "2.2"
+    "value": "2.3"
    }
   ],
   "intrinsic_value_low": 104.84,
   "intrinsic_value_high": 139.78,
-  "margin_of_safety_pct": -46.1,
+  "margin_of_safety_pct": -51.2,
   "interesting_below": 85.62,
   "method": "Banks are valued on book value, not free cash flow. Justified price-to-book = (ROE − 3% growth) ÷ (required return − 3%), using a normalised ROE of 7.6% (median of the last three fiscal years and TTM, capped at 25%) and a required return of 11% (low) to 9% (high): 0.58–0.77 × book value per share of $182.31.",
   "fair_value": 122.31,
@@ -481,7 +481,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$3.20 a share (1.8% yield)",
+     "value": "$3.20 a share (1.7% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -493,19 +493,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "19.4x three-year average earnings ($9.19); 10.6x trailing",
+     "value": "20.1x three-year average earnings ($9.19); 10.9x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 10; Graham number $263 vs price $179",
+     "value": "P/E × P/B = 11; Graham number $263 vs price $185",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": true
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 9.5% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 9.1% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -523,7 +523,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Earnings yield 9.8% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 9.4% vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -589,13 +589,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 0.73",
+     "value": "PEG 0.76",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": true
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(-38% EPS growth + 1.8% yield) ÷ P/E 10.6 = -3.41",
+     "value": "(-38% EPS growth + 1.7% yield) ÷ P/E 10.9 = -3.30",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -697,13 +697,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -14% over 52 weeks",
+     "value": "Share price -16% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -46%",
+     "value": "Margin of safety -51%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -715,13 +715,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($140); 41% downside to the low case",
+     "value": "No upside even to the high-case value ($140); 43% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -21.8,
-   "downside_pct": 41.3
+   "upside_pct": -24.4,
+   "downside_pct": 43.3
   }
  },
  "rules_of_the_road": [

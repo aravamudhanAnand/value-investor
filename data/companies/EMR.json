@@ -5,13 +5,13 @@
  "sector": "Industrials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 150.93,
- "market_cap": "$84.2B",
+ "price": 162.29,
+ "market_cap": "$90.5B",
  "verdict": "WATCHLIST",
  "overall_score": 61,
- "one_liner": "A wide-moat business worth owning, but it trades at 2.1x fair value. Interesting below about $51.",
+ "one_liner": "A wide-moat business worth owning, but it trades at 2.2x fair value. Interesting below about $52.",
  "scores": {
   "meaning": 8,
   "moat": 7,
@@ -20,7 +20,7 @@
   "financial_health": 8,
   "valuation": 1
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Emerson Electric makes industrial automation equipment: control systems, valves, measurement instruments and test equipment. It now owns AspenTech's industrial software and National Instruments.",
   "money": "It sells automation hardware and software to oil and gas, chemical, power, pharmaceutical and factory customers, with recurring software and service revenue. It has sold its consumer and climate businesses to become a pure automation company.",
@@ -30,37 +30,37 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 15.81,
+    "value": 16.86,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 17.05,
+    "sector_median": 17.55,
     "sector_n": 41
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 33.03,
+    "value": 35.51,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 27.29,
+    "sector_median": 28.97,
     "sector_n": 40
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 4.11,
+    "value": 3.82,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 3.88,
+    "sector_median": 3.66,
     "sector_n": 18
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 1.47,
+    "value": 1.37,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.5,
+    "sector_median": 1.39,
     "sector_n": 42
    }
   ],
@@ -69,87 +69,87 @@
    {
     "ticker": "GEV",
     "company": "GE Vernova",
-    "value": 33.96
+    "value": 35.84
    },
    {
     "ticker": "GE",
     "company": "GE Aerospace",
-    "value": 28.37
+    "value": 29.64
    },
    {
     "ticker": "DE",
     "company": "Deere & Company",
-    "value": 25.8
+    "value": 27.21
    },
    {
     "ticker": "ROK",
     "company": "Rockwell Automation",
-    "value": 20.73
+    "value": 22.45
    },
    {
     "ticker": "ODFL",
     "company": "Old Dominion Freight Line",
-    "value": 19.32
+    "value": 20.24
    },
    {
     "ticker": "PCAR",
     "company": "PACCAR",
-    "value": 18.33
+    "value": 19.58
    },
    {
     "ticker": "CAT",
     "company": "Caterpillar",
-    "value": 15.82
+    "value": 17.19
    },
    {
     "ticker": "EMR",
     "company": "Emerson Electric",
-    "value": 15.81
+    "value": 16.86
    },
    {
     "ticker": "MMM",
     "company": "3M",
-    "value": 15.41
-   },
-   {
-    "ticker": "CSX",
-    "company": "CSX",
-    "value": 15.15
+    "value": 16.46
    },
    {
     "ticker": "URI",
     "company": "United Rentals",
-    "value": 15.08
+    "value": 15.92
+   },
+   {
+    "ticker": "CSX",
+    "company": "CSX",
+    "value": 15.74
    },
    {
     "ticker": "UNP",
     "company": "Union Pacific",
-    "value": 14.97
+    "value": 15.44
    },
    {
     "ticker": "NSC",
     "company": "Norfolk Southern",
-    "value": 14.75
+    "value": 15.39
    },
    {
     "ticker": "CMI",
     "company": "Cummins",
-    "value": 10.88
+    "value": 11.58
    },
    {
     "ticker": "HON",
     "company": "Honeywell",
-    "value": 10.64
+    "value": 11.23
    },
    {
     "ticker": "UPS",
     "company": "United Parcel Service",
-    "value": 9.47
+    "value": 9.92
    },
    {
     "ticker": "FDX",
     "company": "FedEx",
-    "value": 8.56
+    "value": 8.71
    }
   ]
  },
@@ -160,11 +160,11 @@
   "as_of": "2026-10-26",
   "low52": 122.64,
   "high52": 172.0,
-  "range_pos": 57,
-  "below_high": 12.2,
-  "target_vs_price": 20.5,
-  "target_vs_fair": 149.6,
-  "above_low": 23.1
+  "range_pos": 80,
+  "below_high": 5.6,
+  "target_vs_price": 12.1,
+  "target_vs_fair": 145.5,
+  "above_low": 32.3
  },
  "summary": {
   "sentence": "An industrial automation company reshaped by acquisitions and disposals.",
@@ -494,8 +494,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "1.5%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "value": "1.4%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -512,7 +512,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "1.1%",
+      "value": "1.0%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -535,20 +535,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "3.0%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "2.8%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "3.8%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "3.6%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "4.2%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "3.9%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": false
      }
     ]
@@ -565,53 +565,53 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "33.0"
+   "value": "35.5"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "24.3"
+   "value": "26.2"
   },
   "three_numbers": {
-   "pe": "33.0",
-   "forward_pe": "21.3",
-   "peg": "2.37"
+   "pe": "35.5",
+   "forward_pe": "22.9",
+   "peg": "2.55"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "5.1"
+    "value": "5.5"
    },
    {
     "name": "EV/EBITDA",
-    "value": "15.8"
+    "value": "16.9"
    },
    {
     "name": "EV/EBIT",
-    "value": "20.5"
+    "value": "21.8"
    },
    {
     "name": "P/E",
-    "value": "33.0"
+    "value": "35.5"
    },
    {
     "name": "EV/FCF",
-    "value": "27.7"
+    "value": "29.5"
    },
    {
     "name": "P/FCF",
-    "value": "24.3"
+    "value": "26.2"
    },
    {
     "name": "P/B",
-    "value": "4.1"
+    "value": "4.4"
    }
   ],
-  "intrinsic_value_low": 63.47,
-  "intrinsic_value_high": 82.31,
-  "margin_of_safety_pct": -107.1,
-  "interesting_below": 51.02,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.5B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 3–9% for five years, fading to 3%; operating margin held at 25%; cost of capital 8.9%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 72.89,
+  "intrinsic_value_low": 64.47,
+  "intrinsic_value_high": 83.73,
+  "margin_of_safety_pct": -119.0,
+  "interesting_below": 51.87,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.5B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 3–9% for five years, fading to 3%; operating margin held at 25%; cost of capital 8.7%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 74.1,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -621,9 +621,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 63.24,
-    "high": 74.65,
-    "basis": "Sales grow 3–9% for five years, fading to 3%; operating margin held at 25%; cost of capital 8.9%. Cash added, debt subtracted."
+    "low": 65.24,
+    "high": 77.48,
+    "basis": "Sales grow 3–9% for five years, fading to 3%; operating margin held at 25%; cost of capital 8.7%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -636,23 +636,23 @@
    "roc": 11.4,
    "reinvestment": 53,
    "beta": 1.0,
-   "cost_of_equity": 9.5,
-   "cost_of_debt": 4.9,
-   "debt_weight": 14,
-   "cost_of_capital": 8.9,
+   "cost_of_equity": 9.3,
+   "cost_of_debt": 4.8,
+   "debt_weight": 13,
+   "cost_of_capital": 8.7,
    "terminal_growth": 3.0,
-   "terminal_roc": 13.9,
+   "terminal_roc": 13.7,
    "revenue_now": "$18.6B",
    "revenue_year10": "$30.6B",
-   "low": 63.24,
-   "high": 74.65,
-   "implied_growth": 20.6,
+   "low": 65.24,
+   "high": 77.48,
+   "implied_growth": 21.2,
    "implied_note": null
   }
  },
  "lenses": {
   "graham": {
-   "passed": 5,
+   "passed": 4,
    "total": 8,
    "tests": [
     {
@@ -669,7 +669,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$2.22 a share (1.5% yield)",
+     "value": "$2.22 a share (1.4% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -681,19 +681,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "14.9x three-year average earnings ($10.12); 33.0x trailing",
+     "value": "16.0x three-year average earnings ($10.12); 35.5x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
-     "pass": true
+     "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 136; Graham number $61 vs price $151",
+     "value": "P/E × P/B = 158; Graham number $61 vs price $162",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 3.0% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 2.8% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -711,7 +711,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $3.5B (net income + depreciation − capex) = 4.2% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $3.5B (net income + depreciation − capex) = 3.9% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -777,13 +777,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 2.37",
+     "value": "PEG 2.55",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(1% EPS growth + 1.5% yield) ÷ P/E 33.0 = 0.08",
+     "value": "(1% EPS growth + 1.4% yield) ÷ P/E 35.5 = 0.07",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -885,13 +885,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +18% over 52 weeks",
+     "value": "Share price +22% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -107%",
+     "value": "Margin of safety -119%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -903,13 +903,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($82); 58% downside to the low case",
+     "value": "No upside even to the high-case value ($84); 60% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -45.5,
-   "downside_pct": 57.9
+   "upside_pct": -48.4,
+   "downside_pct": 60.3
   }
  },
  "rules_of_the_road": [

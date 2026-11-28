@@ -5,10 +5,10 @@
  "sector": "Energy",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 159.99,
- "market_cap": "$652.8B",
+ "price": 160.18,
+ "market_cap": "$653.5B",
  "verdict": "PASS",
  "overall_score": 57,
  "one_liner": "Fails the quality test (commodity-driven cash flows), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 7,
   "valuation": 3
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "ExxonMobil is the largest US oil and gas company, producing oil and gas worldwide (Permian Basin, Guyana, LNG) and running large refining and chemical businesses. It acquired Pioneer Natural Resources in 2024.",
   "money": "Most profit comes from producing and selling oil and gas, so earnings move with energy prices. Refining and chemicals add profit that depends on fuel and chemical margins.",
@@ -30,56 +30,56 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 8.66,
+    "value": 8.67,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 8.63,
+    "sector_median": 8.67,
     "sector_n": 3
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 16.49,
+    "value": 16.51,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 18.08,
+    "sector_median": 18.17,
     "sector_n": 3
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 6.58,
+    "value": 6.57,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 6.58,
+    "sector_median": 6.49,
     "sector_n": 3
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 2.68,
+    "value": 2.67,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.68,
+    "sector_median": 2.67,
     "sector_n": 3
    }
   ],
   "peer_group": "Energy",
   "peers": [
    {
-    "ticker": "XOM",
-    "company": "Exxon Mobil",
-    "value": 8.66
-   },
-   {
     "ticker": "CVX",
     "company": "Chevron",
-    "value": 8.63
+    "value": 8.78
+   },
+   {
+    "ticker": "XOM",
+    "company": "Exxon Mobil",
+    "value": 8.67
    },
    {
     "ticker": "COP",
     "company": "ConocoPhillips",
-    "value": 6.68
+    "value": 6.71
    }
   ]
  },
@@ -88,13 +88,13 @@
   "target": 179.41,
   "beta": 0.14,
   "as_of": "2026-10-26",
-  "low52": 114.19,
+  "low52": 114.61,
   "high52": 188.5,
   "range_pos": 62,
-  "below_high": 15.1,
-  "target_vs_price": 12.1,
-  "target_vs_fair": 67.3,
-  "above_low": 40.1
+  "below_high": 15.0,
+  "target_vs_price": 12.0,
+  "target_vs_fair": 65.0,
+  "above_low": 39.8
  },
  "summary": {
   "sentence": "The largest western oil company, with low-cost growth but earnings set by the oil price.",
@@ -430,7 +430,7 @@
      {
       "name": "Dividend yield",
       "value": "2.7%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -471,19 +471,19 @@
      {
       "name": "Earnings yield",
       "value": "6.1%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "6.6%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
       "value": "6.2%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      }
     ]
@@ -541,12 +541,12 @@
     "value": "2.4"
    }
   ],
-  "intrinsic_value_low": 96.47,
-  "intrinsic_value_high": 118.07,
-  "margin_of_safety_pct": -49.2,
-  "interesting_below": 75.09,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $32.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–5% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.3%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 107.27,
+  "intrinsic_value_low": 97.73,
+  "intrinsic_value_high": 119.75,
+  "margin_of_safety_pct": -47.3,
+  "interesting_below": 76.12,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $32.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–5% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.1%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
+  "fair_value": 108.74,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -556,9 +556,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 100.0,
-    "high": 112.12,
-    "basis": "Sales grow 0–5% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.3%. Cash added, debt subtracted."
+    "low": 102.53,
+    "high": 115.49,
+    "basis": "Sales grow 0–5% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.1%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -571,17 +571,17 @@
    "roc": 13.0,
    "reinvestment": 15,
    "beta": 1.0,
-   "cost_of_equity": 9.5,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 9.3,
+   "cost_of_debt": 4.8,
    "debt_weight": 5,
-   "cost_of_capital": 9.3,
+   "cost_of_capital": 9.1,
    "terminal_growth": 3.0,
-   "terminal_roc": 11.3,
+   "terminal_roc": 11.1,
    "revenue_now": "$388.2B",
    "revenue_year10": "$487.3B",
-   "low": 100.0,
-   "high": 112.12,
-   "implied_growth": 15.4,
+   "low": 102.53,
+   "high": 115.49,
+   "implied_growth": 14.8,
    "implied_note": null
   }
  },
@@ -628,7 +628,7 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 6.1% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 6.1% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -646,7 +646,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $40.6B (net income + depreciation − capex) = 6.2% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $40.6B (net income + depreciation − capex) = 6.2% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -820,13 +820,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +37% over 52 weeks",
+     "value": "Share price +38% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -49%",
+     "value": "Margin of safety -47%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -838,13 +838,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($118); 40% downside to the low case",
+     "value": "No upside even to the high-case value ($120); 39% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -26.2,
-   "downside_pct": 39.7
+   "upside_pct": -25.2,
+   "downside_pct": 39.0
   }
  },
  "rules_of_the_road": [

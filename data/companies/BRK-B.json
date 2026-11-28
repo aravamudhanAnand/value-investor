@@ -5,13 +5,13 @@
  "sector": "Financials",
  "is_financial": true,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 570.0,
- "market_cap": "$803.7B",
+ "price": 580.79,
+ "market_cap": "$818.9B",
  "verdict": "WATCHLIST",
  "overall_score": 80,
- "one_liner": "A wide-moat business worth owning, but the margin of safety is only 19% against a 30% target. Interesting below about $493.",
+ "one_liner": "A wide-moat business worth owning, but the margin of safety is only 18% against a 30% target. Interesting below about $493.",
  "scores": {
   "meaning": 9,
   "moat": 8,
@@ -20,7 +20,7 @@
   "financial_health": 8,
   "valuation": 7
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Berkshire Hathaway is a conglomerate: insurance (GEICO, General Re, Berkshire Hathaway Reinsurance), the BNSF railroad, Berkshire Hathaway Energy, dozens of manufacturing and retail companies, and a large stock portfolio led by Apple and American Express. Greg Abel succeeded Warren Buffett as chief executive at the start of 2026.",
   "money": "Insurance provides float, premiums received before claims are paid, which Berkshire invests. Operating businesses (railroad, utilities, manufacturing) earn steady profits. Dividends and gains on its stock portfolio, plus interest on a very large cash pile, add the rest.",
@@ -30,19 +30,19 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 14.34,
+    "value": 14.61,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 14.88,
+    "sector_median": 15.34,
     "sector_n": 24
    },
    {
     "key": "pb",
     "label": "Price / book value",
-    "value": 1.05,
+    "value": 1.07,
     "unit": "x",
     "note": "Judge against return on equity",
-    "sector_median": 1.85,
+    "sector_median": 1.9,
     "sector_n": 14
    },
    {
@@ -60,7 +60,7 @@
     "value": 0.0,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.38,
+    "sector_median": 1.33,
     "sector_n": 24
    }
   ],
@@ -69,72 +69,72 @@
    {
     "ticker": "AXP",
     "company": "American Express",
-    "value": 17.02
+    "value": 17.85
    },
    {
     "ticker": "BNY",
     "company": "BNY",
-    "value": 15.64
+    "value": 16.57
    },
    {
     "ticker": "SCHW",
     "company": "Charles Schwab",
-    "value": 15.41
+    "value": 16.08
    },
    {
     "ticker": "BRK.B",
     "company": "Berkshire Hathaway",
-    "value": 14.34
-   },
-   {
-    "ticker": "MS",
-    "company": "Morgan Stanley",
-    "value": 13.14
+    "value": 14.61
    },
    {
     "ticker": "JPM",
     "company": "JPMorgan Chase",
-    "value": 13.04
+    "value": 13.56
+   },
+   {
+    "ticker": "MS",
+    "company": "Morgan Stanley",
+    "value": 13.55
    },
    {
     "ticker": "CB",
     "company": "Chubb",
-    "value": 13.01
+    "value": 13.34
    },
    {
     "ticker": "WFC",
     "company": "Wells Fargo",
-    "value": 12.13
+    "value": 12.7
    },
    {
     "ticker": "PGR",
     "company": "Progressive",
-    "value": 11.66
+    "value": 12.05
    },
    {
     "ticker": "GS",
     "company": "Goldman Sachs",
-    "value": 11.38
+    "value": 11.7
    },
    {
     "ticker": "BAC",
     "company": "Bank of America",
-    "value": 11.2
+    "value": 11.68
    },
    {
     "ticker": "USB",
     "company": "U.S. Bancorp",
-    "value": 10.9
+    "value": 11.54
    },
    {
     "ticker": "C",
     "company": "Citigroup",
-    "value": 10.85
+    "value": 11.33
    },
    {
     "ticker": "COF",
     "company": "Capital One",
-    "value": 10.58
+    "value": 10.95
    }
   ]
  },
@@ -145,11 +145,11 @@
   "as_of": "2026-11-09",
   "low52": 464.01,
   "high52": 596.92,
-  "range_pos": 80,
-  "below_high": 4.5,
-  "target_vs_price": -2.5,
+  "range_pos": 88,
+  "below_high": 2.7,
+  "target_vs_price": -4.3,
   "target_vs_fair": -21.1,
-  "above_low": 22.8
+  "above_low": 25.2
  },
  "summary": {
   "sentence": "A fortress conglomerate with a very large cash pile, in its first years after Buffett.",
@@ -373,7 +373,7 @@
      {
       "name": "Dividend yield",
       "value": "0.0%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -395,13 +395,13 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "7.0%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "6.8%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Price to book",
-      "value": "1.05",
+      "value": "1.07",
       "threshold": "Compare with the justified P/B in M4",
       "pass": null
      }
@@ -419,25 +419,25 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "14.3"
+   "value": "14.6"
   },
   "secondary_metric": {
    "name": "Price-to-book",
    "value": "1.1"
   },
   "three_numbers": {
-   "pe": "14.3",
-   "forward_pe": "25.7",
+   "pe": "14.6",
+   "forward_pe": "26.2",
    "peg": null
   },
   "multiples": [
    {
     "name": "P/E",
-    "value": "14.3"
+    "value": "14.6"
    },
    {
     "name": "Forward P/E",
-    "value": "25.7"
+    "value": "26.2"
    },
    {
     "name": "P/B",
@@ -445,12 +445,12 @@
    },
    {
     "name": "P/S",
-    "value": "2.0"
+    "value": "2.1"
    }
   ],
   "intrinsic_value_low": 595.74,
   "intrinsic_value_high": 812.37,
-  "margin_of_safety_pct": 19.0,
+  "margin_of_safety_pct": 17.5,
   "interesting_below": 492.84,
   "method": "Book value per share ($542) × 1.1–1.5. Reported earnings swing with investment marks, so a judgment range on book value is used.",
   "fair_value": 704.06,
@@ -496,19 +496,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "14.7x three-year average earnings ($38.86); 14.3x trailing",
+     "value": "14.9x three-year average earnings ($38.86); 14.6x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": true
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 15; Graham number $696 vs price $570",
+     "value": "P/E × P/B = 16; Graham number $696 vs price $581",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": true
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 7.0% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 6.8% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -526,7 +526,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Earnings yield 9.6% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 9.4% vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -706,7 +706,7 @@
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety 19%",
+     "value": "Margin of safety 18%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -718,12 +718,12 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "43% upside to the high case; price is already below the low-case value",
+     "value": "40% upside to the high case; price is already below the low-case value",
      "threshold": "Upside at least 3x the downside",
      "pass": true
     }
    ],
-   "upside_pct": 42.5,
+   "upside_pct": 39.9,
    "downside_pct": 0.0
   }
  },

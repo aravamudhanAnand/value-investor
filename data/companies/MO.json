@@ -5,10 +5,10 @@
  "sector": "Consumer staples",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-20",
+ "price_date": "2026-11-27",
  "currency": "USD",
- "price": 74.87,
- "market_cap": "$125.0B",
+ "price": 76.89,
+ "market_cap": "$128.4B",
  "verdict": "PASS",
  "overall_score": 64,
  "one_liner": "Fails the quality test (its best days look to be behind it), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 7,
   "valuation": 5
  },
- "treasury_10y": 5.04,
+ "treasury_10y": 4.85,
  "profile": {
   "what": "Altria sells Marlboro cigarettes in the US, plus cigars, oral tobacco and on! nicotine pouches. It owns a stake in brewer Anheuser-Busch InBev.",
   "money": "It earns very high margins on cigarettes sold to wholesalers and retailers. Volumes fall several percent a year, and Altria offsets this with price increases. Most of the cash is returned through dividends.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 15.76,
+    "value": 16.19,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 24.9,
+    "sector_median": 25.5,
     "sector_n": 18
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 12.98,
+    "value": 13.33,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 19.07,
+    "sector_median": 19.86,
     "sector_n": 19
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 13.72,
+    "value": 14.1,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 20.39,
+    "sector_median": 21.13,
     "sector_n": 19
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 11.53,
+    "value": 11.79,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 15.9,
+    "sector_median": 16.59,
     "sector_n": 19
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 5.93,
+    "value": 5.77,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.8,
+    "sector_median": 2.64,
     "sector_n": 19
    }
   ],
@@ -78,92 +78,92 @@
    {
     "ticker": "COST",
     "company": "Costco",
-    "value": 53.09
+    "value": 52.88
    },
    {
     "ticker": "WMT",
     "company": "Walmart",
-    "value": 46.36
-   },
-   {
-    "ticker": "MNST",
-    "company": "Monster Beverage",
-    "value": 40.45
+    "value": 48.24
    },
    {
     "ticker": "KR",
     "company": "The Kroger Co.",
-    "value": 39.79
+    "value": 40.33
+   },
+   {
+    "ticker": "MNST",
+    "company": "Monster Beverage",
+    "value": 39.44
    },
    {
     "ticker": "CL",
     "company": "Colgate-Palmolive",
-    "value": 39.02
+    "value": 39.43
    },
    {
     "ticker": "CHD",
     "company": "Church & Dwight",
-    "value": 35.64
+    "value": 36.21
    },
    {
     "ticker": "KO",
     "company": "Coca-Cola",
-    "value": 28.61
+    "value": 28.73
    },
    {
     "ticker": "PM",
     "company": "Philip Morris International",
-    "value": 26.87
+    "value": 27.42
    },
    {
     "ticker": "PG",
     "company": "Procter & Gamble",
-    "value": 25.51
-   },
-   {
-    "ticker": "MDLZ",
-    "company": "Mondelez International",
-    "value": 24.28
+    "value": 26.03
    },
    {
     "ticker": "HSY",
     "company": "The Hershey Company",
-    "value": 23.97
+    "value": 24.97
+   },
+   {
+    "ticker": "MDLZ",
+    "company": "Mondelez International",
+    "value": 24.82
    },
    {
     "ticker": "CLX",
     "company": "The Clorox Company",
-    "value": 21.77
+    "value": 23.13
    },
    {
     "ticker": "SYY",
     "company": "Sysco",
-    "value": 21.36
+    "value": 22.76
    },
    {
     "ticker": "PEP",
     "company": "PepsiCo",
-    "value": 17.68
-   },
-   {
-    "ticker": "TGT",
-    "company": "Target",
-    "value": 17.2
+    "value": 18.19
    },
    {
     "ticker": "DG",
     "company": "Dollar General",
-    "value": 16.95
+    "value": 18.03
+   },
+   {
+    "ticker": "TGT",
+    "company": "Target",
+    "value": 17.84
    },
    {
     "ticker": "MO",
     "company": "Altria",
-    "value": 15.76
+    "value": 16.19
    },
    {
     "ticker": "STZ",
     "company": "Constellation Brands",
-    "value": 12.75
+    "value": 12.67
    }
   ]
  },
@@ -174,11 +174,11 @@
   "as_of": "2026-10-26",
   "low52": 54.7,
   "high52": 79.97,
-  "range_pos": 80,
-  "below_high": 6.4,
-  "target_vs_price": -6.5,
-  "target_vs_fair": -2.2,
-  "above_low": 36.9
+  "range_pos": 88,
+  "below_high": 3.9,
+  "target_vs_price": -9.0,
+  "target_vs_fair": -3.8,
+  "above_low": 40.6
  },
  "summary": {
   "sentence": "A US cigarette maker paying a high dividend from a slowly shrinking business.",
@@ -510,8 +510,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "5.9%",
-      "threshold": "For reference; 10-year Treasury 5.04%",
+      "value": "5.8%",
+      "threshold": "For reference; 10-year Treasury 4.85%",
       "pass": null
      },
      {
@@ -551,20 +551,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "6.3%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "6.2%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "7.3%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "7.1%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "6.3%",
-      "threshold": "≥ 10-year Treasury (5.04%)",
+      "value": "6.1%",
+      "threshold": "≥ 10-year Treasury (4.85%)",
       "pass": true
      }
     ]
@@ -581,53 +581,53 @@
   "lifecycle_stage": "5 · Decline",
   "primary_metric": {
    "name": "Forward P/E",
-   "value": "13.0"
+   "value": "13.3"
   },
   "secondary_metric": {
    "name": "P/FCF",
-   "value": "13.7"
+   "value": "14.1"
   },
   "three_numbers": {
-   "pe": "15.8",
-   "forward_pe": "13.0",
-   "peg": "3.32"
+   "pe": "16.2",
+   "forward_pe": "13.3",
+   "peg": "3.41"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "7.2"
+    "value": "7.4"
    },
    {
     "name": "EV/EBITDA",
-    "value": "11.5"
-   },
-   {
-    "name": "EV/EBIT",
     "value": "11.8"
    },
    {
-    "name": "P/E",
-    "value": "15.8"
+    "name": "EV/EBIT",
+    "value": "12.0"
    },
    {
-    "name": "EV/FCF",
+    "name": "P/E",
     "value": "16.2"
    },
    {
+    "name": "EV/FCF",
+    "value": "16.5"
+   },
+   {
     "name": "P/FCF",
-    "value": "13.7"
+    "value": "14.1"
    },
    {
     "name": "P/B",
     "value": "n/a"
    }
   ],
-  "intrinsic_value_low": 65.44,
-  "intrinsic_value_high": 77.69,
-  "margin_of_safety_pct": -4.6,
-  "interesting_below": 50.1,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $9.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 61%; cost of capital 8.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 71.57,
+  "intrinsic_value_low": 66.56,
+  "intrinsic_value_high": 79.05,
+  "margin_of_safety_pct": -5.6,
+  "interesting_below": 50.96,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $9.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 61%; cost of capital 8.0%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
+  "fair_value": 72.8,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -637,9 +637,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 66.61,
-    "high": 78.96,
-    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 61%; cost of capital 8.2%. Cash added, debt subtracted."
+    "low": 68.84,
+    "high": 81.66,
+    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 61%; cost of capital 8.0%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -652,23 +652,23 @@
    "roc": 37.2,
    "reinvestment": 0,
    "beta": 0.85,
-   "cost_of_equity": 8.9,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 8.7,
+   "cost_of_debt": 4.8,
    "debt_weight": 16,
-   "cost_of_capital": 8.2,
+   "cost_of_capital": 8.0,
    "terminal_growth": 3.0,
-   "terminal_roc": 13.2,
+   "terminal_roc": 13.0,
    "revenue_now": "$20.4B",
    "revenue_year10": "$22.3B",
-   "low": 66.61,
-   "high": 78.96,
-   "implied_growth": 2.1,
+   "low": 68.84,
+   "high": 81.66,
+   "implied_growth": 1.9,
    "implied_note": null
   }
  },
  "lenses": {
   "graham": {
-   "passed": 6,
+   "passed": 5,
    "total": 8,
    "tests": [
     {
@@ -685,7 +685,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$4.44 a share (5.9% yield)",
+     "value": "$4.44 a share (5.8% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -697,9 +697,9 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "14.7x three-year average earnings ($5.08); 15.8x trailing",
+     "value": "15.1x three-year average earnings ($5.08); 16.2x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
-     "pass": true
+     "pass": false
     },
     {
      "name": "Graham number",
@@ -709,7 +709,7 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 6.3% vs 10-year Treasury 5.04%",
+     "value": "Earnings yield 6.2% vs 10-year Treasury 4.85%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -727,7 +727,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $7.9B (net income + depreciation − capex) = 6.3% yield vs 10-year Treasury 5.04%",
+     "value": "Owner earnings $7.9B (net income + depreciation − capex) = 6.1% yield vs 10-year Treasury 4.85%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -793,13 +793,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 3.32",
+     "value": "PEG 3.41",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(30% EPS growth (capped) + 5.9% yield) ÷ P/E 15.8 = 2.28",
+     "value": "(30% EPS growth (capped) + 5.8% yield) ÷ P/E 16.2 = 2.21",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": true
     },
@@ -901,13 +901,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +29% over 52 weeks",
+     "value": "Share price +30% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -5%",
+     "value": "Margin of safety -6%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -919,13 +919,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "4% upside to the high case vs 13% downside to the low case (0.3 to 1)",
+     "value": "3% upside to the high case vs 13% downside to the low case (0.2 to 1)",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": 3.8,
-   "downside_pct": 12.6
+   "upside_pct": 2.8,
+   "downside_pct": 13.4
   }
  },
  "rules_of_the_road": [
