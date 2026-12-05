@@ -5,10 +5,10 @@
  "sector": "Technology",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-27",
+ "price_date": "2026-12-04",
  "currency": "USD",
- "price": 172.17,
- "market_cap": "$414.9B",
+ "price": 177.92,
+ "market_cap": "$428.8B",
  "verdict": "TOO_HARD",
  "overall_score": 53,
  "one_liner": "Goes in the too-hard pile: its industry is changing too fast to predict and the business is too complex or uncertain to forecast. No verdict on price.",
@@ -20,7 +20,7 @@
   "financial_health": 9,
   "valuation": 1
  },
- "treasury_10y": 4.85,
+ "treasury_10y": 5.08,
  "profile": {
   "what": "Palantir builds software that pulls together an organisation's data so that analysts and AI models can act on it. It started with US intelligence and defence agencies and now sells widely to companies through its AI Platform (AIP).",
   "money": "Customers pay multi-year subscription fees. In 2025 government work was a little over half of revenue and commercial customers the rest, with US commercial the fastest-growing part. Revenue per customer rises as deployments spread across an organisation.",
@@ -30,7 +30,7 @@
    {
     "key": "ps",
     "label": "Price / sales",
-    "value": 56.92,
+    "value": 58.82,
     "unit": "x",
     "note": "Used when profits are still small",
     "sector_median": null,
@@ -39,28 +39,28 @@
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 74.92,
+    "value": 77.42,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 19.37,
+    "sector_median": 20.34,
     "sector_n": 29
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 121.25,
+    "value": 125.3,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 32.65,
+    "sector_median": 33.68,
     "sector_n": 40
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 120.42,
+    "value": 124.54,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 23.44,
+    "sector_median": 23.96,
     "sector_n": 41
    }
   ],
@@ -69,12 +69,12 @@
    {
     "ticker": "PLTR",
     "company": "Palantir",
-    "value": 56.92
+    "value": 58.82
    },
    {
     "ticker": "CRWD",
     "company": "CrowdStrike",
-    "value": 41.43
+    "value": 50.99
    }
   ]
  },
@@ -85,11 +85,11 @@
   "as_of": "2026-11-12",
   "low52": 106.37,
   "high52": 212.94,
-  "range_pos": 62,
-  "below_high": 19.1,
-  "target_vs_price": 29.1,
-  "target_vs_fair": 542.9,
-  "above_low": 61.9
+  "range_pos": 67,
+  "below_high": 16.4,
+  "target_vs_price": 24.9,
+  "target_vs_fair": 556.5,
+  "above_low": 67.3
  },
  "summary": {
   "sentence": "A fast-growing data and AI software company at one of the highest valuations in the market.",
@@ -422,7 +422,7 @@
      {
       "name": "Dividend yield",
       "value": "0.0%",
-      "threshold": "For reference; 10-year Treasury 4.85%",
+      "threshold": "For reference; 10-year Treasury 5.08%",
       "pass": null
      },
      {
@@ -463,19 +463,19 @@
      {
       "name": "Earnings yield",
       "value": "0.8%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "0.7%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
       "value": "0.9%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      }
     ]
@@ -492,53 +492,53 @@
   "lifecycle_stage": "2 · Hyper growth",
   "primary_metric": {
    "name": "Trailing P/S (forward not available)",
-   "value": "56.9"
+   "value": "58.8"
   },
   "secondary_metric": {
    "name": "Trailing P/Gross profit",
-   "value": "67.2"
+   "value": "69.4"
   },
   "three_numbers": {
-   "pe": "121.2",
-   "forward_pe": "74.9",
-   "peg": "1.28"
+   "pe": "125.3",
+   "forward_pe": "77.4",
+   "peg": "1.32"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "55.5"
+    "value": "57.4"
    },
    {
     "name": "EV/EBITDA",
-    "value": "120.4"
+    "value": "124.5"
    },
    {
     "name": "EV/EBIT",
-    "value": "121.5"
+    "value": "125.7"
    },
    {
     "name": "P/E",
-    "value": "121.2"
+    "value": "125.3"
    },
    {
     "name": "EV/FCF",
-    "value": "99.9"
+    "value": "103.3"
    },
    {
     "name": "P/FCF",
-    "value": "102.5"
+    "value": "105.9"
    },
    {
     "name": "P/B",
-    "value": "36.6"
+    "value": "37.8"
    }
   ],
-  "intrinsic_value_low": 29.95,
-  "intrinsic_value_high": 39.2,
-  "margin_of_safety_pct": -398.0,
-  "interesting_below": 24.2,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $933M a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 27–33% for five years, fading to 3%; operating margin held at 46%; cost of capital 10.5%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 34.57,
+  "intrinsic_value_low": 29.34,
+  "intrinsic_value_high": 38.37,
+  "margin_of_safety_pct": -425.6,
+  "interesting_below": 23.7,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $933M a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 27–33% for five years, fading to 3%; operating margin held at 46%; cost of capital 10.7%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 33.85,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -548,9 +548,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 38.82,
-    "high": 49.26,
-    "basis": "Sales grow 27–33% for five years, fading to 3%; operating margin held at 46%; cost of capital 10.5%. Cash added, debt subtracted."
+    "low": 37.6,
+    "high": 47.6,
+    "basis": "Sales grow 27–33% for five years, fading to 3%; operating margin held at 46%; cost of capital 10.7%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -563,16 +563,16 @@
    "roc": 40.0,
    "reinvestment": 75,
    "beta": 1.25,
-   "cost_of_equity": 10.5,
-   "cost_of_debt": 4.8,
+   "cost_of_equity": 10.7,
+   "cost_of_debt": 4.9,
    "debt_weight": 0,
-   "cost_of_capital": 10.5,
+   "cost_of_capital": 10.7,
    "terminal_growth": 3.0,
-   "terminal_roc": 12.5,
+   "terminal_roc": 12.7,
    "revenue_now": "$7.3B",
    "revenue_year10": "$51.1B",
-   "low": 38.82,
-   "high": 49.26,
+   "low": 37.6,
+   "high": 47.6,
    "implied_growth": null,
    "implied_note": "No growth rate up to 60% a year justifies today's price."
   }
@@ -608,19 +608,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "567.6x three-year average earnings ($0.30); 121.2x trailing",
+     "value": "586.5x three-year average earnings ($0.30); 125.3x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 4432; Graham number $12 vs price $172",
+     "value": "P/E × P/B = 4733; Graham number $12 vs price $178",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 0.8% vs 10-year Treasury 4.85%",
+     "value": "Earnings yield 0.8% vs 10-year Treasury 5.08%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -638,7 +638,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $3.7B (net income + depreciation − capex) = 0.9% yield vs 10-year Treasury 4.85%",
+     "value": "Owner earnings $3.7B (net income + depreciation − capex) = 0.9% yield vs 10-year Treasury 5.08%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -704,7 +704,7 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 1.28",
+     "value": "PEG 1.32",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": null
     },
@@ -812,13 +812,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +2% over 52 weeks",
+     "value": "Share price -2% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -398%",
+     "value": "Margin of safety -426%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -830,13 +830,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($39); 83% downside to the low case",
+     "value": "No upside even to the high-case value ($38); 84% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -77.2,
-   "downside_pct": 82.6
+   "upside_pct": -78.4,
+   "downside_pct": 83.5
   }
  },
  "rules_of_the_road": [

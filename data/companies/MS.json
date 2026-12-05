@@ -5,10 +5,10 @@
  "sector": "Financials",
  "is_financial": true,
  "as_of": "2026-11-12",
- "price_date": "2026-11-27",
+ "price_date": "2026-12-04",
  "currency": "USD",
- "price": 170.88,
- "market_cap": "$268.3B",
+ "price": 169.9,
+ "market_cap": "$266.7B",
  "verdict": "WATCHLIST",
  "overall_score": 60,
  "one_liner": "A wide-moat business worth owning, but it trades at 1.5x fair value. Interesting below about $79.",
@@ -20,7 +20,7 @@
   "financial_health": 6,
   "valuation": 2
  },
- "treasury_10y": 4.85,
+ "treasury_10y": 5.08,
  "profile": {
   "what": "Morgan Stanley is a global investment bank and one of the largest wealth managers in the world, after acquiring Smith Barney, E*Trade and Eaton Vance.",
   "money": "Wealth and investment management now earns roughly half of revenue from steady fees on client assets. The rest is investment banking and trading, which swing with markets.",
@@ -30,16 +30,16 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 13.55,
+    "value": 13.47,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 15.34,
+    "sector_median": 15.0,
     "sector_n": 24
    },
    {
     "key": "pb",
     "label": "Price / book value",
-    "value": 2.28,
+    "value": 2.27,
     "unit": "x",
     "note": "Judge against return on equity",
     "sector_median": 1.9,
@@ -57,7 +57,7 @@
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 2.69,
+    "value": 2.71,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
     "sector_median": 1.33,
@@ -69,72 +69,72 @@
    {
     "ticker": "AXP",
     "company": "American Express",
-    "value": 17.85
+    "value": 17.43
    },
    {
     "ticker": "BNY",
     "company": "BNY",
-    "value": 16.57
+    "value": 16.18
    },
    {
     "ticker": "SCHW",
     "company": "Charles Schwab",
-    "value": 16.08
+    "value": 15.37
    },
    {
     "ticker": "BRK.B",
     "company": "Berkshire Hathaway",
-    "value": 14.61
-   },
-   {
-    "ticker": "JPM",
-    "company": "JPMorgan Chase",
-    "value": 13.56
+    "value": 14.64
    },
    {
     "ticker": "MS",
     "company": "Morgan Stanley",
-    "value": 13.55
+    "value": 13.47
+   },
+   {
+    "ticker": "JPM",
+    "company": "JPMorgan Chase",
+    "value": 13.35
    },
    {
     "ticker": "CB",
     "company": "Chubb",
-    "value": 13.34
+    "value": 13.21
    },
    {
     "ticker": "WFC",
     "company": "Wells Fargo",
-    "value": 12.7
-   },
-   {
-    "ticker": "PGR",
-    "company": "Progressive",
-    "value": 12.05
+    "value": 12.44
    },
    {
     "ticker": "GS",
     "company": "Goldman Sachs",
-    "value": 11.7
+    "value": 11.79
    },
    {
-    "ticker": "BAC",
-    "company": "Bank of America",
-    "value": 11.68
-   },
-   {
-    "ticker": "USB",
-    "company": "U.S. Bancorp",
+    "ticker": "PGR",
+    "company": "Progressive",
     "value": 11.54
    },
    {
     "ticker": "C",
     "company": "Citigroup",
-    "value": 11.33
+    "value": 11.43
+   },
+   {
+    "ticker": "BAC",
+    "company": "Bank of America",
+    "value": 11.14
+   },
+   {
+    "ticker": "USB",
+    "company": "U.S. Bancorp",
+    "value": 11.04
    },
    {
     "ticker": "COF",
     "company": "Capital One",
-    "value": 10.95
+    "value": 10.48
    }
   ]
  },
@@ -145,11 +145,11 @@
   "as_of": "2026-11-06",
   "low52": 152.8,
   "high52": 232.25,
-  "range_pos": 23,
-  "below_high": 26.4,
-  "target_vs_price": 23.8,
+  "range_pos": 22,
+  "below_high": 26.8,
+  "target_vs_price": 24.5,
   "target_vs_fair": 88.6,
-  "above_low": 11.8
+  "above_low": 11.2
  },
  "summary": {
   "sentence": "An investment bank made steadier by one of the largest wealth-management businesses.",
@@ -368,7 +368,7 @@
      {
       "name": "Dividend yield",
       "value": "2.7%",
-      "threshold": "For reference; 10-year Treasury 4.85%",
+      "threshold": "For reference; 10-year Treasury 5.08%",
       "pass": null
      },
      {
@@ -391,12 +391,12 @@
      {
       "name": "Earnings yield",
       "value": "7.4%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": true
      },
      {
       "name": "Price to book",
-      "value": "2.28",
+      "value": "2.27",
       "threshold": "Compare with the justified P/B in M4",
       "pass": null
      }
@@ -414,25 +414,25 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "13.6"
+   "value": "13.5"
   },
   "secondary_metric": {
    "name": "Price-to-book",
    "value": "2.3"
   },
   "three_numbers": {
-   "pe": "13.6",
-   "forward_pe": "12.8",
-   "peg": "1.05"
+   "pe": "13.5",
+   "forward_pe": "12.7",
+   "peg": "1.04"
   },
   "multiples": [
    {
     "name": "P/E",
-    "value": "13.6"
+    "value": "13.5"
    },
    {
     "name": "Forward P/E",
-    "value": "12.8"
+    "value": "12.7"
    },
    {
     "name": "P/B",
@@ -440,12 +440,12 @@
    },
    {
     "name": "P/S",
-    "value": "3.4"
+    "value": "3.3"
    }
   ],
   "intrinsic_value_low": 96.14,
   "intrinsic_value_high": 128.19,
-  "margin_of_safety_pct": -52.3,
+  "margin_of_safety_pct": -51.5,
   "interesting_below": 78.52,
   "method": "Banks are valued on book value, not free cash flow. Justified price-to-book = (ROE − 3% growth) ÷ (required return − 3%), using a normalised ROE of 13.3% (median of the last three fiscal years and TTM, capped at 25%) and a required return of 11% (low) to 9% (high): 1.29–1.71 × book value per share of $74.80.",
   "fair_value": 112.17,
@@ -491,19 +491,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "22.0x three-year average earnings ($7.78); 13.6x trailing",
+     "value": "21.8x three-year average earnings ($7.78); 13.5x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 31; Graham number $146 vs price $171",
+     "value": "P/E × P/B = 31; Graham number $146 vs price $170",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 7.4% vs 10-year Treasury 4.85%",
+     "value": "Earnings yield 7.4% vs 10-year Treasury 5.08%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -521,7 +521,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Earnings yield 7.4% vs 10-year Treasury 4.85%",
+     "value": "Earnings yield 7.4% vs 10-year Treasury 5.08%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -587,13 +587,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 1.05",
+     "value": "PEG 1.04",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": null
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(6% EPS growth + 2.7% yield) ÷ P/E 13.6 = 0.66",
+     "value": "(6% EPS growth + 2.7% yield) ÷ P/E 13.5 = 0.66",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -695,13 +695,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +1% over 52 weeks",
+     "value": "Share price -4% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -52%",
+     "value": "Margin of safety -51%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -713,13 +713,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($128); 44% downside to the low case",
+     "value": "No upside even to the high-case value ($128); 43% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -25.0,
-   "downside_pct": 43.7
+   "upside_pct": -24.5,
+   "downside_pct": 43.4
   }
  },
  "rules_of_the_road": [

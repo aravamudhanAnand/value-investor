@@ -5,9 +5,9 @@
  "sector": "Consumer staples",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-27",
+ "price_date": "2026-12-04",
  "currency": "USD",
- "price": 83.31,
+ "price": 83.38,
  "market_cap": "$41.0B",
  "verdict": "PASS",
  "overall_score": 60,
@@ -20,7 +20,7 @@
   "financial_health": 4,
   "valuation": 3
  },
- "treasury_10y": 4.85,
+ "treasury_10y": 5.08,
  "profile": {
   "what": "Sysco distributes food, kitchen equipment and supplies to restaurants, healthcare and education facilities and hotels in North America and Europe. It has agreed to buy the Restaurant Depot cash-and-carry chain, subject to regulatory clearance.",
   "money": "It earns a small margin on a very large volume of deliveries. Local independent restaurants and its own-label products are the most profitable parts.",
@@ -30,37 +30,37 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 22.76,
+    "value": 22.78,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 25.5,
+    "sector_median": 25.44,
     "sector_n": 18
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 16.5,
+    "value": 16.51,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 19.86,
+    "sector_median": 19.78,
     "sector_n": 19
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 21.13,
+    "value": 21.14,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 21.13,
+    "sector_median": 21.14,
     "sector_n": 19
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 12.08,
+    "value": 12.09,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 16.59,
+    "sector_median": 16.74,
     "sector_n": 19
    },
    {
@@ -69,7 +69,7 @@
     "value": 2.64,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.64,
+    "sector_median": 2.62,
     "sector_n": 19
    }
   ],
@@ -78,92 +78,92 @@
    {
     "ticker": "COST",
     "company": "Costco",
-    "value": 52.88
+    "value": 53.23
    },
    {
     "ticker": "WMT",
     "company": "Walmart",
-    "value": 48.24
-   },
-   {
-    "ticker": "KR",
-    "company": "The Kroger Co.",
-    "value": 40.33
+    "value": 45.93
    },
    {
     "ticker": "MNST",
     "company": "Monster Beverage",
-    "value": 39.44
+    "value": 41.81
+   },
+   {
+    "ticker": "KR",
+    "company": "The Kroger Co.",
+    "value": 40.87
    },
    {
     "ticker": "CL",
     "company": "Colgate-Palmolive",
-    "value": 39.43
+    "value": 39.16
    },
    {
     "ticker": "CHD",
     "company": "Church & Dwight",
-    "value": 36.21
+    "value": 36.74
    },
    {
     "ticker": "KO",
     "company": "Coca-Cola",
-    "value": 28.73
+    "value": 28.24
    },
    {
     "ticker": "PM",
     "company": "Philip Morris International",
-    "value": 27.42
+    "value": 27.83
    },
    {
     "ticker": "PG",
     "company": "Procter & Gamble",
-    "value": 26.03
+    "value": 26.49
    },
    {
     "ticker": "HSY",
     "company": "The Hershey Company",
-    "value": 24.97
+    "value": 24.39
    },
    {
     "ticker": "MDLZ",
     "company": "Mondelez International",
-    "value": 24.82
+    "value": 24.37
    },
    {
     "ticker": "CLX",
     "company": "The Clorox Company",
-    "value": 23.13
+    "value": 23.43
    },
    {
     "ticker": "SYY",
     "company": "Sysco",
-    "value": 22.76
-   },
-   {
-    "ticker": "PEP",
-    "company": "PepsiCo",
-    "value": 18.19
-   },
-   {
-    "ticker": "DG",
-    "company": "Dollar General",
-    "value": 18.03
+    "value": 22.78
    },
    {
     "ticker": "TGT",
     "company": "Target",
-    "value": 17.84
+    "value": 18.34
+   },
+   {
+    "ticker": "DG",
+    "company": "Dollar General",
+    "value": 17.94
+   },
+   {
+    "ticker": "PEP",
+    "company": "PepsiCo",
+    "value": 17.38
    },
    {
     "ticker": "MO",
     "company": "Altria",
-    "value": 16.19
+    "value": 16.69
    },
    {
     "ticker": "STZ",
     "company": "Constellation Brands",
-    "value": 12.67
+    "value": 13.24
    }
   ]
  },
@@ -175,10 +175,10 @@
   "low52": 68.19,
   "high52": 91.85,
   "range_pos": 64,
-  "below_high": 9.3,
-  "target_vs_price": 9.3,
-  "target_vs_fair": 50.4,
-  "above_low": 22.2
+  "below_high": 9.2,
+  "target_vs_price": 9.2,
+  "target_vs_fair": 54.8,
+  "above_low": 22.3
  },
  "summary": {
   "sentence": "The largest food distributor, about to take on a transforming acquisition.",
@@ -504,7 +504,7 @@
      {
       "name": "Dividend yield",
       "value": "2.6%",
-      "threshold": "For reference; 10-year Treasury 4.85%",
+      "threshold": "For reference; 10-year Treasury 5.08%",
       "pass": null
      },
      {
@@ -545,19 +545,19 @@
      {
       "name": "Earnings yield",
       "value": "4.4%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "4.4%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
       "value": "5.3%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": true
      }
     ]
@@ -612,15 +612,15 @@
    },
    {
     "name": "P/B",
-    "value": "15.3"
+    "value": "15.4"
    }
   ],
-  "intrinsic_value_low": 50.57,
-  "intrinsic_value_high": 70.57,
-  "margin_of_safety_pct": -37.5,
-  "interesting_below": 42.4,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $1.8B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 1–7% for five years, fading to 3%; operating margin held at 4%; cost of capital 7.6%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 60.57,
+  "intrinsic_value_low": 49.14,
+  "intrinsic_value_high": 68.5,
+  "margin_of_safety_pct": -41.7,
+  "interesting_below": 41.18,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $1.8B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 1–7% for five years, fading to 3%; operating margin held at 4%; cost of capital 7.8%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 58.82,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -630,9 +630,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 54.79,
-    "high": 75.63,
-    "basis": "Sales grow 1–7% for five years, fading to 3%; operating margin held at 4%; cost of capital 7.6%. Cash added, debt subtracted."
+    "low": 51.94,
+    "high": 71.5,
+    "basis": "Sales grow 1–7% for five years, fading to 3%; operating margin held at 4%; cost of capital 7.8%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -645,17 +645,17 @@
    "roc": 17.1,
    "reinvestment": 23,
    "beta": 0.85,
-   "cost_of_equity": 8.7,
-   "cost_of_debt": 4.8,
+   "cost_of_equity": 8.9,
+   "cost_of_debt": 4.9,
    "debt_weight": 27,
-   "cost_of_capital": 7.6,
+   "cost_of_capital": 7.8,
    "terminal_growth": 3.0,
-   "terminal_roc": 9.6,
+   "terminal_roc": 9.8,
    "revenue_now": "$84.5B",
    "revenue_year10": "$121.6B",
-   "low": 54.79,
-   "high": 75.63,
-   "implied_growth": 8.9,
+   "low": 51.94,
+   "high": 71.5,
+   "implied_growth": 10.0,
    "implied_note": null
   }
  },
@@ -696,13 +696,13 @@
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 349; Graham number $21 vs price $83",
+     "value": "P/E × P/B = 350; Graham number $21 vs price $83",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 4.4% vs 10-year Treasury 4.85%",
+     "value": "Earnings yield 4.4% vs 10-year Treasury 5.08%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -720,7 +720,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $2.2B (net income + depreciation − capex) = 5.3% yield vs 10-year Treasury 4.85%",
+     "value": "Owner earnings $2.2B (net income + depreciation − capex) = 5.3% yield vs 10-year Treasury 5.08%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -895,13 +895,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +9% over 52 weeks",
+     "value": "Share price +14% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -38%",
+     "value": "Margin of safety -42%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -913,13 +913,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($71); 39% downside to the low case",
+     "value": "No upside even to the high-case value ($69); 41% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -15.3,
-   "downside_pct": 39.3
+   "upside_pct": -17.8,
+   "downside_pct": 41.1
   }
  },
  "rules_of_the_road": [

@@ -5,22 +5,22 @@
  "sector": "Financials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-27",
+ "price_date": "2026-12-04",
  "currency": "USD",
- "price": 666.96,
- "market_cap": "$581.0B",
+ "price": 668.06,
+ "market_cap": "$582.0B",
  "verdict": "WATCHLIST",
- "overall_score": 73,
- "one_liner": "A wide-moat business worth owning, but it trades at 1.7x fair value. Interesting below about $278.",
+ "overall_score": 71,
+ "one_liner": "A wide-moat business worth owning, but it trades at 1.7x fair value. Interesting below about $273.",
  "scores": {
   "meaning": 9,
   "moat": 10,
   "industry": 7,
   "management": 8,
   "financial_health": 8,
-  "valuation": 2
+  "valuation": 1
  },
- "treasury_10y": 4.85,
+ "treasury_10y": 5.08,
  "profile": {
   "what": "Mastercard runs the second-largest card-payment network in the world, with a growing business in data, fraud prevention and other value-added services.",
   "money": "Like Visa, it charges small fees on payment volume and transactions, with higher fees on cross-border payments, and lends no money. Value-added services such as cybersecurity, data analytics and loyalty programmes are growing faster than core payments.",
@@ -30,34 +30,34 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 34.9,
+    "value": 34.96,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 15.34,
+    "sector_median": 15.0,
     "sector_n": 24
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 29.99,
+    "value": 30.04,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 23.96,
+    "sector_median": 24.41,
     "sector_n": 10
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 36.13,
+    "value": 36.19,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 27.05,
+    "sector_median": 27.42,
     "sector_n": 10
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 25.82,
+    "value": 25.86,
     "unit": "x",
     "note": "Enterprise value includes debt",
     "sector_median": 20.04,
@@ -78,52 +78,52 @@
    {
     "ticker": "V",
     "company": "Visa",
-    "value": 35.15
-   },
-   {
-    "ticker": "MA",
-    "company": "Mastercard",
-    "value": 34.9
+    "value": 35.27
    },
    {
     "ticker": "MSCI",
     "company": "MSCI",
-    "value": 33.76
+    "value": 35.0
+   },
+   {
+    "ticker": "MA",
+    "company": "Mastercard",
+    "value": 34.96
    },
    {
     "ticker": "MCO",
     "company": "Moody's",
-    "value": 29.81
+    "value": 30.03
    },
    {
     "ticker": "SPGI",
     "company": "S&P Global",
-    "value": 27.44
-   },
-   {
-    "ticker": "BLK",
-    "company": "BlackRock",
-    "value": 26.53
+    "value": 27.91
    },
    {
     "ticker": "CME",
     "company": "CME Group",
-    "value": 25.68
+    "value": 26.2
+   },
+   {
+    "ticker": "BLK",
+    "company": "BlackRock",
+    "value": 26.03
    },
    {
     "ticker": "ICE",
     "company": "Intercontinental Exchange",
-    "value": 25.21
+    "value": 24.93
    },
    {
     "ticker": "AON",
     "company": "Aon",
-    "value": 19.2
+    "value": 18.37
    },
    {
     "ticker": "PYPL",
     "company": "PayPal",
-    "value": 11.24
+    "value": 10.93
    }
   ]
  },
@@ -134,11 +134,11 @@
   "as_of": "2026-11-06",
   "low52": 464.52,
   "high52": 681.99,
-  "range_pos": 93,
-  "below_high": 2.2,
-  "target_vs_price": 7.4,
-  "target_vs_fair": 80.2,
-  "above_low": 43.6
+  "range_pos": 94,
+  "below_high": 2.0,
+  "target_vs_price": 7.2,
+  "target_vs_fair": 83.7,
+  "above_low": 43.8
  },
  "summary": {
   "sentence": "The second global payment network, with faster-growing services on top.",
@@ -471,7 +471,7 @@
      {
       "name": "Dividend yield",
       "value": "0.5%",
-      "threshold": "For reference; 10-year Treasury 4.85%",
+      "threshold": "For reference; 10-year Treasury 5.08%",
       "pass": null
      },
      {
@@ -512,19 +512,19 @@
      {
       "name": "Earnings yield",
       "value": "2.9%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "2.7%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
       "value": "3.0%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      }
     ]
@@ -537,18 +537,18 @@
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 2,
+  "score": 1,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "34.9"
+   "value": "35.0"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "36.1"
+   "value": "36.2"
   },
   "three_numbers": {
-   "pe": "34.9",
+   "pe": "35.0",
    "forward_pe": "30.0",
    "peg": "1.80"
   },
@@ -559,7 +559,7 @@
    },
    {
     "name": "EV/EBITDA",
-    "value": "25.8"
+    "value": "25.9"
    },
    {
     "name": "EV/EBIT",
@@ -567,7 +567,7 @@
    },
    {
     "name": "P/E",
-    "value": "34.9"
+    "value": "35.0"
    },
    {
     "name": "EV/FCF",
@@ -575,19 +575,19 @@
    },
    {
     "name": "P/FCF",
-    "value": "36.1"
+    "value": "36.2"
    },
    {
     "name": "P/B",
-    "value": "86.2"
+    "value": "86.4"
    }
   ],
-  "intrinsic_value_low": 334.82,
-  "intrinsic_value_high": 460.26,
-  "margin_of_safety_pct": -67.8,
-  "interesting_below": 278.28,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $14.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 9–15% for five years, fading to 3%; operating margin held at 60%; cost of capital 9.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 397.54,
+  "intrinsic_value_low": 328.68,
+  "intrinsic_value_high": 451.49,
+  "margin_of_safety_pct": -71.3,
+  "interesting_below": 273.06,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $14.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 9–15% for five years, fading to 3%; operating margin held at 60%; cost of capital 9.4%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 390.08,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -597,9 +597,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 336.47,
-    "high": 451.6,
-    "basis": "Sales grow 9–15% for five years, fading to 3%; operating margin held at 60%; cost of capital 9.2%. Cash added, debt subtracted."
+    "low": 324.2,
+    "high": 434.05,
+    "basis": "Sales grow 9–15% for five years, fading to 3%; operating margin held at 60%; cost of capital 9.4%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -612,17 +612,17 @@
    "roc": 40.0,
    "reinvestment": 30,
    "beta": 1.0,
-   "cost_of_equity": 9.3,
-   "cost_of_debt": 4.8,
+   "cost_of_equity": 9.6,
+   "cost_of_debt": 4.9,
    "debt_weight": 4,
-   "cost_of_capital": 9.2,
+   "cost_of_capital": 9.4,
    "terminal_growth": 3.0,
-   "terminal_roc": 14.2,
+   "terminal_roc": 14.4,
    "revenue_now": "$36.3B",
    "revenue_year10": "$87.9B",
-   "low": 336.47,
-   "high": 451.6,
-   "implied_growth": 23.0,
+   "low": 324.2,
+   "high": 434.05,
+   "implied_growth": 24.0,
    "implied_note": null
   }
  },
@@ -657,19 +657,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "47.4x three-year average earnings ($14.08); 34.9x trailing",
+     "value": "47.4x three-year average earnings ($14.08); 35.0x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 3009; Graham number $58 vs price $667",
+     "value": "P/E × P/B = 3019; Graham number $58 vs price $668",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 2.9% vs 10-year Treasury 4.85%",
+     "value": "Earnings yield 2.9% vs 10-year Treasury 5.08%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -687,7 +687,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $17.5B (net income + depreciation − capex) = 3.0% yield vs 10-year Treasury 4.85%",
+     "value": "Owner earnings $17.5B (net income + depreciation − capex) = 3.0% yield vs 10-year Treasury 5.08%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -759,7 +759,7 @@
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(17% EPS growth + 0.5% yield) ÷ P/E 34.9 = 0.51",
+     "value": "(17% EPS growth + 0.5% yield) ÷ P/E 35.0 = 0.51",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -861,13 +861,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +21% over 52 weeks",
+     "value": "Share price +22% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -68%",
+     "value": "Margin of safety -71%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -879,13 +879,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($460); 50% downside to the low case",
+     "value": "No upside even to the high-case value ($451); 51% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -31.0,
-   "downside_pct": 49.8
+   "upside_pct": -32.4,
+   "downside_pct": 50.8
   }
  },
  "rules_of_the_road": [

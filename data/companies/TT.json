@@ -5,13 +5,13 @@
  "sector": "Industrials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-11-27",
+ "price_date": "2026-12-04",
  "currency": "USD",
- "price": 406.13,
- "market_cap": "$90.4B",
+ "price": 422.35,
+ "market_cap": "$94.0B",
  "verdict": "WATCHLIST",
  "overall_score": 72,
- "one_liner": "A wide-moat business worth owning, but it trades at 1.8x fair value. Interesting below about $154.",
+ "one_liner": "A wide-moat business worth owning, but it trades at 2.0x fair value. Interesting below about $151.",
  "scores": {
   "meaning": 9,
   "moat": 8,
@@ -20,7 +20,7 @@
   "financial_health": 10,
   "valuation": 1
  },
- "treasury_10y": 4.85,
+ "treasury_10y": 5.08,
  "profile": {
   "what": "Trane Technologies makes heating, ventilation and air-conditioning systems for commercial buildings and homes under the Trane and American Standard brands, and transport refrigeration under Thermo King.",
   "money": "It sells equipment and then earns recurring revenue from service, parts and building controls. Commercial systems in the Americas provide the largest share of profit.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 32.23,
+    "value": 33.52,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 28.97,
+    "sector_median": 29.74,
     "sector_n": 40
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 27.89,
+    "value": 29.01,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 24.17,
+    "sector_median": 24.77,
     "sector_n": 24
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 32.16,
+    "value": 33.45,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 26.96,
+    "sector_median": 27.26,
     "sector_n": 24
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 23.15,
+    "value": 24.04,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 17.55,
+    "sector_median": 18.17,
     "sector_n": 41
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 0.93,
+    "value": 0.89,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.39,
+    "sector_median": 1.35,
     "sector_n": 42
    }
   ],
@@ -78,117 +78,117 @@
    {
     "ticker": "PWR",
     "company": "Quanta Services",
-    "value": 66.43
-   },
-   {
-    "ticker": "CTAS",
-    "company": "Cintas",
-    "value": 45.08
+    "value": 74.93
    },
    {
     "ticker": "FAST",
     "company": "Fastenal",
-    "value": 43.42
+    "value": 44.17
+   },
+   {
+    "ticker": "CTAS",
+    "company": "Cintas",
+    "value": 43.86
    },
    {
     "ticker": "GWW",
     "company": "W.W. Grainger",
-    "value": 36.56
-   },
-   {
-    "ticker": "RSG",
-    "company": "Republic Services",
-    "value": 35.87
+    "value": 37.8
    },
    {
     "ticker": "TDG",
     "company": "TransDigm Group",
-    "value": 35.66
+    "value": 36.92
+   },
+   {
+    "ticker": "RSG",
+    "company": "Republic Services",
+    "value": 35.59
    },
    {
     "ticker": "AME",
     "company": "AMETEK",
-    "value": 33.68
+    "value": 35.31
    },
    {
     "ticker": "ETN",
     "company": "Eaton",
-    "value": 32.56
-   },
-   {
-    "ticker": "WM",
-    "company": "Waste Management",
-    "value": 32.35
+    "value": 34.24
    },
    {
     "ticker": "RTX",
     "company": "RTX",
-    "value": 32.27
+    "value": 33.54
    },
    {
     "ticker": "TT",
     "company": "Trane Technologies",
-    "value": 32.23
+    "value": 33.52
    },
    {
     "ticker": "PH",
     "company": "Parker-Hannifin",
-    "value": 31.34
+    "value": 32.67
    },
    {
-    "ticker": "VRSK",
-    "company": "Verisk Analytics",
-    "value": 30.92
+    "ticker": "WM",
+    "company": "Waste Management",
+    "value": 32.08
    },
    {
     "ticker": "JCI",
     "company": "Johnson Controls International",
-    "value": 29.31
+    "value": 30.83
+   },
+   {
+    "ticker": "VRSK",
+    "company": "Verisk Analytics",
+    "value": 30.73
    },
    {
     "ticker": "ADP",
     "company": "Automatic Data Processing",
-    "value": 28.32
+    "value": 28.37
    },
    {
     "ticker": "ITW",
     "company": "Illinois Tool Works",
-    "value": 25.74
+    "value": 26.11
    },
    {
     "ticker": "PAYX",
     "company": "Paychex",
-    "value": 23.44
+    "value": 23.07
    },
    {
     "ticker": "LMT",
     "company": "Lockheed Martin",
-    "value": 21.52
-   },
-   {
-    "ticker": "CPRT",
-    "company": "Copart",
-    "value": 21.42
+    "value": 22.27
    },
    {
     "ticker": "GD",
     "company": "General Dynamics",
-    "value": 21.39
+    "value": 22.2
    },
    {
     "ticker": "OTIS",
     "company": "Otis Worldwide",
-    "value": 20.44
+    "value": 20.37
    },
    {
     "ticker": "NOC",
     "company": "Northrop Grumman",
-    "value": 17.71
+    "value": 18.51
+   },
+   {
+    "ticker": "CPRT",
+    "company": "Copart",
+    "value": 18.31
    },
    {
     "ticker": "UBER",
     "company": "Uber Technologies",
-    "value": 14.55
+    "value": 14.1
    }
   ]
  },
@@ -199,11 +199,11 @@
   "as_of": "2026-10-26",
   "low52": 348.06,
   "high52": 505.87,
-  "range_pos": 37,
-  "below_high": 19.7,
-  "target_vs_price": 30.3,
-  "target_vs_fair": 140.0,
-  "above_low": 16.7
+  "range_pos": 47,
+  "below_high": 16.5,
+  "target_vs_price": 25.3,
+  "target_vs_fair": 144.6,
+  "above_low": 21.3
  },
  "summary": {
   "sentence": "A climate-control leader with rising margins and a data-centre tailwind, priced accordingly.",
@@ -537,7 +537,7 @@
      {
       "name": "Dividend yield",
       "value": "0.9%",
-      "threshold": "For reference; 10-year Treasury 4.85%",
+      "threshold": "For reference; 10-year Treasury 5.08%",
       "pass": null
      },
      {
@@ -554,7 +554,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "1.5%",
+      "value": "1.4%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -577,20 +577,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "3.1%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "value": "3.0%",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "3.0%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "value": "2.9%",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "3.1%",
-      "threshold": "≥ 10-year Treasury (4.85%)",
+      "value": "3.0%",
+      "threshold": "≥ 10-year Treasury (5.08%)",
       "pass": false
      }
     ]
@@ -607,53 +607,53 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "32.2"
+   "value": "33.5"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "32.2"
+   "value": "33.4"
   },
   "three_numbers": {
-   "pe": "32.2",
-   "forward_pe": "27.9",
-   "peg": "2.45"
+   "pe": "33.5",
+   "forward_pe": "29.0",
+   "peg": "2.55"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "4.5"
+    "value": "4.7"
    },
    {
     "name": "EV/EBITDA",
-    "value": "23.1"
+    "value": "24.0"
    },
    {
     "name": "EV/EBIT",
-    "value": "25.3"
+    "value": "26.3"
    },
    {
     "name": "P/E",
-    "value": "32.2"
-   },
-   {
-    "name": "EV/FCF",
     "value": "33.5"
    },
    {
+    "name": "EV/FCF",
+    "value": "34.8"
+   },
+   {
     "name": "P/FCF",
-    "value": "32.2"
+    "value": "33.4"
    },
    {
     "name": "P/B",
-    "value": "11.5"
+    "value": "12.0"
    }
   ],
-  "intrinsic_value_low": 188.0,
-  "intrinsic_value_high": 253.01,
-  "margin_of_safety_pct": -84.2,
-  "interesting_below": 154.36,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.7B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 6–12% for five years, fading to 3%; operating margin held at 18%; cost of capital 9.1%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 220.51,
+  "intrinsic_value_low": 184.52,
+  "intrinsic_value_high": 248.06,
+  "margin_of_safety_pct": -95.3,
+  "interesting_below": 151.4,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.7B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 6–12% for five years, fading to 3%; operating margin held at 18%; cost of capital 9.4%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 216.29,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -663,9 +663,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 172.86,
-    "high": 219.54,
-    "basis": "Sales grow 6–12% for five years, fading to 3%; operating margin held at 18%; cost of capital 9.1%. Cash added, debt subtracted."
+    "low": 165.9,
+    "high": 209.63,
+    "basis": "Sales grow 6–12% for five years, fading to 3%; operating margin held at 18%; cost of capital 9.4%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -678,17 +678,17 @@
    "roc": 18.8,
    "reinvestment": 48,
    "beta": 1.0,
-   "cost_of_equity": 9.3,
-   "cost_of_debt": 4.8,
+   "cost_of_equity": 9.6,
+   "cost_of_debt": 4.9,
    "debt_weight": 5,
-   "cost_of_capital": 9.1,
+   "cost_of_capital": 9.4,
    "terminal_growth": 3.0,
-   "terminal_roc": 14.1,
+   "terminal_roc": 14.4,
    "revenue_now": "$20.8B",
    "revenue_year10": "$41.5B",
-   "low": 172.86,
-   "high": 219.54,
-   "implied_growth": 24.5,
+   "low": 165.9,
+   "high": 209.63,
+   "implied_growth": 26.1,
    "implied_note": null
   }
  },
@@ -723,19 +723,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "36.9x three-year average earnings ($11.00); 32.2x trailing",
+     "value": "38.4x three-year average earnings ($11.00); 33.5x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 371; Graham number $100 vs price $406",
+     "value": "P/E × P/B = 401; Graham number $100 vs price $422",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 3.1% vs 10-year Treasury 4.85%",
+     "value": "Earnings yield 3.0% vs 10-year Treasury 5.08%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -753,7 +753,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $2.8B (net income + depreciation − capex) = 3.1% yield vs 10-year Treasury 4.85%",
+     "value": "Owner earnings $2.8B (net income + depreciation − capex) = 3.0% yield vs 10-year Treasury 5.08%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -819,13 +819,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 2.45",
+     "value": "PEG 2.55",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(22% EPS growth + 0.9% yield) ÷ P/E 32.2 = 0.71",
+     "value": "(22% EPS growth + 0.9% yield) ÷ P/E 33.5 = 0.68",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -927,13 +927,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -4% over 52 weeks",
+     "value": "Share price +5% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -84%",
+     "value": "Margin of safety -95%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -945,13 +945,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($253); 54% downside to the low case",
+     "value": "No upside even to the high-case value ($248); 56% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -37.7,
-   "downside_pct": 53.7
+   "upside_pct": -41.3,
+   "downside_pct": 56.3
   }
  },
  "rules_of_the_road": [
