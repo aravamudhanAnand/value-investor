@@ -280,18 +280,18 @@ N("VZ", "Verizon", "NYSE", C, 1, 4,
   ["Debt close to half of assets.", "No revenue growth."],
   ["A price war compresses margins.", "Debt becomes harder to refinance at higher rates."])
 
-N("DIS", "Walt Disney", "NYSE", C, 6, 4,
+N("DIS", "Walt Disney", "NYSE", C, 8, 4,
   ("Owns Disney, Pixar, Marvel, Star Wars and ESPN, plus theme parks, cruises and streaming.",
    "Park tickets and spending, streaming subscriptions, film and TV licensing, and advertising.",
-   "Characters and stories that each generation of children grows up with.",
-   "Traditional TV declines faster than streaming profits grow."),
-  9, ("Wide", ["Brand", "Intellectual property"], 8, "A library of characters that cannot be recreated, monetised through parks nobody else can build."),
-  ("Steady change", 6, "The shift from cable TV to streaming is still reshaping the media half of the business."),
-  (6, "Recovering after a period of weak capital allocation and succession turmoil."),
-  (False, "A global entertainment leader."), (True, "Earnings and cash flow are recovering."),
-  ["Parks and cruises have strong pricing power.", "Streaming has turned profitable."],
-  ["Returns on capital are below 10%.", "Cable TV is in structural decline."],
-  ["A run of weak films damages the franchises.", "Sports rights costs overwhelm ESPN."])
+   "Characters and stories that each generation of children grows up with, sold again through films, streaming, parks and merchandise.",
+   "Cable TV declines faster than streaming and parks profits grow, or sports rights costs outrun ESPN's revenue."),
+  9, ("Wide", ["Brand", "Intellectual property"], 7, "A library of characters that cannot be recreated, monetised through parks nobody else can build. The media half is less protected: ESPN pays ever-rising sports rights and has given the NFL a minority stake."),
+  ("Steady change", 6, "The shift from cable TV to streaming is still reshaping the media half of the business; parks and cruises change slowly."),
+  (6, "Josh D'Amaro, who ran the parks business, became chief executive in March 2026 and has set a multi-year cost-savings target. Buybacks and dividends now exceed free cash flow, with borrowing filling the gap."),
+  (False, "A global entertainment leader."), (True, "Streaming and parks profits are both growing."),
+  ["Parks and cruises have strong pricing power.", "Streaming is now consistently profitable.", "Cost savings and buybacks support per-share earnings growth."],
+  ["Returns on capital are below 10%.", "Cable TV is in structural decline.", "Buybacks and dividends exceed free cash flow, so debt is rising."],
+  ["A run of weak films damages the franchises.", "Sports rights costs overwhelm ESPN.", "A consumer downturn hits park attendance and spending."])
 
 N("T", "AT&T", "NYSE", C, 1, 4,
   ("A US wireless carrier and fibre broadband provider.",

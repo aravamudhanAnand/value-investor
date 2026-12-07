@@ -66,4 +66,5 @@ NOTES = {'AMGN': 'Trailing figures are from the latest full fiscal year; the sha
     "MCHP": "Fiscal 2025 and 2026 reflect a severe inventory correction among customers; the dividend was maintained although it exceeded free cash flow. The shares fell in early November 2026, so the analyst target shown may predate that fall.",
     "KR": "Fiscal 2026 earnings were reduced by one-off charges; cash flow held up better than reported profit.",
     "CAH": "Fiscal 2022 shows a loss because of write-downs in the medical-products business.",
+    "DIS": "Fiscal 2026 had 53 weeks instead of 52, which flatters its revenue, profit and cash flow against other years. Net income fell from fiscal 2025 even though pre-tax income rose, because fiscal 2025 carried an unusually low tax charge.",
 }

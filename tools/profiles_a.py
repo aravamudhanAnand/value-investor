@@ -112,7 +112,7 @@ P["VZ"] = (
     "Verizon is valued like a bond: on its dividend yield, free cash flow and EV/EBITDA. Investors focus on whether free cash flow covers the dividend and pays down debt, and the stock moves with interest rates.",
 )
 P["DIS"] = (
-    "Disney owns Disney, Pixar, Marvel, Star Wars and ESPN, the ABC network, Disney+ and Hulu, and theme parks and cruise ships around the world.",
+    "Disney owns Disney, Pixar, Marvel, Star Wars and ESPN, the ABC network, Disney+ and Hulu, and theme parks and cruise ships around the world. Josh D'Amaro, previously head of the parks business, succeeded Bob Iger as chief executive in March 2026; the NFL owns a minority stake in ESPN.",
     "Three segments. Experiences (parks, resorts, cruises, merchandise) earns most of the operating profit. Entertainment covers films, TV networks and streaming, with streaming now profitable. Sports is ESPN. The characters feed every segment: a hit film sells tickets, toys and park visits.",
     "Disney is valued on forward earnings and on a sum of the parts, with the parks valued separately. The multiple depends on streaming profits rising faster than traditional TV declines.",
 )
