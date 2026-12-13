@@ -5,10 +5,10 @@
  "sector": "Real estate",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 232.59,
- "market_cap": "$88.2B",
+ "price": 227.78,
+ "market_cap": "$86.4B",
  "verdict": "PASS",
  "overall_score": 52,
  "one_liner": "Fails the quality test (weak financial health), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 4,
   "valuation": 1
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "Simon Property Group is the largest US owner of shopping malls and premium outlet centres, with about 230 properties, and interests in retailers and international outlets.",
   "money": "Rent from retailers, mostly fixed base rent plus some rent tied to tenant sales. Top-tier malls have held occupancy above 95% even as weaker malls closed.",
@@ -30,7 +30,7 @@
    {
     "key": "pocf",
     "label": "Price / operating cash flow",
-    "value": 21.42,
+    "value": 20.98,
     "unit": "x",
     "note": "Stand-in for price / FFO",
     "sector_median": null,
@@ -39,7 +39,7 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 22.74,
+    "value": 22.39,
     "unit": "x",
     "note": "Enterprise value includes debt",
     "sector_median": null,
@@ -48,7 +48,7 @@
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 3.87,
+    "value": 3.95,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
     "sector_median": null,
@@ -57,7 +57,7 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 16.39,
+    "value": 16.05,
     "unit": "x",
     "note": "Trailing twelve months",
     "sector_median": null,
@@ -69,12 +69,12 @@
    {
     "ticker": "SPG",
     "company": "Simon Property Group",
-    "value": 21.42
+    "value": 20.98
    },
    {
     "ticker": "AMT",
     "company": "American Tower",
-    "value": 15.16
+    "value": 15.28
    }
   ]
  },
@@ -85,11 +85,11 @@
   "as_of": "2026-10-26",
   "low52": 177.88,
   "high52": 238.5,
-  "range_pos": 90,
-  "below_high": 2.5,
-  "target_vs_price": -1.6,
-  "target_vs_fair": 191.6,
-  "above_low": 30.8
+  "range_pos": 82,
+  "below_high": 4.5,
+  "target_vs_price": 0.5,
+  "target_vs_fair": 187.3,
+  "above_low": 28.1
  },
  "summary": {
   "sentence": "The owner of the best US malls, paying a high dividend in a structurally challenged sector.",
@@ -419,8 +419,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "3.9%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "value": "4.0%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -460,20 +460,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "6.1%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "6.2%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "3.6%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "3.7%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "6.3%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "6.4%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      }
     ]
@@ -490,53 +490,53 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "16.4"
+   "value": "16.1"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "27.4"
+   "value": "26.8"
   },
   "three_numbers": {
-   "pe": "16.4",
-   "forward_pe": "34.9",
+   "pe": "16.1",
+   "forward_pe": "34.2",
    "peg": null
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "16.8"
+    "value": "16.5"
    },
    {
     "name": "EV/EBITDA",
-    "value": "22.7"
+    "value": "22.4"
    },
    {
     "name": "EV/EBIT",
-    "value": "35.5"
+    "value": "34.9"
    },
    {
     "name": "P/E",
-    "value": "16.4"
+    "value": "16.1"
    },
    {
     "name": "EV/FCF",
-    "value": "36.2"
+    "value": "35.7"
    },
    {
     "name": "P/FCF",
-    "value": "27.4"
+    "value": "26.8"
    },
    {
     "name": "P/B",
-    "value": "15.1"
+    "value": "14.8"
    }
   ],
-  "intrinsic_value_low": 64.41,
-  "intrinsic_value_high": 92.59,
-  "margin_of_safety_pct": -196.3,
-  "interesting_below": 54.95,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $3.9B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–6% for five years, fading to 3%; operating margin held at 47%; cost of capital 8.4%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 78.5,
+  "intrinsic_value_low": 65.38,
+  "intrinsic_value_high": 93.95,
+  "margin_of_safety_pct": -185.9,
+  "interesting_below": 55.76,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $3.9B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–6% for five years, fading to 3%; operating margin held at 47%; cost of capital 8.3%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
+  "fair_value": 79.66,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -546,9 +546,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 8.18,
-    "high": 14.62,
-    "basis": "Sales grow 0–6% for five years, fading to 3%; operating margin held at 47%; cost of capital 8.4%. Cash added, debt subtracted."
+    "low": 10.12,
+    "high": 17.34,
+    "basis": "Sales grow 0–6% for five years, fading to 3%; operating margin held at 47%; cost of capital 8.3%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -561,17 +561,17 @@
    "roc": 9.3,
    "reinvestment": 32,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 9.4,
+   "cost_of_debt": 4.8,
    "debt_weight": 25,
-   "cost_of_capital": 8.4,
+   "cost_of_capital": 8.3,
    "terminal_growth": 3.0,
-   "terminal_roc": 10.4,
+   "terminal_roc": 10.3,
    "revenue_now": "$6.9B",
    "revenue_year10": "$9.3B",
-   "low": 8.18,
-   "high": 14.62,
-   "implied_growth": 30.3,
+   "low": 10.12,
+   "high": 17.34,
+   "implied_growth": 29.3,
    "implied_note": null
   }
  },
@@ -594,7 +594,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$9.00 a share (3.9% yield)",
+     "value": "$9.00 a share (4.0% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -606,19 +606,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "24.6x three-year average earnings ($9.47); 16.4x trailing",
+     "value": "24.1x three-year average earnings ($9.47); 16.1x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 247; Graham number $70 vs price $233",
+     "value": "P/E × P/B = 237; Graham number $70 vs price $228",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 6.1% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 6.2% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -636,7 +636,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $5.5B (net income + depreciation − capex) = 6.3% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings $5.5B (net income + depreciation − capex) = 6.4% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -708,7 +708,7 @@
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(20% EPS growth + 3.9% yield) ÷ P/E 16.4 = 1.45",
+     "value": "(20% EPS growth + 4.0% yield) ÷ P/E 16.1 = 1.49",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": null
     },
@@ -810,13 +810,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +27% over 52 weeks",
+     "value": "Share price +25% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -196%",
+     "value": "Margin of safety -186%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -828,13 +828,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($93); 72% downside to the low case",
+     "value": "No upside even to the high-case value ($94); 71% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -60.2,
-   "downside_pct": 72.3
+   "upside_pct": -58.8,
+   "downside_pct": 71.3
   }
  },
  "rules_of_the_road": [

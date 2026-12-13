@@ -5,10 +5,10 @@
  "sector": "Industrials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 232.74,
- "market_cap": "$73.9B",
+ "price": 227.76,
+ "market_cap": "$72.3B",
  "verdict": "TOO_HARD",
  "overall_score": 56,
  "one_liner": "Goes in the too-hard pile: its financials are in transition and the business is too complex or uncertain to forecast. No verdict on price.",
@@ -20,7 +20,7 @@
   "financial_health": 8,
   "valuation": 2
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "Honeywell is an industrial technology company splitting into three. It spun off Solstice Advanced Materials in 2025 and has announced the separation of Honeywell Aerospace, which leaves Honeywell Automation (building and industrial controls).",
   "money": "It sells aircraft systems and services, building controls, industrial automation and process software to aircraft makers, airlines, building owners and factories. The aerospace aftermarket and software are the highest-margin parts.",
@@ -30,10 +30,10 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 11.39,
+    "value": 11.21,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 18.17,
+    "sector_median": 17.74,
     "sector_n": 41
    },
    {
@@ -42,25 +42,25 @@
     "value": null,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 29.74,
+    "sector_median": 28.3,
     "sector_n": 40
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 7.34,
+    "value": 7.5,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 3.46,
+    "sector_median": 3.77,
     "sector_n": 18
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 2.05,
+    "value": 2.09,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.35,
+    "sector_median": 1.42,
     "sector_n": 42
    }
   ],
@@ -69,87 +69,87 @@
    {
     "ticker": "GEV",
     "company": "GE Vernova",
-    "value": 38.44
+    "value": 33.21
    },
    {
     "ticker": "GE",
     "company": "GE Aerospace",
-    "value": 30.78
+    "value": 31.61
    },
    {
     "ticker": "DE",
     "company": "Deere & Company",
-    "value": 27.71
+    "value": 26.43
    },
    {
     "ticker": "ROK",
     "company": "Rockwell Automation",
-    "value": 22.89
+    "value": 22.02
    },
    {
     "ticker": "ODFL",
     "company": "Old Dominion Freight Line",
-    "value": 20.93
+    "value": 19.45
    },
    {
     "ticker": "PCAR",
     "company": "PACCAR",
-    "value": 20.18
+    "value": 19.11
    },
    {
     "ticker": "CAT",
     "company": "Caterpillar",
-    "value": 17.85
+    "value": 16.34
    },
    {
     "ticker": "EMR",
     "company": "Emerson Electric",
-    "value": 17.29
+    "value": 16.13
    },
    {
     "ticker": "URI",
     "company": "United Rentals",
-    "value": 17.1
+    "value": 16.1
    },
    {
     "ticker": "MMM",
     "company": "3M",
-    "value": 16.53
-   },
-   {
-    "ticker": "CSX",
-    "company": "CSX",
-    "value": 15.99
+    "value": 16.09
    },
    {
     "ticker": "NSC",
     "company": "Norfolk Southern",
-    "value": 15.83
+    "value": 15.12
+   },
+   {
+    "ticker": "CSX",
+    "company": "CSX",
+    "value": 14.96
    },
    {
     "ticker": "UNP",
     "company": "Union Pacific",
-    "value": 15.63
+    "value": 14.93
    },
    {
     "ticker": "CMI",
     "company": "Cummins",
-    "value": 11.91
+    "value": 11.44
    },
    {
     "ticker": "HON",
     "company": "Honeywell",
-    "value": 11.39
+    "value": 11.21
    },
    {
     "ticker": "UPS",
     "company": "United Parcel Service",
-    "value": 10.38
+    "value": 9.71
    },
    {
     "ticker": "FDX",
     "company": "FedEx",
-    "value": 8.96
+    "value": 8.43
    }
   ]
  },
@@ -160,11 +160,11 @@
   "as_of": "2026-11-06",
   "low52": 196.98,
   "high52": 260.28,
-  "range_pos": 56,
-  "below_high": 10.6,
-  "target_vs_price": 9.1,
+  "range_pos": 49,
+  "below_high": 12.5,
+  "target_vs_price": 11.5,
   "target_vs_fair": null,
-  "above_low": 18.2
+  "above_low": 15.6
  },
  "summary": {
   "sentence": "An industrial group breaking itself into three focused companies.",

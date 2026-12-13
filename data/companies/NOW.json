@@ -5,13 +5,13 @@
  "sector": "Technology",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 84.46,
- "market_cap": "$87.8B",
+ "price": 75.55,
+ "market_cap": "$78.6B",
  "verdict": "WATCHLIST",
  "overall_score": 62,
- "one_liner": "A wide-moat business worth owning, but it trades at 2.1x fair value. Interesting below about $28.",
+ "one_liner": "A wide-moat business worth owning, but it trades at 1.9x fair value. Interesting below about $28.",
  "scores": {
   "meaning": 7,
   "moat": 7,
@@ -20,7 +20,7 @@
   "financial_health": 9,
   "valuation": 1
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "ServiceNow sells a cloud platform that automates internal company workflows: IT service management, HR, customer service and security operations. Most of the Fortune 500 use it.",
   "money": "Subscriptions are nearly all revenue, sold on multi-year contracts and priced by user and by module. Customers rarely leave (renewal rates near 98%) and expand by adding workflows and, now, AI agents.",
@@ -30,37 +30,37 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 60.76,
+    "value": 54.35,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 33.68,
+    "sector_median": 33.08,
     "sector_n": 40
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 18.6,
+    "value": 16.64,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 20.34,
+    "sector_median": 20.16,
     "sector_n": 29
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 18.49,
+    "value": 16.54,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 26.38,
+    "sector_median": 23.34,
     "sector_n": 26
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 28.29,
+    "value": 25.43,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 23.96,
+    "sector_median": 23.14,
     "sector_n": 41
    },
    {
@@ -69,7 +69,7 @@
     "value": 0.0,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 0.72,
+    "sector_median": 0.78,
     "sector_n": 39
    }
   ],
@@ -78,137 +78,137 @@
    {
     "ticker": "PANW",
     "company": "Palo Alto Networks",
-    "value": 1166.52
+    "value": 1099.55
    },
    {
     "ticker": "SNPS",
     "company": "Synopsys",
-    "value": 72.07
-   },
-   {
-    "ticker": "NOW",
-    "company": "ServiceNow",
-    "value": 60.76
-   },
-   {
-    "ticker": "FTNT",
-    "company": "Fortinet",
-    "value": 58.25
+    "value": 77.13
    },
    {
     "ticker": "CDNS",
     "company": "Cadence Design Systems",
-    "value": 58.17
+    "value": 59.7
+   },
+   {
+    "ticker": "FTNT",
+    "company": "Fortinet",
+    "value": 56.57
+   },
+   {
+    "ticker": "NOW",
+    "company": "ServiceNow",
+    "value": 54.35
    },
    {
     "ticker": "ANET",
     "company": "Arista Networks",
-    "value": 52.56
-   },
-   {
-    "ticker": "MSI",
-    "company": "Motorola Solutions",
-    "value": 44.64
+    "value": 50.82
    },
    {
     "ticker": "AVGO",
     "company": "Broadcom",
-    "value": 40.51
+    "value": 44.8
+   },
+   {
+    "ticker": "MSI",
+    "company": "Motorola Solutions",
+    "value": 43.23
    },
    {
     "ticker": "KEYS",
     "company": "Keysight Technologies",
-    "value": 40.07
+    "value": 40.64
    },
    {
     "ticker": "AAPL",
     "company": "Apple",
-    "value": 38.52
-   },
-   {
-    "ticker": "WDAY",
-    "company": "Workday",
-    "value": 35.7
-   },
-   {
-    "ticker": "APH",
-    "company": "Amphenol",
-    "value": 34.49
+    "value": 37.71
    },
    {
     "ticker": "CSCO",
     "company": "Cisco Systems",
-    "value": 32.87
+    "value": 35.31
+   },
+   {
+    "ticker": "WDAY",
+    "company": "Workday",
+    "value": 33.74
+   },
+   {
+    "ticker": "APH",
+    "company": "Amphenol",
+    "value": 32.41
    },
    {
     "ticker": "ADSK",
     "company": "Autodesk",
-    "value": 31.33
-   },
-   {
-    "ticker": "MSFT",
-    "company": "Microsoft",
-    "value": 23.5
+    "value": 29.72
    },
    {
     "ticker": "IBM",
     "company": "IBM",
-    "value": 23.09
+    "value": 23.49
    },
    {
-    "ticker": "CDW",
-    "company": "CDW",
-    "value": 21.47
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "value": 22.97
    },
    {
     "ticker": "TEL",
     "company": "TE Connectivity",
-    "value": 21.22
+    "value": 20.2
    },
    {
-    "ticker": "DELL",
-    "company": "Dell Technologies",
-    "value": 20.72
+    "ticker": "CDW",
+    "company": "CDW",
+    "value": 19.58
    },
    {
     "ticker": "ROP",
     "company": "Roper Technologies",
-    "value": 19.6
+    "value": 18.6
    },
    {
     "ticker": "FICO",
     "company": "Fair Isaac",
-    "value": 18.96
+    "value": 17.74
    },
    {
     "ticker": "ACN",
     "company": "Accenture",
-    "value": 18.93
+    "value": 17.62
    },
    {
-    "ticker": "NVDA",
-    "company": "NVIDIA",
+    "ticker": "DELL",
+    "company": "Dell Technologies",
     "value": 17.55
    },
    {
     "ticker": "INTU",
     "company": "Intuit",
-    "value": 16.81
+    "value": 16.86
+   },
+   {
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "value": 16.12
    },
    {
     "ticker": "CRM",
     "company": "Salesforce",
-    "value": 16.7
+    "value": 15.25
    },
    {
     "ticker": "ORCL",
     "company": "Oracle",
-    "value": 15.29
+    "value": 15.23
    },
    {
     "ticker": "ADBE",
     "company": "Adobe",
-    "value": 12.2
+    "value": 11.6
    }
   ]
  },
@@ -217,13 +217,13 @@
   "target": 155.82,
   "beta": 0.98,
   "as_of": "2026-11-06",
-  "low52": 81.24,
-  "high52": 175.0,
-  "range_pos": 3,
-  "below_high": 51.7,
-  "target_vs_price": 84.5,
-  "target_vs_fair": 288.1,
-  "above_low": 4.0
+  "low52": 75.48,
+  "high52": 174.93,
+  "range_pos": 0,
+  "below_high": 56.8,
+  "target_vs_price": 106.2,
+  "target_vs_fair": 282.8,
+  "above_low": 0.1
  },
  "summary": {
   "sentence": "A workflow-software leader with durable growth and a valuation that needs it to continue.",
@@ -553,7 +553,7 @@
      {
       "name": "Dividend yield",
       "value": "0.0%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -570,7 +570,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "4.6%",
+      "value": "5.1%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -593,20 +593,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "1.6%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "1.8%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "2.9%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "3.3%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "2.2%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "2.5%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      }
     ]
@@ -623,53 +623,53 @@
   "lifecycle_stage": "3 · Operating leverage",
   "primary_metric": {
    "name": "Forward P/E",
-   "value": "18.6"
+   "value": "16.6"
   },
   "secondary_metric": {
    "name": "P/FCF",
-   "value": "18.5"
+   "value": "16.5"
   },
   "three_numbers": {
-   "pe": "60.8",
-   "forward_pe": "18.6",
-   "peg": "0.76"
+   "pe": "54.4",
+   "forward_pe": "16.6",
+   "peg": "0.68"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "5.9"
+    "value": "5.3"
    },
    {
     "name": "EV/EBITDA",
-    "value": "28.3"
+    "value": "25.4"
    },
    {
     "name": "EV/EBIT",
-    "value": "46.5"
+    "value": "41.8"
    },
    {
     "name": "P/E",
-    "value": "60.8"
+    "value": "54.4"
    },
    {
     "name": "EV/FCF",
-    "value": "19.3"
+    "value": "17.3"
    },
    {
     "name": "P/FCF",
-    "value": "18.5"
+    "value": "16.5"
    },
    {
     "name": "P/B",
-    "value": "6.7"
+    "value": "6.0"
    }
   ],
-  "intrinsic_value_low": 33.07,
-  "intrinsic_value_high": 47.23,
-  "margin_of_safety_pct": -110.3,
-  "interesting_below": 28.11,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 12–18% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 40.15,
+  "intrinsic_value_low": 33.52,
+  "intrinsic_value_high": 47.89,
+  "margin_of_safety_pct": -85.6,
+  "interesting_below": 28.49,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $2.1B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 12–18% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.0%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 40.7,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -679,9 +679,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 18.18,
-    "high": 27.13,
-    "basis": "Sales grow 12–18% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.2%. Cash added, debt subtracted."
+    "low": 19.08,
+    "high": 28.43,
+    "basis": "Sales grow 12–18% for five years, fading to 3%; operating margin held at 13%; cost of capital 9.0%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -694,17 +694,17 @@
    "roc": 8.5,
    "reinvestment": 90,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
-   "cost_of_debt": 4.9,
-   "debt_weight": 9,
-   "cost_of_capital": 9.2,
+   "cost_of_equity": 9.4,
+   "cost_of_debt": 4.8,
+   "debt_weight": 10,
+   "cost_of_capital": 9.0,
    "terminal_growth": 3.0,
-   "terminal_roc": 14.2,
+   "terminal_roc": 14.0,
    "revenue_now": "$15.4B",
    "revenue_year10": "$45.1B",
-   "low": 18.18,
-   "high": 27.13,
-   "implied_growth": 37.2,
+   "low": 19.08,
+   "high": 28.43,
+   "implied_growth": 34.4,
    "implied_note": null
   }
  },
@@ -739,19 +739,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "53.7x three-year average earnings ($1.57); 60.8x trailing",
+     "value": "48.0x three-year average earnings ($1.57); 54.4x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 407; Graham number $20 vs price $84",
+     "value": "P/E × P/B = 326; Graham number $20 vs price $76",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 1.6% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 1.8% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -769,7 +769,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $1.9B (net income + depreciation − capex) = 2.2% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings $1.9B (net income + depreciation − capex) = 2.5% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -835,13 +835,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 0.76",
+     "value": "PEG 0.68",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": true
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(30% EPS growth (capped) + 0.0% yield) ÷ P/E 60.8 = 0.49",
+     "value": "(30% EPS growth (capped) + 0.0% yield) ÷ P/E 54.4 = 0.55",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -943,13 +943,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price -51% over 52 weeks",
+     "value": "Share price -56% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": true
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -110%",
+     "value": "Margin of safety -86%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -961,13 +961,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($47); 61% downside to the low case",
+     "value": "No upside even to the high-case value ($48); 56% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -44.1,
-   "downside_pct": 60.8
+   "upside_pct": -36.6,
+   "downside_pct": 55.6
   }
  },
  "rules_of_the_road": [

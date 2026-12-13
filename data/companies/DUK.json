@@ -5,10 +5,10 @@
  "sector": "Utilities",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 132.17,
- "market_cap": "$103.1B",
+ "price": 126.85,
+ "market_cap": "$98.9B",
  "verdict": "PASS",
  "overall_score": 64,
  "one_liner": "Fails the quality test (no free cash flow), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 6,
   "valuation": 2
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "Duke Energy is one of the largest US regulated utilities, supplying electricity to about 8 million customers in the Carolinas, Florida and the Midwest, and natural gas to about 1.7 million.",
   "money": "It earns a regulated return on its power plants and grid. Earnings grow by investing in new generation, grid upgrades and capacity for data centres, with rates approved by state regulators.",
@@ -30,19 +30,19 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 19.32,
+    "value": 18.55,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 19.32,
+    "sector_median": 18.55,
     "sector_n": 3
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 18.88,
+    "value": 18.12,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 20.73,
+    "sector_median": 19.38,
     "sector_n": 3
    },
    {
@@ -57,19 +57,19 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 11.32,
+    "value": 11.08,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 12.92,
+    "sector_median": 12.65,
     "sector_n": 3
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 3.28,
+    "value": 3.42,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 3.17,
+    "sector_median": 3.29,
     "sector_n": 3
    }
   ],
@@ -78,17 +78,17 @@
    {
     "ticker": "SO",
     "company": "Southern Company",
-    "value": 23.09
+    "value": 22.28
    },
    {
     "ticker": "DUK",
     "company": "Duke Energy",
-    "value": 19.32
+    "value": 18.55
    },
    {
     "ticker": "NEE",
     "company": "NextEra Energy",
-    "value": 15.75
+    "value": 14.42
    }
   ]
  },
@@ -99,11 +99,11 @@
   "as_of": "2026-10-30",
   "low52": 112.4,
   "high52": 134.49,
-  "range_pos": 89,
-  "below_high": 1.7,
-  "target_vs_price": -0.3,
+  "range_pos": 65,
+  "below_high": 5.7,
+  "target_vs_price": 3.9,
   "target_vs_fair": null,
-  "above_low": 17.6
+  "above_low": 12.9
  },
  "summary": {
   "sentence": "A large regulated utility investing heavily to meet rising power demand.",
@@ -435,8 +435,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "3.3%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "value": "3.4%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -476,20 +476,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "5.2%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "5.4%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "-2.4%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "-2.5%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "-0.9%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "-1.0%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      }
     ]
@@ -506,33 +506,33 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "19.3"
+   "value": "18.5"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
    "value": "n/a"
   },
   "three_numbers": {
-   "pe": "19.3",
-   "forward_pe": "18.9",
-   "peg": "2.99"
+   "pe": "18.5",
+   "forward_pe": "18.1",
+   "peg": "2.87"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "5.9"
+    "value": "5.8"
    },
    {
     "name": "EV/EBITDA",
-    "value": "11.3"
+    "value": "11.1"
    },
    {
     "name": "EV/EBIT",
-    "value": "21.2"
+    "value": "20.7"
    },
    {
     "name": "P/E",
-    "value": "19.3"
+    "value": "18.5"
    },
    {
     "name": "EV/FCF",
@@ -544,7 +544,7 @@
    },
    {
     "name": "P/B",
-    "value": "1.8"
+    "value": "1.7"
    }
   ],
   "intrinsic_value_low": null,
@@ -576,7 +576,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$4.34 a share (3.3% yield)",
+     "value": "$4.34 a share (3.4% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -588,19 +588,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "25.5x three-year average earnings ($5.19); 19.3x trailing",
+     "value": "24.5x three-year average earnings ($5.19); 18.5x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 35; Graham number $107 vs price $132",
+     "value": "P/E × P/B = 32; Graham number $107 vs price $127",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 5.2% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 5.4% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -618,7 +618,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings -$943M (net income + depreciation − capex) = -0.9% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings -$943M (net income + depreciation − capex) = -1.0% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -684,13 +684,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 2.99",
+     "value": "PEG 2.87",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(6% EPS growth + 3.3% yield) ÷ P/E 19.3 = 0.50",
+     "value": "(6% EPS growth + 3.4% yield) ÷ P/E 18.5 = 0.52",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -793,7 +793,7 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +13% over 52 weeks",
+     "value": "Share price +10% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },

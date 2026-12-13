@@ -5,12 +5,12 @@
  "sector": "Energy",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 137.33,
- "market_cap": "$164.8B",
+ "price": 128.37,
+ "market_cap": "$154.0B",
  "verdict": "PASS",
- "overall_score": 57,
+ "overall_score": 59,
  "one_liner": "Fails the quality test (commodity-driven cash flows), so price does not matter.",
  "scores": {
   "meaning": 8,
@@ -18,9 +18,9 @@
   "industry": 6,
   "management": 7,
   "financial_health": 7,
-  "valuation": 3
+  "valuation": 4
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "ConocoPhillips is the largest US independent oil and gas producer, with operations in the Permian Basin, Alaska, Norway and LNG projects. It acquired Marathon Oil in 2024.",
   "money": "It produces and sells oil and gas, so earnings move almost directly with energy prices. It has no refining business.",
@@ -30,56 +30,56 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 6.74,
+    "value": 6.33,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 8.78,
+    "sector_median": 8.24,
     "sector_n": 3
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 18.24,
+    "value": 17.05,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 18.24,
+    "sector_median": 17.05,
     "sector_n": 3
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 6.1,
+    "value": 6.53,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 6.49,
+    "sector_median": 6.9,
     "sector_n": 3
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 2.45,
+    "value": 2.62,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.64,
+    "sector_median": 2.81,
     "sector_n": 3
    }
   ],
   "peer_group": "Energy",
   "peers": [
    {
-    "ticker": "CVX",
-    "company": "Chevron",
-    "value": 8.78
-   },
-   {
     "ticker": "XOM",
     "company": "Exxon Mobil",
-    "value": 8.78
+    "value": 8.27
+   },
+   {
+    "ticker": "CVX",
+    "company": "Chevron",
+    "value": 8.24
    },
    {
     "ticker": "COP",
     "company": "ConocoPhillips",
-    "value": 6.74
+    "value": 6.33
    }
   ]
  },
@@ -90,11 +90,11 @@
   "as_of": "2026-10-27",
   "low52": 90.75,
   "high52": 154.28,
-  "range_pos": 73,
-  "below_high": 11.0,
-  "target_vs_price": 10.3,
-  "target_vs_fair": 52.1,
-  "above_low": 51.3
+  "range_pos": 59,
+  "below_high": 16.8,
+  "target_vs_price": 18.0,
+  "target_vs_fair": 49.8,
+  "above_low": 41.5
  },
  "summary": {
   "sentence": "A pure oil and gas producer whose results follow commodity prices most directly.",
@@ -426,8 +426,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "2.4%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "value": "2.6%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -444,7 +444,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "3.2%",
+      "value": "3.4%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -467,20 +467,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "5.5%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "5.9%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "6.1%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "6.5%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "5.6%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "6.0%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      }
     ]
@@ -493,57 +493,57 @@
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 3,
+  "score": 4,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "18.2"
+   "value": "17.0"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "16.4"
+   "value": "15.3"
   },
   "three_numbers": {
-   "pe": "18.2",
-   "forward_pe": "11.4",
-   "peg": "0.72"
+   "pe": "17.0",
+   "forward_pe": "10.7",
+   "peg": "0.67"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "2.8"
+    "value": "2.6"
    },
    {
     "name": "EV/EBITDA",
-    "value": "6.7"
+    "value": "6.3"
    },
    {
     "name": "EV/EBIT",
-    "value": "12.1"
+    "value": "11.4"
    },
    {
     "name": "P/E",
-    "value": "18.2"
+    "value": "17.0"
    },
    {
     "name": "EV/FCF",
-    "value": "17.9"
+    "value": "16.9"
    },
    {
     "name": "P/FCF",
-    "value": "16.4"
+    "value": "15.3"
    },
    {
     "name": "P/B",
-    "value": "2.5"
+    "value": "2.4"
    }
   ],
-  "intrinsic_value_low": 89.94,
-  "intrinsic_value_high": 109.25,
-  "margin_of_safety_pct": -37.9,
-  "interesting_below": 69.71,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $8.4B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–5% for five years, fading to 3%; operating margin held at 23%; cost of capital 9.0%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 99.59,
+  "intrinsic_value_low": 91.27,
+  "intrinsic_value_high": 111.02,
+  "margin_of_safety_pct": -26.9,
+  "interesting_below": 70.8,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $8.4B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–5% for five years, fading to 3%; operating margin held at 23%; cost of capital 8.8%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
+  "fair_value": 101.15,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -553,9 +553,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 97.53,
-    "high": 108.6,
-    "basis": "Sales grow 0–5% for five years, fading to 3%; operating margin held at 23%; cost of capital 9.0%. Cash added, debt subtracted."
+    "low": 100.2,
+    "high": 112.14,
+    "basis": "Sales grow 0–5% for five years, fading to 3%; operating margin held at 23%; cost of capital 8.8%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -568,17 +568,17 @@
    "roc": 11.6,
    "reinvestment": 17,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
-   "cost_of_debt": 4.9,
-   "debt_weight": 12,
-   "cost_of_capital": 9.0,
+   "cost_of_equity": 9.4,
+   "cost_of_debt": 4.8,
+   "debt_weight": 13,
+   "cost_of_capital": 8.8,
    "terminal_growth": 3.0,
-   "terminal_roc": 11.0,
+   "terminal_roc": 10.8,
    "revenue_now": "$64.5B",
    "revenue_year10": "$80.9B",
-   "low": 97.53,
-   "high": 108.6,
-   "implied_growth": 12.6,
+   "low": 100.2,
+   "high": 112.14,
+   "implied_growth": 10.7,
    "implied_note": null
   }
  },
@@ -601,7 +601,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$3.36 a share (2.4% yield)",
+     "value": "$3.36 a share (2.6% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -613,19 +613,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "17.7x three-year average earnings ($7.74); 18.2x trailing",
+     "value": "16.6x three-year average earnings ($7.74); 17.0x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 46; Graham number $96 vs price $137",
+     "value": "P/E × P/B = 40; Graham number $96 vs price $128",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 5.5% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 5.9% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": true
     },
@@ -643,7 +643,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $9.3B (net income + depreciation − capex) = 5.6% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings $9.3B (net income + depreciation − capex) = 6.0% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": true
     },
@@ -709,13 +709,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 0.72",
+     "value": "PEG 0.67",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": true
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(1% EPS growth + 2.4% yield) ÷ P/E 18.2 = 0.20",
+     "value": "(1% EPS growth + 2.6% yield) ÷ P/E 17.0 = 0.22",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -817,13 +817,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +47% over 52 weeks",
+     "value": "Share price +34% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -38%",
+     "value": "Margin of safety -27%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -835,13 +835,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($109); 35% downside to the low case",
+     "value": "No upside even to the high-case value ($111); 29% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -20.4,
-   "downside_pct": 34.5
+   "upside_pct": -13.5,
+   "downside_pct": 28.9
   }
  },
  "rules_of_the_road": [

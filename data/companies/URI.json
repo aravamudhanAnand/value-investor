@@ -5,22 +5,22 @@
  "sector": "Industrials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 1137.73,
- "market_cap": "$70.4B",
+ "price": 1056.86,
+ "market_cap": "$65.4B",
  "verdict": "WATCHLIST",
- "overall_score": 70,
- "one_liner": "A narrow-moat business worth owning, but it trades at 1.2x fair value. Interesting below about $685.",
+ "overall_score": 72,
+ "one_liner": "A narrow-moat business worth owning, but it trades at 1.1x fair value. Interesting below about $695.",
  "scores": {
   "meaning": 8,
   "moat": 7,
   "industry": 7,
   "management": 8,
   "financial_health": 9,
-  "valuation": 4
+  "valuation": 5
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "United Rentals rents construction and industrial equipment from branches across North America, including general machinery and speciality lines such as power, trench safety and fluid solutions.",
   "money": "It buys equipment, rents it many times over and sells it used. Profit depends on how much of the fleet is on rent and at what rate.",
@@ -30,37 +30,37 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 17.1,
+    "value": 16.1,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 18.17,
+    "sector_median": 17.74,
     "sector_n": 41
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 25.05,
+    "value": 23.27,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 29.74,
+    "sector_median": 28.3,
     "sector_n": 40
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 3.28,
+    "value": 3.53,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
-    "sector_median": 3.46,
+    "sector_median": 3.77,
     "sector_n": 18
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 0.69,
+    "value": 0.75,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.35,
+    "sector_median": 1.42,
     "sector_n": 42
    }
   ],
@@ -69,87 +69,87 @@
    {
     "ticker": "GEV",
     "company": "GE Vernova",
-    "value": 38.44
+    "value": 33.21
    },
    {
     "ticker": "GE",
     "company": "GE Aerospace",
-    "value": 30.78
+    "value": 31.61
    },
    {
     "ticker": "DE",
     "company": "Deere & Company",
-    "value": 27.71
+    "value": 26.43
    },
    {
     "ticker": "ROK",
     "company": "Rockwell Automation",
-    "value": 22.89
+    "value": 22.02
    },
    {
     "ticker": "ODFL",
     "company": "Old Dominion Freight Line",
-    "value": 20.93
+    "value": 19.45
    },
    {
     "ticker": "PCAR",
     "company": "PACCAR",
-    "value": 20.18
+    "value": 19.11
    },
    {
     "ticker": "CAT",
     "company": "Caterpillar",
-    "value": 17.85
+    "value": 16.34
    },
    {
     "ticker": "EMR",
     "company": "Emerson Electric",
-    "value": 17.29
+    "value": 16.13
    },
    {
     "ticker": "URI",
     "company": "United Rentals",
-    "value": 17.1
+    "value": 16.1
    },
    {
     "ticker": "MMM",
     "company": "3M",
-    "value": 16.53
-   },
-   {
-    "ticker": "CSX",
-    "company": "CSX",
-    "value": 15.99
+    "value": 16.09
    },
    {
     "ticker": "NSC",
     "company": "Norfolk Southern",
-    "value": 15.83
+    "value": 15.12
+   },
+   {
+    "ticker": "CSX",
+    "company": "CSX",
+    "value": 14.96
    },
    {
     "ticker": "UNP",
     "company": "Union Pacific",
-    "value": 15.63
+    "value": 14.93
    },
    {
     "ticker": "CMI",
     "company": "Cummins",
-    "value": 11.91
+    "value": 11.44
    },
    {
     "ticker": "HON",
     "company": "Honeywell",
-    "value": 11.39
+    "value": 11.21
    },
    {
     "ticker": "UPS",
     "company": "United Parcel Service",
-    "value": 10.38
+    "value": 9.71
    },
    {
     "ticker": "FDX",
     "company": "FedEx",
-    "value": 8.96
+    "value": 8.43
    }
   ]
  },
@@ -160,11 +160,11 @@
   "as_of": "2026-10-27",
   "low52": 701.59,
   "high52": 1202.12,
-  "range_pos": 87,
-  "below_high": 5.4,
-  "target_vs_price": 13.6,
-  "target_vs_fair": 32.1,
-  "above_low": 62.2
+  "range_pos": 71,
+  "below_high": 12.1,
+  "target_vs_price": 22.3,
+  "target_vs_fair": 30.1,
+  "above_low": 50.6
  },
  "summary": {
   "sentence": "The largest equipment renter: scale advantages on a debt-financed fleet.",
@@ -496,7 +496,7 @@
      {
       "name": "Dividend yield",
       "value": "0.7%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -513,7 +513,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "2.6%",
+      "value": "2.8%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -536,20 +536,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "4.0%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "4.3%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "3.1%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "3.3%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "-0.8%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "-0.9%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      }
     ]
@@ -562,57 +562,57 @@
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 4,
+  "score": 5,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "25.0"
+   "value": "23.3"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "30.5"
+   "value": "28.3"
   },
   "three_numbers": {
-   "pe": "25.0",
-   "forward_pe": "19.2",
-   "peg": "1.26"
+   "pe": "23.3",
+   "forward_pe": "17.8",
+   "peg": "1.17"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "4.9"
+    "value": "4.6"
    },
    {
     "name": "EV/EBITDA",
-    "value": "17.1"
+    "value": "16.1"
    },
    {
     "name": "EV/EBIT",
-    "value": "18.8"
+    "value": "17.7"
    },
    {
     "name": "P/E",
-    "value": "25.0"
+    "value": "23.3"
    },
    {
     "name": "EV/FCF",
-    "value": "37.3"
+    "value": "35.1"
    },
    {
     "name": "P/FCF",
-    "value": "30.5"
+    "value": "28.3"
    },
    {
     "name": "P/B",
-    "value": "7.3"
+    "value": "6.7"
    }
   ],
-  "intrinsic_value_low": 827.13,
-  "intrinsic_value_high": 1128.68,
-  "margin_of_safety_pct": -16.3,
-  "interesting_below": 684.53,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow, capex held at depreciation: $4.4B a year: operating cash flow less depreciation and stock-based pay (median of the last three fiscal years and TTM). Capex is running at 8.7x depreciation, so most of it is expansion, not upkeep. (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 26%; cost of capital 8.7%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 977.9,
+  "intrinsic_value_low": 839.78,
+  "intrinsic_value_high": 1146.55,
+  "margin_of_safety_pct": -6.4,
+  "interesting_below": 695.22,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow, capex held at depreciation: $4.4B a year: operating cash flow less depreciation and stock-based pay (median of the last three fiscal years and TTM). Capex is running at 8.7x depreciation, so most of it is expansion, not upkeep. (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 26%; cost of capital 8.5%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 993.17,
   "methods": [
    {
     "name": "Owner cash flow, capex held at depreciation",
@@ -622,9 +622,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 533.91,
-    "high": 676.46,
-    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 26%; cost of capital 8.7%. Cash added, debt subtracted."
+    "low": 559.21,
+    "high": 712.21,
+    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 26%; cost of capital 8.5%. Cash added, debt subtracted."
    }
   ],
   "stress_case": {
@@ -641,17 +641,17 @@
    "roc": 13.8,
    "reinvestment": 58,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
-   "cost_of_debt": 4.9,
-   "debt_weight": 18,
-   "cost_of_capital": 8.7,
+   "cost_of_equity": 9.4,
+   "cost_of_debt": 4.8,
+   "debt_weight": 20,
+   "cost_of_capital": 8.5,
    "terminal_growth": 3.0,
-   "terminal_roc": 10.7,
+   "terminal_roc": 10.5,
    "revenue_now": "$17.5B",
    "revenue_year10": "$32.8B",
-   "low": 533.91,
-   "high": 676.46,
-   "implied_growth": 19.3,
+   "low": 559.21,
+   "high": 712.21,
+   "implied_growth": 17.4,
    "implied_note": null
   }
  },
@@ -686,19 +686,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "30.3x three-year average earnings ($37.53); 25.0x trailing",
+     "value": "28.2x three-year average earnings ($37.53); 23.3x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 182; Graham number $400 vs price $1,138",
+     "value": "P/E × P/B = 157; Graham number $400 vs price $1,057",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 4.0% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 4.3% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -716,7 +716,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings -$572M (net income + depreciation − capex) = -0.8% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings -$572M (net income + depreciation − capex) = -0.9% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -782,13 +782,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 1.26",
+     "value": "PEG 1.17",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": null
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(19% EPS growth + 0.7% yield) ÷ P/E 25.0 = 0.80",
+     "value": "(19% EPS growth + 0.7% yield) ÷ P/E 23.3 = 0.86",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -890,13 +890,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +43% over 52 weeks",
+     "value": "Share price +29% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -16%",
+     "value": "Margin of safety -6%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -908,13 +908,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($1,129); 27% downside to the low case",
+     "value": "8% upside to the high case vs 21% downside to the low case (0.4 to 1)",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -0.8,
-   "downside_pct": 27.3
+   "upside_pct": 8.5,
+   "downside_pct": 20.5
   }
  },
  "rules_of_the_road": [

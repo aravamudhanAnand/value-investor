@@ -5,13 +5,13 @@
  "sector": "Communication services",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 130.03,
- "market_cap": "$222.4B",
+ "price": 131.7,
+ "market_cap": "$225.2B",
  "verdict": "WATCHLIST",
  "overall_score": 64,
- "one_liner": "A wide-moat business worth owning, but it trades at 1.4x fair value. Interesting below about $63.",
+ "one_liner": "A wide-moat business worth owning, but it trades at 1.4x fair value. Interesting below about $64.",
  "scores": {
   "meaning": 9,
   "moat": 7,
@@ -20,7 +20,7 @@
   "financial_health": 8,
   "valuation": 3
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "Disney owns Disney, Pixar, Marvel, Star Wars and ESPN, the ABC network, Disney+ and Hulu, and theme parks and cruise ships around the world. Josh D'Amaro, previously head of the parks business, succeeded Bob Iger as chief executive in March 2026; the NFL owns a minority stake in ESPN.",
   "money": "Three segments. Experiences (parks, resorts, cruises, merchandise) earns most of the operating profit. Entertainment covers films, TV networks and streaming, with streaming now profitable. Sports is ESPN. The characters feed every segment: a hit film sells tickets, toys and park visits.",
@@ -30,90 +30,90 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 23.1,
+    "value": 23.39,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 15.86,
+    "sector_median": 15.31,
     "sector_n": 8
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 17.17,
+    "value": 17.39,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 14.79,
+    "sector_median": 14.93,
     "sector_n": 8
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 21.04,
+    "value": 21.31,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 15.36,
+    "sector_median": 15.25,
     "sector_n": 8
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 11.68,
+    "value": 11.81,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 10.17,
+    "sector_median": 10.08,
     "sector_n": 8
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 1.54,
+    "value": 1.52,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 2.16,
+    "sector_median": 2.24,
     "sector_n": 8
    }
   ],
   "peer_group": "Communication services",
   "peers": [
    {
-    "ticker": "DIS",
-    "company": "Walt Disney",
-    "value": 23.1
-   },
-   {
     "ticker": "META",
     "company": "Meta Platforms",
-    "value": 21.33
+    "value": 23.43
    },
    {
-    "ticker": "TMUS",
-    "company": "T-Mobile US",
-    "value": 17.63
+    "ticker": "DIS",
+    "company": "Walt Disney",
+    "value": 23.39
    },
    {
     "ticker": "NFLX",
     "company": "Netflix",
-    "value": 16.81
+    "value": 17.94
+   },
+   {
+    "ticker": "TMUS",
+    "company": "T-Mobile US",
+    "value": 16.59
    },
    {
     "ticker": "GOOGL",
     "company": "Alphabet",
-    "value": 14.9
+    "value": 14.04
    },
    {
     "ticker": "VZ",
     "company": "Verizon",
-    "value": 12.36
+    "value": 12.23
    },
    {
     "ticker": "T",
     "company": "AT&T",
-    "value": 12.31
+    "value": 12.11
    },
    {
     "ticker": "CMCSA",
     "company": "Comcast",
-    "value": 7.79
+    "value": 8.4
    }
   ]
  },
@@ -123,12 +123,12 @@
   "beta": 1.35,
   "as_of": "2026-12-04",
   "low52": 92.19,
-  "high52": 131.64,
-  "range_pos": 96,
-  "below_high": 1.2,
-  "target_vs_price": 1.0,
-  "target_vs_fair": 45.3,
-  "above_low": 41.0
+  "high52": 133.89,
+  "range_pos": 95,
+  "below_high": 1.6,
+  "target_vs_price": -0.3,
+  "target_vs_fair": 42.8,
+  "above_low": 42.9
  },
  "summary": {
   "sentence": "An unmatched library of characters, with parks carrying the profit while streaming matures.",
@@ -455,7 +455,7 @@
      {
       "name": "Dividend yield",
       "value": "1.5%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -496,19 +496,19 @@
      {
       "name": "Earnings yield",
       "value": "4.3%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "4.0%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "3.1%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "3.0%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      }
     ]
@@ -525,16 +525,16 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "23.1"
+   "value": "23.4"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "21.0"
+   "value": "21.3"
   },
   "three_numbers": {
-   "pe": "23.1",
-   "forward_pe": "17.2",
-   "peg": "2.54"
+   "pe": "23.4",
+   "forward_pe": "17.4",
+   "peg": "2.57"
   },
   "multiples": [
    {
@@ -543,35 +543,35 @@
    },
    {
     "name": "EV/EBITDA",
-    "value": "11.7"
+    "value": "11.8"
    },
    {
     "name": "EV/EBIT",
-    "value": "15.5"
+    "value": "15.7"
    },
    {
     "name": "P/E",
-    "value": "23.1"
+    "value": "23.4"
    },
    {
     "name": "EV/FCF",
-    "value": "24.9"
+    "value": "25.2"
    },
    {
     "name": "P/FCF",
-    "value": "21.0"
+    "value": "21.3"
    },
    {
     "name": "P/B",
     "value": "1.9"
    }
   ],
-  "intrinsic_value_low": 76.73,
-  "intrinsic_value_high": 104.11,
-  "margin_of_safety_pct": -43.8,
-  "interesting_below": 63.29,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $8.8B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 17%; cost of capital 8.8%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 90.42,
+  "intrinsic_value_low": 78.0,
+  "intrinsic_value_high": 105.91,
+  "margin_of_safety_pct": -43.2,
+  "interesting_below": 64.37,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $8.8B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 17%; cost of capital 8.6%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 91.95,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -581,9 +581,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 72.13,
-    "high": 93.43,
-    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 17%; cost of capital 8.8%. Cash added, debt subtracted."
+    "low": 74.66,
+    "high": 97.03,
+    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 17%; cost of capital 8.6%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -596,17 +596,17 @@
    "roc": 8.1,
    "reinvestment": 90,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 9.4,
+   "cost_of_debt": 4.8,
    "debt_weight": 18,
-   "cost_of_capital": 8.8,
+   "cost_of_capital": 8.6,
    "terminal_growth": 3.0,
-   "terminal_roc": 13.8,
+   "terminal_roc": 13.6,
    "revenue_now": "$102.3B",
    "revenue_year10": "$191.8B",
-   "low": 72.13,
-   "high": 93.43,
-   "implied_growth": 15.7,
+   "low": 74.66,
+   "high": 97.03,
+   "implied_growth": 15.4,
    "implied_note": null
   }
  },
@@ -641,19 +641,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "25.7x three-year average earnings ($5.07); 23.1x trailing",
+     "value": "26.0x three-year average earnings ($5.07); 23.4x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 43; Graham number $94 vs price $130",
+     "value": "P/E × P/B = 44; Graham number $94 vs price $132",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 4.3% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 4.3% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -671,7 +671,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $6.8B (net income + depreciation − capex) = 3.1% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings $6.8B (net income + depreciation − capex) = 3.0% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -737,13 +737,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 2.54",
+     "value": "PEG 2.57",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(30% EPS growth (capped) + 1.5% yield) ÷ P/E 23.1 = 1.37",
+     "value": "(30% EPS growth (capped) + 1.5% yield) ÷ P/E 23.4 = 1.35",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": null
     },
@@ -846,13 +846,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +23% over 52 weeks",
+     "value": "Share price +18% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -44%",
+     "value": "Margin of safety -43%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -864,13 +864,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($104); 41% downside to the low case",
+     "value": "No upside even to the high-case value ($106); 41% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -19.9,
-   "downside_pct": 41.0
+   "upside_pct": -19.6,
+   "downside_pct": 40.8
   }
  },
  "rules_of_the_road": [

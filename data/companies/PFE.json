@@ -5,12 +5,12 @@
  "sector": "Health care",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 28.86,
- "market_cap": "$164.5B",
+ "price": 27.82,
+ "market_cap": "$158.6B",
  "verdict": "PASS",
- "overall_score": 52,
+ "overall_score": 54,
  "one_liner": "Fails the quality test (its best days look to be behind it), so price does not matter.",
  "scores": {
   "meaning": 8,
@@ -18,9 +18,9 @@
   "industry": 6,
   "management": 5,
   "financial_health": 6,
-  "valuation": 3
+  "valuation": 4
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "Pfizer is one of the largest drug companies, selling vaccines (Prevnar, Comirnaty), cancer drugs (from its Seagen acquisition), Eliquis for blood clots (with Bristol Myers Squibb) and Vyndaqel for heart disease.",
   "money": "It sells medicines and vaccines to hospitals, pharmacies and governments. Covid product sales have collapsed from their 2022 peak, and several large drugs lose patent protection by 2028. Pfizer is cutting costs and buying companies, including the obesity-drug developer Metsera.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 41.23,
+    "value": 39.74,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 33.25,
+    "sector_median": 31.83,
     "sector_n": 34
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 10.19,
+    "value": 9.83,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 18.61,
+    "sector_median": 18.48,
     "sector_n": 35
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 13.95,
+    "value": 13.45,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 20.43,
+    "sector_median": 20.78,
     "sector_n": 35
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 8.57,
+    "value": 8.33,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 16.14,
+    "sector_median": 15.72,
     "sector_n": 34
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 5.96,
+    "value": 6.18,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 0.76,
+    "sector_median": 0.77,
     "sector_n": 35
    }
   ],
@@ -78,172 +78,172 @@
    {
     "ticker": "MRK",
     "company": "Merck",
-    "value": 146.02
+    "value": 140.58
    },
    {
     "ticker": "EW",
     "company": "Edwards Lifesciences",
-    "value": 61.18
-   },
-   {
-    "ticker": "ISRG",
-    "company": "Intuitive Surgical",
-    "value": 50.98
-   },
-   {
-    "ticker": "IDXX",
-    "company": "IDEXX Laboratories",
-    "value": 50.7
+    "value": 60.13
    },
    {
     "ticker": "ABBV",
     "company": "AbbVie",
-    "value": 49.84
+    "value": 50.05
+   },
+   {
+    "ticker": "IDXX",
+    "company": "IDEXX Laboratories",
+    "value": 49.97
+   },
+   {
+    "ticker": "ISRG",
+    "company": "Intuitive Surgical",
+    "value": 48.69
    },
    {
     "ticker": "LLY",
     "company": "Eli Lilly",
-    "value": 46.22
+    "value": 44.62
    },
    {
     "ticker": "PFE",
     "company": "Pfizer",
-    "value": 41.23
+    "value": 39.74
    },
    {
     "ticker": "JNJ",
     "company": "Johnson & Johnson",
-    "value": 40.77
+    "value": 39.28
    },
    {
     "ticker": "ABT",
     "company": "Abbott Laboratories",
-    "value": 38.59
+    "value": 38.7
    },
    {
     "ticker": "MTD",
     "company": "Mettler-Toledo International",
-    "value": 38.5
-   },
-   {
-    "ticker": "DHR",
-    "company": "Danaher",
-    "value": 38.13
+    "value": 37.56
    },
    {
     "ticker": "CAH",
     "company": "Cardinal Health",
-    "value": 37.36
+    "value": 36.97
+   },
+   {
+    "ticker": "DHR",
+    "company": "Danaher",
+    "value": 36.45
    },
    {
     "ticker": "TMO",
     "company": "Thermo Fisher Scientific",
-    "value": 37.21
+    "value": 35.39
    },
    {
     "ticker": "A",
     "company": "Agilent Technologies",
-    "value": 36.36
+    "value": 34.74
    },
    {
     "ticker": "VRTX",
     "company": "Vertex Pharmaceuticals",
-    "value": 35.2
+    "value": 33.53
    },
    {
     "ticker": "AMGN",
     "company": "Amgen",
-    "value": 34.11
+    "value": 33.19
    },
    {
     "ticker": "SYK",
     "company": "Stryker",
-    "value": 33.68
+    "value": 32.01
    },
    {
     "ticker": "IQV",
     "company": "IQVIA Holdings",
-    "value": 32.82
+    "value": 31.65
    },
    {
     "ticker": "DXCM",
     "company": "DexCom",
-    "value": 28.55
+    "value": 30.57
    },
    {
     "ticker": "MCK",
     "company": "McKesson",
-    "value": 27.55
+    "value": 27.48
    },
    {
     "ticker": "COR",
     "company": "Cencora",
-    "value": 26.66
+    "value": 26.87
    },
    {
     "ticker": "ZBH",
     "company": "Zimmer Biomet Holdings",
-    "value": 26.5
-   },
-   {
-    "ticker": "MDT",
-    "company": "Medtronic",
-    "value": 23.17
-   },
-   {
-    "ticker": "RMD",
-    "company": "ResMed",
-    "value": 22.98
+    "value": 25.9
    },
    {
     "ticker": "REGN",
     "company": "Regeneron Pharmaceuticals",
-    "value": 22.56
+    "value": 23.05
+   },
+   {
+    "ticker": "RMD",
+    "company": "ResMed",
+    "value": 22.74
+   },
+   {
+    "ticker": "MDT",
+    "company": "Medtronic",
+    "value": 22.49
    },
    {
     "ticker": "CVS",
     "company": "CVS Health",
-    "value": 22.53
+    "value": 20.98
    },
    {
     "ticker": "UNH",
     "company": "UnitedHealth Group",
-    "value": 20.69
+    "value": 19.53
    },
    {
     "ticker": "GEHC",
     "company": "GE HealthCare Technologies",
-    "value": 19.38
+    "value": 18.07
    },
    {
     "ticker": "BSX",
     "company": "Boston Scientific",
-    "value": 18.21
-   },
-   {
-    "ticker": "ELV",
-    "company": "Elevance Health",
-    "value": 16.59
+    "value": 17.8
    },
    {
     "ticker": "HCA",
     "company": "HCA Healthcare",
-    "value": 15.57
+    "value": 15.93
+   },
+   {
+    "ticker": "ELV",
+    "company": "Elevance Health",
+    "value": 15.77
    },
    {
     "ticker": "BMY",
     "company": "Bristol-Myers Squibb",
-    "value": 14.39
+    "value": 13.28
    },
    {
     "ticker": "ZTS",
     "company": "Zoetis",
-    "value": 13.3
+    "value": 13.28
    },
    {
     "ticker": "CI",
     "company": "The Cigna Group",
-    "value": 12.08
+    "value": 11.43
    }
   ]
  },
@@ -254,11 +254,11 @@
   "as_of": "2026-11-06",
   "low52": 23.62,
   "high52": 31.44,
-  "range_pos": 67,
-  "below_high": 8.2,
-  "target_vs_price": 4.9,
-  "target_vs_fair": 36.7,
-  "above_low": 22.2
+  "range_pos": 54,
+  "below_high": 11.5,
+  "target_vs_price": 8.8,
+  "target_vs_fair": 33.9,
+  "above_low": 17.8
  },
  "summary": {
   "sentence": "A drug giant with a high dividend, facing major patent expiries after its Covid windfall.",
@@ -590,8 +590,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "6.0%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "value": "6.2%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -631,83 +631,83 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "2.4%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "2.5%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "6.5%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "6.7%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
-      "value": "4.9%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
-      "pass": false
+      "value": "5.1%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
+      "pass": true
      }
     ]
    }
   ],
   "ratio_summary": {
-   "passed": 15,
+   "passed": 16,
    "total": 28
   },
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
  },
  "valuation": {
-  "score": 3,
+  "score": 4,
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "41.2"
+   "value": "39.7"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "14.0"
+   "value": "13.4"
   },
   "three_numbers": {
-   "pe": "41.2",
-   "forward_pe": "10.2",
+   "pe": "39.7",
+   "forward_pe": "9.8",
    "peg": null
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "3.4"
+    "value": "3.3"
    },
    {
     "name": "EV/EBITDA",
-    "value": "8.6"
+    "value": "8.3"
    },
    {
     "name": "EV/EBIT",
-    "value": "11.6"
+    "value": "11.2"
    },
    {
     "name": "P/E",
-    "value": "41.2"
+    "value": "39.7"
    },
    {
     "name": "EV/FCF",
-    "value": "18.1"
+    "value": "17.6"
    },
    {
     "name": "P/FCF",
-    "value": "14.0"
+    "value": "13.4"
    },
    {
     "name": "P/B",
     "value": "1.8"
    }
   ],
-  "intrinsic_value_low": 20.63,
-  "intrinsic_value_high": 23.64,
-  "margin_of_safety_pct": -30.4,
-  "interesting_below": 15.5,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $8.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 29%; cost of capital 8.3%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 22.14,
+  "intrinsic_value_low": 21.05,
+  "intrinsic_value_high": 24.14,
+  "margin_of_safety_pct": -23.1,
+  "interesting_below": 15.82,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $8.6B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 29%; cost of capital 8.1%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 22.59,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -717,9 +717,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 23.4,
-    "high": 26.03,
-    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 29%; cost of capital 8.3%. Cash added, debt subtracted."
+    "low": 24.23,
+    "high": 27.03,
+    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 29%; cost of capital 8.1%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -732,17 +732,17 @@
    "roc": 12.8,
    "reinvestment": 0,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
-   "cost_of_debt": 4.9,
-   "debt_weight": 28,
-   "cost_of_capital": 8.3,
+   "cost_of_equity": 9.4,
+   "cost_of_debt": 4.8,
+   "debt_weight": 29,
+   "cost_of_capital": 8.1,
    "terminal_growth": 3.0,
-   "terminal_roc": 10.3,
+   "terminal_roc": 10.1,
    "revenue_now": "$63.6B",
    "revenue_year10": "$69.5B",
-   "low": 23.4,
-   "high": 26.03,
-   "implied_growth": 5.9,
+   "low": 24.23,
+   "high": 27.03,
+   "implied_growth": 3.8,
    "implied_note": null
   }
  },
@@ -765,7 +765,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$1.72 a share (6.0% yield)",
+     "value": "$1.72 a share (6.2% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -777,19 +777,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "27.6x three-year average earnings ($1.05); 41.2x trailing",
+     "value": "26.6x three-year average earnings ($1.05); 39.7x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 76; Graham number $16 vs price $29",
+     "value": "P/E × P/B = 71; Graham number $16 vs price $28",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 2.4% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 2.5% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -802,14 +802,14 @@
    ]
   },
   "buffett": {
-   "passed": 1,
+   "passed": 2,
    "total": 7,
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $8.1B (net income + depreciation − capex) = 4.9% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings $8.1B (net income + depreciation − capex) = 5.1% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
-     "pass": false
+     "pass": true
     },
     {
      "name": "High return on equity without heavy debt",
@@ -879,7 +879,7 @@
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(-23% EPS growth + 6.0% yield) ÷ P/E 41.2 = -0.41",
+     "value": "(-23% EPS growth + 6.2% yield) ÷ P/E 39.7 = -0.42",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -982,13 +982,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +11% over 52 weeks",
+     "value": "Share price +8% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -30%",
+     "value": "Margin of safety -23%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -1000,13 +1000,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($24); 28% downside to the low case",
+     "value": "No upside even to the high-case value ($24); 24% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -18.1,
-   "downside_pct": 28.5
+   "upside_pct": -13.2,
+   "downside_pct": 24.3
   }
  },
  "rules_of_the_road": [

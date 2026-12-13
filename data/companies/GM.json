@@ -5,10 +5,10 @@
  "sector": "Consumer discretionary",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 84.39,
- "market_cap": "$71.2B",
+ "price": 84.13,
+ "market_cap": "$71.0B",
  "verdict": "PASS",
  "overall_score": 56,
  "one_liner": "Fails the quality test (no durable moat, weak financial health), so price does not matter.",
@@ -20,7 +20,7 @@
   "financial_health": 4,
   "valuation": 9
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "General Motors is the largest US carmaker, selling Chevrolet, GMC, Cadillac and Buick vehicles. It is profitable mainly on pickup trucks and large SUVs in North America.",
   "money": "It sells vehicles to dealers, then earns more from financing them through GM Financial. North American trucks and SUVs earn most of the profit. Electric vehicles still lose money, and the Cruise robotaxi unit has been shut down.",
@@ -30,25 +30,25 @@
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 9.25,
+    "value": 9.24,
     "unit": "x",
     "note": "Judge at mid-cycle, not peak",
-    "sector_median": 17.55,
+    "sector_median": 16.89,
     "sector_n": 20
    },
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 19.95,
+    "value": 19.89,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 23.95,
+    "sector_median": 23.03,
     "sector_n": 20
    },
    {
     "key": "fcfy",
     "label": "Free cash flow yield",
-    "value": 20.23,
+    "value": 20.29,
     "unit": "%",
     "note": "Free cash flow ÷ market value",
     "sector_median": null,
@@ -57,10 +57,10 @@
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 0.85,
+    "value": 0.86,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 1.0,
+    "sector_median": 1.01,
     "sector_n": 20
    }
   ],
@@ -69,102 +69,102 @@
    {
     "ticker": "TSLA",
     "company": "Tesla",
-    "value": 161.9
+    "value": 137.22
    },
    {
     "ticker": "ABNB",
     "company": "Airbnb",
-    "value": 35.08
+    "value": 37.04
    },
    {
     "ticker": "HLT",
     "company": "Hilton Worldwide",
-    "value": 29.89
+    "value": 29.56
    },
    {
     "ticker": "MAR",
     "company": "Marriott International",
-    "value": 26.53
-   },
-   {
-    "ticker": "SBUX",
-    "company": "Starbucks",
-    "value": 25.45
+    "value": 26.25
    },
    {
     "ticker": "CMG",
     "company": "Chipotle Mexican Grill",
-    "value": 23.61
+    "value": 24.37
+   },
+   {
+    "ticker": "SBUX",
+    "company": "Starbucks",
+    "value": 24.11
    },
    {
     "ticker": "ORLY",
     "company": "O'Reilly Automotive",
-    "value": 19.9
+    "value": 19.81
    },
    {
     "ticker": "YUM",
     "company": "Yum! Brands",
-    "value": 19.13
+    "value": 19.18
    },
    {
     "ticker": "TJX",
     "company": "TJX Companies",
-    "value": 18.09
-   },
-   {
-    "ticker": "ROST",
-    "company": "Ross Stores",
-    "value": 18.02
+    "value": 17.64
    },
    {
     "ticker": "MCD",
     "company": "McDonald's",
-    "value": 17.09
+    "value": 17.05
+   },
+   {
+    "ticker": "ROST",
+    "company": "Ross Stores",
+    "value": 16.74
    },
    {
     "ticker": "HD",
     "company": "Home Depot",
-    "value": 16.92
+    "value": 16.48
    },
    {
     "ticker": "EBAY",
     "company": "eBay",
-    "value": 16.74
+    "value": 16.4
    },
    {
     "ticker": "AMZN",
     "company": "Amazon",
-    "value": 16.01
+    "value": 15.89
    },
    {
     "ticker": "RCL",
     "company": "Royal Caribbean Group",
-    "value": 15.43
+    "value": 15.48
    },
    {
     "ticker": "AZO",
     "company": "AutoZone",
-    "value": 14.61
+    "value": 14.68
    },
    {
     "ticker": "LOW",
     "company": "Lowe's",
-    "value": 13.61
+    "value": 13.13
    },
    {
     "ticker": "BKNG",
     "company": "Booking Holdings",
-    "value": 11.95
+    "value": 12.32
    },
    {
     "ticker": "NKE",
     "company": "Nike",
-    "value": 11.15
+    "value": 10.97
    },
    {
     "ticker": "GM",
     "company": "General Motors",
-    "value": 9.25
+    "value": 9.24
    }
   ]
  },
@@ -175,11 +175,11 @@
   "as_of": "2026-10-27",
   "low52": 70.43,
   "high52": 93.7,
-  "range_pos": 60,
-  "below_high": 9.9,
-  "target_vs_price": 19.8,
-  "target_vs_fair": -18.0,
-  "above_low": 19.8
+  "range_pos": 59,
+  "below_high": 10.2,
+  "target_vs_price": 20.2,
+  "target_vs_fair": -19.3,
+  "above_low": 19.5
  },
  "summary": {
   "sentence": "A truck and SUV maker earning strong cash flows at a low multiple, in a cyclical industry.",
@@ -512,7 +512,7 @@
      {
       "name": "Dividend yield",
       "value": "0.9%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -553,26 +553,26 @@
      {
       "name": "Earnings yield",
       "value": "5.0%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
-      "pass": false
+      "threshold": "≥ 10-year Treasury (4.93%)",
+      "pass": true
      },
      {
       "name": "Free cash flow yield after stock pay",
-      "value": "20.2%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "20.3%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": true
      },
      {
       "name": "Owner-earnings yield",
       "value": "-0.3%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      }
     ]
    }
   ],
   "ratio_summary": {
-   "passed": 11,
+   "passed": 12,
    "total": 27
   },
   "ratio_gaps": "Not available from the data source, so not shown: a ten-year record, inventory and receivables turnover, the quick ratio, goodwill and tangible book value, and maintenance capex split from growth capex. Owner earnings therefore deduct all capex, which is conservative."
@@ -582,14 +582,14 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "20.0"
+   "value": "19.9"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
    "value": "4.9"
   },
   "three_numbers": {
-   "pe": "20.0",
+   "pe": "19.9",
    "forward_pe": "6.0",
    "peg": "0.35"
   },
@@ -600,7 +600,7 @@
    },
    {
     "name": "EV/EBITDA",
-    "value": "9.3"
+    "value": "9.2"
    },
    {
     "name": "EV/EBIT",
@@ -608,7 +608,7 @@
    },
    {
     "name": "P/E",
-    "value": "20.0"
+    "value": "19.9"
    },
    {
     "name": "EV/FCF",
@@ -623,12 +623,12 @@
     "value": "1.1"
    }
   ],
-  "intrinsic_value_low": 113.24,
-  "intrinsic_value_high": 133.28,
-  "margin_of_safety_pct": 31.5,
-  "interesting_below": 86.28,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $12.2B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 7%; cost of capital 6.6%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
-  "fair_value": 123.26,
+  "intrinsic_value_low": 115.12,
+  "intrinsic_value_high": 135.52,
+  "margin_of_safety_pct": 32.9,
+  "interesting_below": 87.73,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $12.2B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 0–3% for five years, fading to 3%; operating margin held at 7%; cost of capital 6.4%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Free cash flow (stock-based pay is not reported separately by the data source, so none is deducted).",
+  "fair_value": 125.32,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -638,9 +638,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 55.85,
-    "high": 63.64,
-    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 7%; cost of capital 6.6%. Cash added, debt subtracted."
+    "low": 59.62,
+    "high": 68.12,
+    "basis": "Sales grow 0–3% for five years, fading to 3%; operating margin held at 7%; cost of capital 6.4%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -653,23 +653,23 @@
    "roc": 8.0,
    "reinvestment": 0,
    "beta": 1.0,
-   "cost_of_equity": 9.6,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 9.4,
+   "cost_of_debt": 4.8,
    "debt_weight": 65,
-   "cost_of_capital": 6.6,
+   "cost_of_capital": 6.4,
    "terminal_growth": 3.0,
-   "terminal_roc": 6.6,
+   "terminal_roc": 6.4,
    "revenue_now": "$186.9B",
    "revenue_year10": "$204.4B",
-   "low": 55.85,
-   "high": 63.64,
-   "implied_growth": 8.2,
+   "low": 59.62,
+   "high": 68.12,
+   "implied_growth": 7.6,
    "implied_note": null
   }
  },
  "lenses": {
   "graham": {
-   "passed": 4,
+   "passed": 5,
    "total": 8,
    "tests": [
     {
@@ -698,7 +698,7 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "14.9x three-year average earnings ($5.65); 20.0x trailing",
+     "value": "14.9x three-year average earnings ($5.65); 19.9x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": true
     },
@@ -710,9 +710,9 @@
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 5.0% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 5.0% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
-     "pass": false
+     "pass": true
     },
     {
      "name": "No financial distress",
@@ -728,7 +728,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings -$189M (net income + depreciation − capex) = -0.3% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings -$189M (net income + depreciation − capex) = -0.3% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -800,7 +800,7 @@
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(-16% EPS growth + 0.9% yield) ÷ P/E 20.0 = -0.78",
+     "value": "(-16% EPS growth + 0.9% yield) ÷ P/E 19.9 = -0.78",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -903,13 +903,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +11% over 52 weeks",
+     "value": "Share price +4% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety 32%",
+     "value": "Margin of safety 33%",
      "threshold": "≥ 30%",
      "pass": true
     },
@@ -921,12 +921,12 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "58% upside to the high case; price is already below the low-case value",
+     "value": "61% upside to the high case; price is already below the low-case value",
      "threshold": "Upside at least 3x the downside",
      "pass": true
     }
    ],
-   "upside_pct": 57.9,
+   "upside_pct": 61.1,
    "downside_pct": 0.0
   }
  },

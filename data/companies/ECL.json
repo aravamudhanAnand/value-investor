@@ -5,13 +5,13 @@
  "sector": "Materials",
  "is_financial": false,
  "as_of": "2026-11-12",
- "price_date": "2026-12-04",
+ "price_date": "2026-12-11",
  "currency": "USD",
- "price": 313.33,
- "market_cap": "$87.8B",
+ "price": 303.04,
+ "market_cap": "$85.0B",
  "verdict": "WATCHLIST",
  "overall_score": 70,
- "one_liner": "A wide-moat business worth owning, but it trades at 2.7x fair value. Interesting below about $80.",
+ "one_liner": "A wide-moat business worth owning, but it trades at 2.6x fair value. Interesting below about $82.",
  "scores": {
   "meaning": 10,
   "moat": 8,
@@ -20,7 +20,7 @@
   "financial_health": 9,
   "valuation": 1
  },
- "treasury_10y": 5.08,
+ "treasury_10y": 4.93,
  "profile": {
   "what": "Ecolab provides water treatment, cleaning and hygiene products and services to restaurants, hotels, hospitals, food and drink producers, data centres and heavy industry.",
   "money": "It sells chemicals and dispensing systems together with regular visits from its own technicians. Customers pay for the result, such as clean dishes or protected equipment, more than for the chemical.",
@@ -30,46 +30,46 @@
    {
     "key": "pe",
     "label": "Price / earnings",
-    "value": 42.06,
+    "value": 40.68,
     "unit": "x",
     "note": "Trailing twelve months",
-    "sector_median": 35.14,
+    "sector_median": 33.53,
     "sector_n": 3
    },
    {
     "key": "fpe",
     "label": "Price / forward earnings",
-    "value": 36.49,
+    "value": 35.29,
     "unit": "x",
     "note": "Next twelve months, analyst estimates",
-    "sector_median": 27.69,
+    "sector_median": 26.46,
     "sector_n": 3
    },
    {
     "key": "pfcf",
     "label": "Price / free cash flow",
-    "value": 46.97,
+    "value": 45.43,
     "unit": "x",
     "note": "Before deducting stock-based pay",
-    "sector_median": 46.97,
+    "sector_median": 45.43,
     "sector_n": 3
    },
    {
     "key": "evebitda",
     "label": "EV / EBITDA",
-    "value": 23.34,
+    "value": 22.64,
     "unit": "x",
     "note": "Enterprise value includes debt",
-    "sector_median": 21.26,
+    "sector_median": 20.73,
     "sector_n": 3
    },
    {
     "key": "dy",
     "label": "Dividend yield",
-    "value": 0.93,
+    "value": 0.96,
     "unit": "%",
     "note": "Trailing dividends ÷ price",
-    "sector_median": 0.93,
+    "sector_median": 0.96,
     "sector_n": 3
    }
   ],
@@ -78,17 +78,17 @@
    {
     "ticker": "ECL",
     "company": "Ecolab",
-    "value": 42.06
+    "value": 40.68
    },
    {
     "ticker": "LIN",
     "company": "Linde",
-    "value": 35.14
+    "value": 33.53
    },
    {
     "ticker": "SHW",
     "company": "Sherwin-Williams",
-    "value": 33.41
+    "value": 32.44
    }
   ]
  },
@@ -99,11 +99,11 @@
   "as_of": "2026-10-28",
   "low52": 243.15,
   "high52": 318.93,
-  "range_pos": 93,
-  "below_high": 1.8,
-  "target_vs_price": 5.4,
-  "target_vs_fair": 187.6,
-  "above_low": 28.9
+  "range_pos": 79,
+  "below_high": 5.0,
+  "target_vs_price": 8.9,
+  "target_vs_fair": 181.6,
+  "above_low": 24.6
  },
  "summary": {
   "sentence": "The hygiene and water-treatment leader, back to full margins and fully priced.",
@@ -435,8 +435,8 @@
     "rows": [
      {
       "name": "Dividend yield",
-      "value": "0.9%",
-      "threshold": "For reference; 10-year Treasury 5.08%",
+      "value": "1.0%",
+      "threshold": "For reference; 10-year Treasury 4.93%",
       "pass": null
      },
      {
@@ -453,7 +453,7 @@
      },
      {
       "name": "Buyback yield",
-      "value": "1.4%",
+      "value": "1.5%",
       "threshold": "For reference: gross repurchases ÷ market value",
       "pass": null
      },
@@ -476,20 +476,20 @@
     "rows": [
      {
       "name": "Earnings yield",
-      "value": "2.4%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "2.5%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Free cash flow yield after stock pay",
       "value": "2.0%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      },
      {
       "name": "Owner-earnings yield",
-      "value": "2.2%",
-      "threshold": "≥ 10-year Treasury (5.08%)",
+      "value": "2.3%",
+      "threshold": "≥ 10-year Treasury (4.93%)",
       "pass": false
      }
     ]
@@ -506,53 +506,53 @@
   "lifecycle_stage": "4 · Capital return",
   "primary_metric": {
    "name": "Trailing P/E",
-   "value": "42.1"
+   "value": "40.7"
   },
   "secondary_metric": {
    "name": "Trailing P/FCF",
-   "value": "47.0"
+   "value": "45.4"
   },
   "three_numbers": {
-   "pe": "42.1",
-   "forward_pe": "36.5",
-   "peg": "2.72"
+   "pe": "40.7",
+   "forward_pe": "35.3",
+   "peg": "2.63"
   },
   "multiples": [
    {
     "name": "EV/Sales",
-    "value": "5.7"
+    "value": "5.6"
    },
    {
     "name": "EV/EBITDA",
-    "value": "23.3"
+    "value": "22.6"
    },
    {
     "name": "EV/EBIT",
-    "value": "31.1"
+    "value": "30.1"
    },
    {
     "name": "P/E",
-    "value": "42.1"
+    "value": "40.7"
    },
    {
     "name": "EV/FCF",
-    "value": "51.7"
+    "value": "50.1"
    },
    {
     "name": "P/FCF",
-    "value": "47.0"
+    "value": "45.4"
    },
    {
     "name": "P/B",
-    "value": "8.7"
+    "value": "8.4"
    }
   ],
-  "intrinsic_value_low": 98.22,
-  "intrinsic_value_high": 131.35,
-  "margin_of_safety_pct": -173.0,
-  "interesting_below": 80.35,
-  "method": "Fair value is the average of two methods: (1) Owner cash flow: $1.7B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 18%; cost of capital 8.4%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
-  "fair_value": 114.79,
+  "intrinsic_value_low": 100.23,
+  "intrinsic_value_high": 134.21,
+  "margin_of_safety_pct": -158.5,
+  "interesting_below": 82.05,
+  "method": "Fair value is the average of two methods: (1) Owner cash flow: $1.7B a year: free cash flow less stock-based pay (median of the last three fiscal years and TTM). (2) Damodaran: cash flow to the firm: Sales grow 5–11% for five years, fading to 3%; operating margin held at 18%; cost of capital 8.2%. Cash added, debt subtracted. The owner cash flow method grows the cash for five years, then at half that rate, 3% after year ten, discounted at 10%. Stock-based pay is deducted because it is a real cost to owners.",
+  "fair_value": 117.22,
   "methods": [
    {
     "name": "Owner cash flow",
@@ -562,9 +562,9 @@
    },
    {
     "name": "Damodaran: cash flow to the firm",
-    "low": 100.29,
-    "high": 127.02,
-    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 18%; cost of capital 8.4%. Cash added, debt subtracted."
+    "low": 104.3,
+    "high": 132.73,
+    "basis": "Sales grow 5–11% for five years, fading to 3%; operating margin held at 18%; cost of capital 8.2%. Cash added, debt subtracted."
    }
   ],
   "stress_case": null,
@@ -577,17 +577,17 @@
    "roc": 13.4,
    "reinvestment": 60,
    "beta": 0.85,
-   "cost_of_equity": 8.9,
-   "cost_of_debt": 4.9,
+   "cost_of_equity": 8.8,
+   "cost_of_debt": 4.8,
    "debt_weight": 14,
-   "cost_of_capital": 8.4,
+   "cost_of_capital": 8.2,
    "terminal_growth": 3.0,
-   "terminal_roc": 13.4,
+   "terminal_roc": 13.2,
    "revenue_now": "$16.8B",
    "revenue_year10": "$31.6B",
-   "low": 100.29,
-   "high": 127.02,
-   "implied_growth": 25.7,
+   "low": 104.3,
+   "high": 132.73,
+   "implied_growth": 24.5,
    "implied_note": null
   }
  },
@@ -610,7 +610,7 @@
     },
     {
      "name": "Dividend record",
-     "value": "$2.92 a share (0.9% yield)",
+     "value": "$2.92 a share (1.0% yield)",
      "threshold": "Pays a dividend",
      "pass": true
     },
@@ -622,19 +622,19 @@
     },
     {
      "name": "Moderate P/E",
-     "value": "48.4x three-year average earnings ($6.48); 42.1x trailing",
+     "value": "46.8x three-year average earnings ($6.48); 40.7x trailing",
      "threshold": "Price ≤ 15x average earnings of the last three years",
      "pass": false
     },
     {
      "name": "Graham number",
-     "value": "P/E × P/B = 366; Graham number $78 vs price $313",
+     "value": "P/E × P/B = 343; Graham number $78 vs price $303",
      "threshold": "P/E × P/B ≤ 22.5",
      "pass": false
     },
     {
      "name": "Earnings beat bonds",
-     "value": "Earnings yield 2.4% vs 10-year Treasury 5.08%",
+     "value": "Earnings yield 2.5% vs 10-year Treasury 4.93%",
      "threshold": "Earnings yield ≥ Treasury yield",
      "pass": false
     },
@@ -652,7 +652,7 @@
    "tests": [
     {
      "name": "Owner-earnings yield beats bonds",
-     "value": "Owner earnings $2.0B (net income + depreciation − capex) = 2.2% yield vs 10-year Treasury 5.08%",
+     "value": "Owner earnings $2.0B (net income + depreciation − capex) = 2.3% yield vs 10-year Treasury 4.93%",
      "threshold": "Yield ≥ Treasury yield",
      "pass": false
     },
@@ -718,13 +718,13 @@
     },
     {
      "name": "Growth at a reasonable price",
-     "value": "PEG 2.72",
+     "value": "PEG 2.63",
      "threshold": "PEG ≤ 1.0 (above 2.0 fails)",
      "pass": false
     },
     {
      "name": "Growth plus yield against P/E",
-     "value": "(17% EPS growth + 0.9% yield) ÷ P/E 42.1 = 0.42",
+     "value": "(17% EPS growth + 1.0% yield) ÷ P/E 40.7 = 0.44",
      "threshold": "≥ 1.5 is attractive (below 1.0 fails)",
      "pass": false
     },
@@ -826,13 +826,13 @@
     },
     {
      "name": "Out of favour",
-     "value": "Share price +21% over 52 weeks",
+     "value": "Share price +15% over 52 weeks",
      "threshold": "Down 20% or more: bargains come from distress",
      "pass": false
     },
     {
      "name": "Bought well below value",
-     "value": "Margin of safety -173%",
+     "value": "Margin of safety -159%",
      "threshold": "≥ 30%",
      "pass": false
     },
@@ -844,13 +844,13 @@
     },
     {
      "name": "Heads I win, tails I don't lose much",
-     "value": "No upside even to the high-case value ($131); 69% downside to the low case",
+     "value": "No upside even to the high-case value ($134); 67% downside to the low case",
      "threshold": "Upside at least 3x the downside",
      "pass": false
     }
    ],
-   "upside_pct": -58.1,
-   "downside_pct": 68.7
+   "upside_pct": -55.7,
+   "downside_pct": 66.9
   }
  },
  "rules_of_the_road": [
